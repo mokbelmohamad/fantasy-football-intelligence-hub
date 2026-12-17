@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-16T19:54:53.042Z",
+  "generatedAt": "2026-12-17T16:32:23.939Z",
   "season": 2026,
   "nflState": {
     "week": 15,
-    "leg": 15,
-    "season": "2026",
     "season_type": "regular",
+    "season": "2026",
+    "leg": 15,
     "league_season": "2026",
     "previous_season": "2025",
     "season_start_date": "2026-09-09",
