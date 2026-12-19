@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T16:14:02.041Z",
+  "generatedAt": "2026-12-19T15:27:59.135Z",
   "data": {
     "rankings": [
       {
@@ -13,7 +13,7 @@
         "ppg_half": 22.1,
         "ppg_ppr": 22.1,
         "ppg_std": 22.1,
-        "dynasty_val": 9803,
+        "dynasty_val": 9796,
         "dynasty_rank": 3,
         "stats": [
           {
@@ -74,7 +74,7 @@
         "ppg_half": 20.5,
         "ppg_ppr": 20.5,
         "ppg_std": 20.5,
-        "dynasty_val": 8016,
+        "dynasty_val": 8057,
         "dynasty_rank": 6,
         "stats": [
           {
@@ -135,7 +135,7 @@
         "ppg_half": 20.3,
         "ppg_ppr": 20.3,
         "ppg_std": 20.3,
-        "dynasty_val": 5028,
+        "dynasty_val": 5151,
         "dynasty_rank": 24,
         "stats": [
           {
@@ -196,7 +196,7 @@
         "ppg_half": 20.1,
         "ppg_ppr": 20.1,
         "ppg_std": 20.1,
-        "dynasty_val": 2470,
+        "dynasty_val": 2512,
         "dynasty_rank": 67,
         "stats": [
           {
@@ -257,7 +257,7 @@
         "ppg_half": 20,
         "ppg_ppr": 22.1,
         "ppg_std": 17.9,
-        "dynasty_val": 9597,
+        "dynasty_val": 9586,
         "dynasty_rank": 4,
         "stats": [
           {
@@ -313,7 +313,7 @@
         "name": "Jahmyr Gibbs",
         "position": "RB",
         "team": "DET",
-        "age": 24.7,
+        "age": 24.8,
         "ppg": 19.8,
         "ppg_half": 19.8,
         "ppg_ppr": 21.9,
@@ -379,7 +379,7 @@
         "ppg_half": 19.7,
         "ppg_ppr": 19.7,
         "ppg_std": 19.7,
-        "dynasty_val": 4844,
+        "dynasty_val": 4888,
         "dynasty_rank": 27,
         "stats": [
           {
@@ -440,7 +440,7 @@
         "ppg_half": 19.4,
         "ppg_ppr": 19.4,
         "ppg_std": 19.4,
-        "dynasty_val": 6821,
+        "dynasty_val": 6752,
         "dynasty_rank": 11,
         "stats": [
           {
@@ -501,7 +501,7 @@
         "ppg_half": 19.2,
         "ppg_ppr": 23.1,
         "ppg_std": 15.2,
-        "dynasty_val": 7635,
+        "dynasty_val": 7617,
         "dynasty_rank": 9,
         "stats": [
           {
@@ -562,7 +562,7 @@
         "ppg_half": 19.1,
         "ppg_ppr": 19.1,
         "ppg_std": 19.1,
-        "dynasty_val": 5502,
+        "dynasty_val": 5478,
         "dynasty_rank": 19,
         "stats": [
           {
@@ -623,7 +623,7 @@
         "ppg_half": 19.1,
         "ppg_ppr": 19.1,
         "ppg_std": 19.1,
-        "dynasty_val": 7780,
+        "dynasty_val": 7774,
         "dynasty_rank": 8,
         "stats": [
           {
@@ -684,7 +684,7 @@
         "ppg_half": 19.1,
         "ppg_ppr": 19.1,
         "ppg_std": 19.1,
-        "dynasty_val": 6028,
+        "dynasty_val": 6003,
         "dynasty_rank": 17,
         "stats": [
           {
@@ -745,8 +745,8 @@
         "ppg_half": 18.8,
         "ppg_ppr": 18.8,
         "ppg_std": 18.8,
-        "dynasty_val": 3694,
-        "dynasty_rank": 44,
+        "dynasty_val": 3688,
+        "dynasty_rank": 42,
         "stats": [
           {
             "year": 2026,
@@ -806,8 +806,8 @@
         "ppg_half": 18.7,
         "ppg_ppr": 21.1,
         "ppg_std": 16.3,
-        "dynasty_val": 4330,
-        "dynasty_rank": 30,
+        "dynasty_val": 4666,
+        "dynasty_rank": 28,
         "stats": [
           {
             "year": 2026,
@@ -867,8 +867,8 @@
         "ppg_half": 18.5,
         "ppg_ppr": 18.5,
         "ppg_std": 18.5,
-        "dynasty_val": 2751,
-        "dynasty_rank": 62,
+        "dynasty_val": 2731,
+        "dynasty_rank": 63,
         "stats": [
           {
             "year": 2026,
@@ -928,8 +928,8 @@
         "ppg_half": 18.3,
         "ppg_ppr": 18.3,
         "ppg_std": 18.3,
-        "dynasty_val": 809,
-        "dynasty_rank": 127,
+        "dynasty_val": 952,
+        "dynasty_rank": 123,
         "stats": [
           {
             "year": 2026,
@@ -989,8 +989,8 @@
         "ppg_half": 17.8,
         "ppg_ppr": 17.8,
         "ppg_std": 17.8,
-        "dynasty_val": 5262,
-        "dynasty_rank": 23,
+        "dynasty_val": 5246,
+        "dynasty_rank": 22,
         "stats": [
           {
             "year": 2026,
@@ -1050,7 +1050,7 @@
         "ppg_half": 17.8,
         "ppg_ppr": 17.8,
         "ppg_std": 17.8,
-        "dynasty_val": 4941,
+        "dynasty_val": 4912,
         "dynasty_rank": 26,
         "stats": [
           {
@@ -1111,8 +1111,8 @@
         "ppg_half": 17.6,
         "ppg_ppr": 17.6,
         "ppg_std": 17.6,
-        "dynasty_val": 679,
-        "dynasty_rank": 131,
+        "dynasty_val": 564,
+        "dynasty_rank": 139,
         "stats": [
           {
             "year": 2026,
@@ -1172,8 +1172,8 @@
         "ppg_half": 17.4,
         "ppg_ppr": 17.4,
         "ppg_std": 17.4,
-        "dynasty_val": 2341,
-        "dynasty_rank": 72,
+        "dynasty_val": 2378,
+        "dynasty_rank": 69,
         "stats": [
           {
             "year": 2026,
@@ -1233,8 +1233,8 @@
         "ppg_half": 17.3,
         "ppg_ppr": 17.3,
         "ppg_std": 17.3,
-        "dynasty_val": 2987,
-        "dynasty_rank": 54,
+        "dynasty_val": 2912,
+        "dynasty_rank": 55,
         "stats": [
           {
             "year": 2026,
@@ -1294,7 +1294,7 @@
         "ppg_half": 17.1,
         "ppg_ppr": 17.1,
         "ppg_std": 17.1,
-        "dynasty_val": 6067,
+        "dynasty_val": 6004,
         "dynasty_rank": 16,
         "stats": [
           {
@@ -1355,7 +1355,7 @@
         "ppg_half": 17,
         "ppg_ppr": 20.5,
         "ppg_std": 13.5,
-        "dynasty_val": 9462,
+        "dynasty_val": 9438,
         "dynasty_rank": 5,
         "stats": [
           {
@@ -1416,7 +1416,7 @@
         "ppg_half": 16.9,
         "ppg_ppr": 18.5,
         "ppg_std": 15.3,
-        "dynasty_val": 6098,
+        "dynasty_val": 6099,
         "dynasty_rank": 15,
         "stats": [
           {
@@ -1477,7 +1477,7 @@
         "ppg_half": 16.9,
         "ppg_ppr": 20.3,
         "ppg_std": 13.5,
-        "dynasty_val": 9950,
+        "dynasty_val": 9958,
         "dynasty_rank": 2,
         "stats": [
           {
@@ -1538,7 +1538,7 @@
         "ppg_half": 16.7,
         "ppg_ppr": 20.1,
         "ppg_std": 13.3,
-        "dynasty_val": 6196,
+        "dynasty_val": 6210,
         "dynasty_rank": 13,
         "stats": [
           {
@@ -1599,8 +1599,8 @@
         "ppg_half": 16.6,
         "ppg_ppr": 16.6,
         "ppg_std": 16.6,
-        "dynasty_val": 172,
-        "dynasty_rank": 218,
+        "dynasty_val": 182,
+        "dynasty_rank": 219,
         "stats": [
           {
             "year": 2026,
@@ -1660,8 +1660,8 @@
         "ppg_half": 16.6,
         "ppg_ppr": 16.6,
         "ppg_std": 16.6,
-        "dynasty_val": 3853,
-        "dynasty_rank": 40,
+        "dynasty_val": 3056,
+        "dynasty_rank": 52,
         "stats": [
           {
             "year": 2026,
@@ -1721,8 +1721,8 @@
         "ppg_half": 16.5,
         "ppg_ppr": 16.5,
         "ppg_std": 16.5,
-        "dynasty_val": 3152,
-        "dynasty_rank": 51,
+        "dynasty_val": 3147,
+        "dynasty_rank": 50,
         "stats": [
           {
             "year": 2026,
@@ -1782,8 +1782,8 @@
         "ppg_half": 16.5,
         "ppg_ppr": 16.5,
         "ppg_std": 16.5,
-        "dynasty_val": 145,
-        "dynasty_rank": 241,
+        "dynasty_val": 155,
+        "dynasty_rank": 240,
         "stats": [
           {
             "year": 2026,
@@ -1843,7 +1843,7 @@
         "ppg_half": 16.2,
         "ppg_ppr": 18.8,
         "ppg_std": 13.7,
-        "dynasty_val": 3912,
+        "dynasty_val": 3905,
         "dynasty_rank": 38,
         "stats": [
           {
@@ -1904,7 +1904,7 @@
         "ppg_half": 16,
         "ppg_ppr": 17.4,
         "ppg_std": 14.6,
-        "dynasty_val": 5338,
+        "dynasty_val": 5333,
         "dynasty_rank": 21,
         "stats": [
           {
@@ -1965,7 +1965,7 @@
         "ppg_half": 16,
         "ppg_ppr": 19.5,
         "ppg_std": 12.5,
-        "dynasty_val": 6170,
+        "dynasty_val": 6191,
         "dynasty_rank": 14,
         "stats": [
           {
@@ -2026,8 +2026,8 @@
         "ppg_half": 15.8,
         "ppg_ppr": 15.8,
         "ppg_std": 15.8,
-        "dynasty_val": 1186,
-        "dynasty_rank": 112,
+        "dynasty_val": 1200,
+        "dynasty_rank": 111,
         "stats": [
           {
             "year": 2026,
@@ -2087,8 +2087,8 @@
         "ppg_half": 15.8,
         "ppg_ppr": 17.1,
         "ppg_std": 14.4,
-        "dynasty_val": 4023,
-        "dynasty_rank": 34,
+        "dynasty_val": 4303,
+        "dynasty_rank": 29,
         "stats": [
           {
             "year": 2026,
@@ -2148,8 +2148,8 @@
         "ppg_half": 15.8,
         "ppg_ppr": 15.8,
         "ppg_std": 15.8,
-        "dynasty_val": 8,
-        "dynasty_rank": 433,
+        "dynasty_val": 9,
+        "dynasty_rank": 419,
         "stats": [
           {
             "year": 2026,
@@ -2209,8 +2209,8 @@
         "ppg_half": 15.5,
         "ppg_ppr": 15.5,
         "ppg_std": 15.5,
-        "dynasty_val": 1071,
-        "dynasty_rank": 117,
+        "dynasty_val": 1270,
+        "dynasty_rank": 107,
         "stats": [
           {
             "year": 2026,
@@ -2270,8 +2270,8 @@
         "ppg_half": 15.5,
         "ppg_ppr": 17.1,
         "ppg_std": 13.9,
-        "dynasty_val": 3742,
-        "dynasty_rank": 43,
+        "dynasty_val": 2728,
+        "dynasty_rank": 64,
         "stats": [
           {
             "year": 2026,
@@ -2331,8 +2331,8 @@
         "ppg_half": 15.4,
         "ppg_ppr": 15.4,
         "ppg_std": 15.4,
-        "dynasty_val": 1793,
-        "dynasty_rank": 89,
+        "dynasty_val": 1988,
+        "dynasty_rank": 85,
         "stats": [
           {
             "year": 2026,
@@ -2387,13 +2387,13 @@
         "name": "Javonte Williams",
         "position": "RB",
         "team": "DAL",
-        "age": 26.6,
+        "age": 26.7,
         "ppg": 15.3,
         "ppg_half": 15.3,
         "ppg_ppr": 16.8,
         "ppg_std": 13.8,
-        "dynasty_val": 3242,
-        "dynasty_rank": 49,
+        "dynasty_val": 3245,
+        "dynasty_rank": 47,
         "stats": [
           {
             "year": 2026,
@@ -2453,7 +2453,7 @@
         "ppg_half": 15.2,
         "ppg_ppr": 18.5,
         "ppg_std": 11.8,
-        "dynasty_val": 7881,
+        "dynasty_val": 7864,
         "dynasty_rank": 7,
         "stats": [
           {
@@ -2515,7 +2515,7 @@
         "ppg_ppr": 15,
         "ppg_std": 15,
         "dynasty_val": 0,
-        "dynasty_rank": 1094,
+        "dynasty_rank": 1087,
         "stats": [
           {
             "year": 2026,
@@ -2570,13 +2570,13 @@
         "name": "Jameis Winston",
         "position": "QB",
         "team": "NYG",
-        "age": 32.9,
+        "age": 33,
         "ppg": 14.9,
         "ppg_half": 14.9,
         "ppg_ppr": 14.9,
         "ppg_std": 14.9,
         "dynasty_val": 126,
-        "dynasty_rank": 263,
+        "dynasty_rank": 269,
         "stats": [
           {
             "year": 2026,
@@ -2636,7 +2636,7 @@
         "ppg_half": 14.9,
         "ppg_ppr": 18.2,
         "ppg_std": 11.6,
-        "dynasty_val": 6218,
+        "dynasty_val": 6271,
         "dynasty_rank": 12,
         "stats": [
           {
@@ -2697,8 +2697,8 @@
         "ppg_half": 14.6,
         "ppg_ppr": 16,
         "ppg_std": 13.3,
-        "dynasty_val": 2362,
-        "dynasty_rank": 71,
+        "dynasty_val": 2353,
+        "dynasty_rank": 72,
         "stats": [
           {
             "year": 2026,
@@ -2758,8 +2758,8 @@
         "ppg_half": 14.4,
         "ppg_ppr": 14.4,
         "ppg_std": 14.4,
-        "dynasty_val": 2971,
-        "dynasty_rank": 55,
+        "dynasty_val": 2983,
+        "dynasty_rank": 53,
         "stats": [
           {
             "year": 2026,
@@ -2819,8 +2819,8 @@
         "ppg_half": 14.3,
         "ppg_ppr": 16,
         "ppg_std": 12.6,
-        "dynasty_val": 3421,
-        "dynasty_rank": 46,
+        "dynasty_val": 3422,
+        "dynasty_rank": 43,
         "stats": [
           {
             "year": 2026,
@@ -2881,7 +2881,7 @@
         "ppg_ppr": 14.2,
         "ppg_std": 14.2,
         "dynasty_val": 14,
-        "dynasty_rank": 356,
+        "dynasty_rank": 359,
         "stats": [
           {
             "year": 2026,
@@ -2936,13 +2936,13 @@
         "name": "Breece Hall",
         "position": "RB",
         "team": "NYJ",
-        "age": 25.5,
+        "age": 25.6,
         "ppg": 14.2,
         "ppg_half": 14.2,
         "ppg_ppr": 16.1,
         "ppg_std": 12.3,
-        "dynasty_val": 2745,
-        "dynasty_rank": 63,
+        "dynasty_val": 2765,
+        "dynasty_rank": 62,
         "stats": [
           {
             "year": 2026,
@@ -3002,8 +3002,8 @@
         "ppg_half": 14.2,
         "ppg_ppr": 14.2,
         "ppg_std": 14.2,
-        "dynasty_val": 1369,
-        "dynasty_rank": 105,
+        "dynasty_val": 1309,
+        "dynasty_rank": 106,
         "stats": [
           {
             "year": 2026,
@@ -3063,8 +3063,8 @@
         "ppg_half": 14.1,
         "ppg_ppr": 14.1,
         "ppg_std": 14.1,
-        "dynasty_val": 1651,
-        "dynasty_rank": 96,
+        "dynasty_val": 1623,
+        "dynasty_rank": 94,
         "stats": [
           {
             "year": 2026,
@@ -3124,8 +3124,8 @@
         "ppg_half": 14.1,
         "ppg_ppr": 14.1,
         "ppg_std": 14.1,
-        "dynasty_val": 1532,
-        "dynasty_rank": 98,
+        "dynasty_val": 1316,
+        "dynasty_rank": 105,
         "stats": [
           {
             "year": 2026,
@@ -3185,8 +3185,8 @@
         "ppg_half": 14.1,
         "ppg_ppr": 16.9,
         "ppg_std": 11.4,
-        "dynasty_val": 5311,
-        "dynasty_rank": 22,
+        "dynasty_val": 5337,
+        "dynasty_rank": 20,
         "stats": [
           {
             "year": 2026,
@@ -3246,8 +3246,8 @@
         "ppg_half": 14.1,
         "ppg_ppr": 14.1,
         "ppg_std": 14.1,
-        "dynasty_val": 137,
-        "dynasty_rank": 252,
+        "dynasty_val": 146,
+        "dynasty_rank": 249,
         "stats": [
           {
             "year": 2026,
@@ -3307,8 +3307,8 @@
         "ppg_half": 14,
         "ppg_ppr": 14,
         "ppg_std": 14,
-        "dynasty_val": 247,
-        "dynasty_rank": 194,
+        "dynasty_val": 250,
+        "dynasty_rank": 197,
         "stats": [
           {
             "year": 2026,
@@ -3354,7 +3354,7 @@
         "ppg_ppr": 14,
         "ppg_std": 14,
         "dynasty_val": 66,
-        "dynasty_rank": 296,
+        "dynasty_rank": 300,
         "stats": [
           {
             "year": 2026,
@@ -3414,8 +3414,8 @@
         "ppg_half": 13.9,
         "ppg_ppr": 15.4,
         "ppg_std": 12.4,
-        "dynasty_val": 2551,
-        "dynasty_rank": 66,
+        "dynasty_val": 2548,
+        "dynasty_rank": 65,
         "stats": [
           {
             "year": 2026,
@@ -3475,7 +3475,7 @@
         "ppg_half": 13.9,
         "ppg_ppr": 16.7,
         "ppg_std": 11.1,
-        "dynasty_val": 3854,
+        "dynasty_val": 3889,
         "dynasty_rank": 39,
         "stats": [
           {
@@ -3536,8 +3536,8 @@
         "ppg_half": 13.9,
         "ppg_ppr": 16.6,
         "ppg_std": 11.1,
-        "dynasty_val": 3998,
-        "dynasty_rank": 36,
+        "dynasty_val": 3950,
+        "dynasty_rank": 37,
         "stats": [
           {
             "year": 2026,
@@ -3598,7 +3598,7 @@
         "ppg_ppr": 13.8,
         "ppg_std": 13.8,
         "dynasty_val": 0,
-        "dynasty_rank": 3450,
+        "dynasty_rank": 3448,
         "stats": [
           {
             "year": 2026,
@@ -3658,8 +3658,8 @@
         "ppg_half": 13.8,
         "ppg_ppr": 13.8,
         "ppg_std": 13.8,
-        "dynasty_val": 235,
-        "dynasty_rank": 198,
+        "dynasty_val": 275,
+        "dynasty_rank": 188,
         "stats": [
           {
             "year": 2026,
@@ -3719,8 +3719,8 @@
         "ppg_half": 13.8,
         "ppg_ppr": 16.5,
         "ppg_std": 11.1,
-        "dynasty_val": 3805,
-        "dynasty_rank": 42,
+        "dynasty_val": 3818,
+        "dynasty_rank": 41,
         "stats": [
           {
             "year": 2026,
@@ -3780,8 +3780,8 @@
         "ppg_half": 13.8,
         "ppg_ppr": 13.8,
         "ppg_std": 13.8,
-        "dynasty_val": 665,
-        "dynasty_rank": 133,
+        "dynasty_val": 686,
+        "dynasty_rank": 131,
         "stats": [
           {
             "year": 2026,
@@ -3842,7 +3842,7 @@
         "ppg_ppr": 13.7,
         "ppg_std": 13.7,
         "dynasty_val": 0,
-        "dynasty_rank": 3005,
+        "dynasty_rank": 3001,
         "stats": [
           {
             "year": 2026,
@@ -3887,8 +3887,8 @@
         "ppg_half": 13.7,
         "ppg_ppr": 15.7,
         "ppg_std": 11.8,
-        "dynasty_val": 2280,
-        "dynasty_rank": 74,
+        "dynasty_val": 2337,
+        "dynasty_rank": 73,
         "stats": [
           {
             "year": 2026,
@@ -3948,8 +3948,8 @@
         "ppg_half": 13.7,
         "ppg_ppr": 13.7,
         "ppg_std": 13.7,
-        "dynasty_val": 3314,
-        "dynasty_rank": 48,
+        "dynasty_val": 3287,
+        "dynasty_rank": 45,
         "stats": [
           {
             "year": 2026,
@@ -4009,7 +4009,7 @@
         "ppg_half": 13.7,
         "ppg_ppr": 16.6,
         "ppg_std": 10.8,
-        "dynasty_val": 4194,
+        "dynasty_val": 4183,
         "dynasty_rank": 31,
         "stats": [
           {
@@ -4070,8 +4070,8 @@
         "ppg_half": 13.6,
         "ppg_ppr": 13.6,
         "ppg_std": 13.6,
-        "dynasty_val": 571,
-        "dynasty_rank": 139,
+        "dynasty_val": 577,
+        "dynasty_rank": 138,
         "stats": [
           {
             "year": 2026,
@@ -4131,7 +4131,7 @@
         "ppg_half": 13.6,
         "ppg_ppr": 16.9,
         "ppg_std": 10.3,
-        "dynasty_val": 7209,
+        "dynasty_val": 7061,
         "dynasty_rank": 10,
         "stats": [
           {
@@ -4192,8 +4192,8 @@
         "ppg_half": 13.6,
         "ppg_ppr": 13.6,
         "ppg_std": 13.6,
-        "dynasty_val": 4020,
-        "dynasty_rank": 35,
+        "dynasty_val": 4027,
+        "dynasty_rank": 34,
         "stats": [
           {
             "year": 2026,
@@ -4253,8 +4253,8 @@
         "ppg_half": 13.5,
         "ppg_ppr": 16.5,
         "ppg_std": 10.5,
-        "dynasty_val": 1348,
-        "dynasty_rank": 107,
+        "dynasty_val": 1345,
+        "dynasty_rank": 104,
         "stats": [
           {
             "year": 2026,
@@ -4315,7 +4315,7 @@
         "ppg_ppr": 13.5,
         "ppg_std": 13.5,
         "dynasty_val": 0,
-        "dynasty_rank": 1426,
+        "dynasty_rank": 1419,
         "stats": [
           {
             "year": 2026,
@@ -4375,8 +4375,8 @@
         "ppg_half": 13.5,
         "ppg_ppr": 14.9,
         "ppg_std": 12.1,
-        "dynasty_val": 3381,
-        "dynasty_rank": 47,
+        "dynasty_val": 3200,
+        "dynasty_rank": 49,
         "stats": [
           {
             "year": 2026,
@@ -4436,8 +4436,8 @@
         "ppg_half": 13.5,
         "ppg_ppr": 13.5,
         "ppg_std": 13.5,
-        "dynasty_val": 13,
-        "dynasty_rank": 363,
+        "dynasty_val": 0,
+        "dynasty_rank": 1065,
         "stats": [
           {
             "year": 2026,
@@ -4498,7 +4498,7 @@
         "ppg_ppr": 13.5,
         "ppg_std": 13.5,
         "dynasty_val": 14,
-        "dynasty_rank": 351,
+        "dynasty_rank": 353,
         "stats": [
           {
             "year": 2026,
@@ -4558,8 +4558,8 @@
         "ppg_half": 13.5,
         "ppg_ppr": 13.5,
         "ppg_std": 13.5,
-        "dynasty_val": 12,
-        "dynasty_rank": 382,
+        "dynasty_val": 10,
+        "dynasty_rank": 397,
         "stats": [
           {
             "year": 2026,
@@ -4619,8 +4619,8 @@
         "ppg_half": 13.5,
         "ppg_ppr": 16,
         "ppg_std": 11,
-        "dynasty_val": 1947,
-        "dynasty_rank": 84,
+        "dynasty_val": 1967,
+        "dynasty_rank": 86,
         "stats": [
           {
             "year": 2026,
@@ -4680,8 +4680,8 @@
         "ppg_half": 13.4,
         "ppg_ppr": 16.5,
         "ppg_std": 10.4,
-        "dynasty_val": 4061,
-        "dynasty_rank": 33,
+        "dynasty_val": 4027,
+        "dynasty_rank": 35,
         "stats": [
           {
             "year": 2026,
@@ -4741,8 +4741,8 @@
         "ppg_half": 13.4,
         "ppg_ppr": 16.2,
         "ppg_std": 10.6,
-        "dynasty_val": 3976,
-        "dynasty_rank": 37,
+        "dynasty_val": 3963,
+        "dynasty_rank": 36,
         "stats": [
           {
             "year": 2026,
@@ -4802,8 +4802,8 @@
         "ppg_half": 13.3,
         "ppg_ppr": 13.3,
         "ppg_std": 13.3,
-        "dynasty_val": 302,
-        "dynasty_rank": 169,
+        "dynasty_val": 361,
+        "dynasty_rank": 159,
         "stats": [
           {
             "year": 2026,
@@ -4863,8 +4863,8 @@
         "ppg_half": 13.3,
         "ppg_ppr": 13.9,
         "ppg_std": 12.7,
-        "dynasty_val": 1842,
-        "dynasty_rank": 88,
+        "dynasty_val": 1774,
+        "dynasty_rank": 92,
         "stats": [
           {
             "year": 2026,
@@ -4924,8 +4924,8 @@
         "ppg_half": 13.3,
         "ppg_ppr": 16.2,
         "ppg_std": 10.3,
-        "dynasty_val": 2873,
-        "dynasty_rank": 59,
+        "dynasty_val": 2832,
+        "dynasty_rank": 58,
         "stats": [
           {
             "year": 2026,
@@ -4985,8 +4985,8 @@
         "ppg_half": 13.3,
         "ppg_ppr": 16.2,
         "ppg_std": 10.4,
-        "dynasty_val": 4123,
-        "dynasty_rank": 32,
+        "dynasty_val": 4109,
+        "dynasty_rank": 33,
         "stats": [
           {
             "year": 2026,
@@ -5046,7 +5046,7 @@
         "ppg_half": 13.2,
         "ppg_ppr": 17.1,
         "ppg_std": 9.3,
-        "dynasty_val": 5971,
+        "dynasty_val": 5987,
         "dynasty_rank": 18,
         "stats": [
           {
@@ -5107,8 +5107,8 @@
         "ppg_half": 13.2,
         "ppg_ppr": 15.5,
         "ppg_std": 11,
-        "dynasty_val": 4816,
-        "dynasty_rank": 28,
+        "dynasty_val": 4993,
+        "dynasty_rank": 25,
         "stats": [
           {
             "year": 2026,
@@ -5168,8 +5168,8 @@
         "ppg_half": 13.1,
         "ppg_ppr": 13.1,
         "ppg_std": 13.1,
-        "dynasty_val": 61,
-        "dynasty_rank": 299,
+        "dynasty_val": 63,
+        "dynasty_rank": 304,
         "stats": [
           {
             "year": 2026,
@@ -5229,7 +5229,7 @@
         "ppg_half": 13.1,
         "ppg_ppr": 16.1,
         "ppg_std": 10.1,
-        "dynasty_val": 2052,
+        "dynasty_val": 2042,
         "dynasty_rank": 81,
         "stats": [
           {
@@ -5290,8 +5290,8 @@
         "ppg_half": 13.1,
         "ppg_ppr": 13.1,
         "ppg_std": 13.1,
-        "dynasty_val": 150,
-        "dynasty_rank": 234,
+        "dynasty_val": 160,
+        "dynasty_rank": 233,
         "stats": [
           {
             "year": 2026,
@@ -5351,8 +5351,8 @@
         "ppg_half": 13,
         "ppg_ppr": 14.4,
         "ppg_std": 11.6,
-        "dynasty_val": 1904,
-        "dynasty_rank": 85,
+        "dynasty_val": 1915,
+        "dynasty_rank": 88,
         "stats": [
           {
             "year": 2026,
@@ -5407,12 +5407,12 @@
         "name": "Josh Jacobs",
         "position": "RB",
         "team": "GB",
-        "age": 28.8,
+        "age": 28.9,
         "ppg": 13,
         "ppg_half": 13,
         "ppg_ppr": 14.3,
         "ppg_std": 11.6,
-        "dynasty_val": 2095,
+        "dynasty_val": 2233,
         "dynasty_rank": 78,
         "stats": [
           {
@@ -5473,8 +5473,8 @@
         "ppg_half": 13,
         "ppg_ppr": 16.1,
         "ppg_std": 10,
-        "dynasty_val": 3124,
-        "dynasty_rank": 52,
+        "dynasty_val": 3280,
+        "dynasty_rank": 46,
         "stats": [
           {
             "year": 2026,
@@ -5535,7 +5535,7 @@
         "ppg_ppr": 12.9,
         "ppg_std": 12.9,
         "dynasty_val": 0,
-        "dynasty_rank": 1470,
+        "dynasty_rank": 1463,
         "stats": [
           {
             "year": 2026,
@@ -5580,8 +5580,8 @@
         "ppg_half": 12.9,
         "ppg_ppr": 14.3,
         "ppg_std": 11.4,
-        "dynasty_val": 1481,
-        "dynasty_rank": 101,
+        "dynasty_val": 1553,
+        "dynasty_rank": 95,
         "stats": [
           {
             "year": 2026,
@@ -5641,8 +5641,8 @@
         "ppg_half": 12.9,
         "ppg_ppr": 13.9,
         "ppg_std": 11.9,
-        "dynasty_val": 2805,
-        "dynasty_rank": 61,
+        "dynasty_val": 2813,
+        "dynasty_rank": 60,
         "stats": [
           {
             "year": 2026,
@@ -5703,7 +5703,7 @@
         "ppg_ppr": 12.8,
         "ppg_std": 12.8,
         "dynasty_val": 19,
-        "dynasty_rank": 341,
+        "dynasty_rank": 340,
         "stats": [
           {
             "year": 2026,
@@ -5743,13 +5743,13 @@
         "name": "Jeremiyah Love",
         "position": "RB",
         "team": "ARI",
-        "age": 21.5,
+        "age": 21.6,
         "ppg": 12.8,
         "ppg_half": 12.8,
         "ppg_ppr": 14.2,
         "ppg_std": 11.5,
-        "dynasty_val": 4985,
-        "dynasty_rank": 25,
+        "dynasty_val": 4127,
+        "dynasty_rank": 32,
         "stats": [
           {
             "year": 2026,
@@ -5809,8 +5809,8 @@
         "ppg_half": 12.7,
         "ppg_ppr": 15.3,
         "ppg_std": 10.1,
-        "dynasty_val": 3832,
-        "dynasty_rank": 41,
+        "dynasty_val": 3841,
+        "dynasty_rank": 40,
         "stats": [
           {
             "year": 2026,
@@ -5870,8 +5870,8 @@
         "ppg_half": 12.6,
         "ppg_ppr": 12.6,
         "ppg_std": 12.6,
-        "dynasty_val": 44,
-        "dynasty_rank": 314,
+        "dynasty_val": 48,
+        "dynasty_rank": 311,
         "stats": [
           {
             "year": 2026,
@@ -5916,8 +5916,8 @@
         "ppg_half": 12.6,
         "ppg_ppr": 12.6,
         "ppg_std": 12.6,
-        "dynasty_val": 328,
-        "dynasty_rank": 163,
+        "dynasty_val": 335,
+        "dynasty_rank": 162,
         "stats": [
           {
             "year": 2026,
