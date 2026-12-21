@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T15:40:55.823Z",
+  "generatedAt": "2026-12-21T19:48:39.972Z",
   "data": {
     "rankings": [
       {
@@ -13,7 +13,7 @@
         "ppg_half": 22.1,
         "ppg_ppr": 22.1,
         "ppg_std": 22.1,
-        "dynasty_val": 9796,
+        "dynasty_val": 9850,
         "dynasty_rank": 3,
         "stats": [
           {
@@ -74,7 +74,7 @@
         "ppg_half": 21.1,
         "ppg_ppr": 21.1,
         "ppg_std": 21.1,
-        "dynasty_val": 8057,
+        "dynasty_val": 8110,
         "dynasty_rank": 6,
         "stats": [
           {
@@ -130,13 +130,13 @@
         "name": "Lamar Jackson",
         "position": "QB",
         "team": "BAL",
-        "age": 29.9,
+        "age": 30,
         "ppg": 21.1,
         "ppg_half": 21.1,
         "ppg_ppr": 21.1,
         "ppg_std": 21.1,
-        "dynasty_val": 4888,
-        "dynasty_rank": 27,
+        "dynasty_val": 4959,
+        "dynasty_rank": 25,
         "stats": [
           {
             "year": 2026,
@@ -257,7 +257,7 @@
         "ppg_half": 20,
         "ppg_ppr": 22.1,
         "ppg_std": 17.9,
-        "dynasty_val": 9586,
+        "dynasty_val": 9583,
         "dynasty_rank": 4,
         "stats": [
           {
@@ -318,8 +318,8 @@
         "ppg_half": 19.3,
         "ppg_ppr": 19.3,
         "ppg_std": 19.3,
-        "dynasty_val": 7774,
-        "dynasty_rank": 8,
+        "dynasty_val": 7977,
+        "dynasty_rank": 7,
         "stats": [
           {
             "year": 2026,
@@ -379,7 +379,7 @@
         "ppg_half": 19.2,
         "ppg_ppr": 19.2,
         "ppg_std": 19.2,
-        "dynasty_val": 6752,
+        "dynasty_val": 6783,
         "dynasty_rank": 11,
         "stats": [
           {
@@ -440,8 +440,8 @@
         "ppg_half": 18.9,
         "ppg_ppr": 18.9,
         "ppg_std": 18.9,
-        "dynasty_val": 6003,
-        "dynasty_rank": 17,
+        "dynasty_val": 6094,
+        "dynasty_rank": 16,
         "stats": [
           {
             "year": 2026,
@@ -501,8 +501,8 @@
         "ppg_half": 18.8,
         "ppg_ppr": 18.8,
         "ppg_std": 18.8,
-        "dynasty_val": 5246,
-        "dynasty_rank": 22,
+        "dynasty_val": 5218,
+        "dynasty_rank": 23,
         "stats": [
           {
             "year": 2026,
@@ -562,7 +562,7 @@
         "ppg_half": 18.6,
         "ppg_ppr": 18.6,
         "ppg_std": 18.6,
-        "dynasty_val": 5478,
+        "dynasty_val": 5550,
         "dynasty_rank": 19,
         "stats": [
           {
@@ -623,7 +623,7 @@
         "ppg_half": 18.5,
         "ppg_ppr": 18.5,
         "ppg_std": 18.5,
-        "dynasty_val": 3688,
+        "dynasty_val": 3703,
         "dynasty_rank": 42,
         "stats": [
           {
@@ -684,8 +684,8 @@
         "ppg_half": 18.4,
         "ppg_ppr": 18.4,
         "ppg_std": 18.4,
-        "dynasty_val": 6004,
-        "dynasty_rank": 16,
+        "dynasty_val": 6060,
+        "dynasty_rank": 17,
         "stats": [
           {
             "year": 2026,
@@ -745,8 +745,8 @@
         "ppg_half": 18.4,
         "ppg_ppr": 20.6,
         "ppg_std": 16.3,
-        "dynasty_val": 4666,
-        "dynasty_rank": 28,
+        "dynasty_val": 4397,
+        "dynasty_rank": 29,
         "stats": [
           {
             "year": 2026,
@@ -797,67 +797,6 @@
       },
       {
         "rank": 14,
-        "sleeper_id": "9229",
-        "name": "Anthony Richardson Sr.",
-        "position": "QB",
-        "team": "IND",
-        "age": 24.6,
-        "ppg": 18.3,
-        "ppg_half": 18.3,
-        "ppg_ppr": 18.3,
-        "ppg_std": 18.3,
-        "dynasty_val": 952,
-        "dynasty_rank": 123,
-        "stats": [
-          {
-            "year": 2026,
-            "games": 13,
-            "pass_yd": 2450,
-            "pass_td": 14,
-            "int": 13,
-            "rush_yd": 680,
-            "rush_td": 7,
-            "rec": 0,
-            "rec_yd": 0,
-            "rec_td": 0,
-            "ppg_std": 18.3,
-            "ppg_half": 18.3,
-            "ppg_ppr": 18.3
-          },
-          {
-            "year": 2027,
-            "games": 14,
-            "pass_yd": 2850,
-            "pass_td": 18,
-            "int": 12,
-            "rush_yd": 750,
-            "rush_td": 9,
-            "rec": 0,
-            "rec_yd": 0,
-            "rec_td": 0,
-            "ppg_std": 20.8,
-            "ppg_half": 20.8,
-            "ppg_ppr": 20.8
-          },
-          {
-            "year": 2028,
-            "games": 15,
-            "pass_yd": 3100,
-            "pass_td": 21,
-            "int": 11,
-            "rush_yd": 720,
-            "rush_td": 8,
-            "rec": 0,
-            "rec_yd": 0,
-            "rec_td": 0,
-            "ppg_std": 20.4,
-            "ppg_half": 20.4,
-            "ppg_ppr": 20.4
-          }
-        ]
-      },
-      {
-        "rank": 15,
         "sleeper_id": "9488",
         "name": "Jaxon Smith-Njigba",
         "position": "WR",
@@ -867,7 +806,7 @@
         "ppg_half": 18.2,
         "ppg_ppr": 21.7,
         "ppg_std": 14.7,
-        "dynasty_val": 9958,
+        "dynasty_val": 9959,
         "dynasty_rank": 2,
         "stats": [
           {
@@ -918,7 +857,7 @@
         ]
       },
       {
-        "rank": 16,
+        "rank": 15,
         "sleeper_id": "7564",
         "name": "Ja'Marr Chase",
         "position": "WR",
@@ -928,7 +867,7 @@
         "ppg_half": 18.1,
         "ppg_ppr": 21.8,
         "ppg_std": 14.5,
-        "dynasty_val": 9438,
+        "dynasty_val": 9370,
         "dynasty_rank": 5,
         "stats": [
           {
@@ -979,6 +918,67 @@
         ]
       },
       {
+        "rank": 16,
+        "sleeper_id": "9229",
+        "name": "Anthony Richardson Sr.",
+        "position": "QB",
+        "team": "IND",
+        "age": 24.6,
+        "ppg": 17.9,
+        "ppg_half": 17.9,
+        "ppg_ppr": 17.9,
+        "ppg_std": 17.9,
+        "dynasty_val": 786,
+        "dynasty_rank": 129,
+        "stats": [
+          {
+            "year": 2026,
+            "games": 14,
+            "pass_yd": 2800,
+            "pass_td": 15,
+            "int": 14,
+            "rush_yd": 650,
+            "rush_td": 7,
+            "rec": 0,
+            "rec_yd": 0,
+            "rec_td": 0,
+            "ppg_std": 17.9,
+            "ppg_half": 17.9,
+            "ppg_ppr": 17.9
+          },
+          {
+            "year": 2027,
+            "games": 15,
+            "pass_yd": 3100,
+            "pass_td": 18,
+            "int": 12,
+            "rush_yd": 750,
+            "rush_td": 9,
+            "rec": 0,
+            "rec_yd": 0,
+            "rec_td": 0,
+            "ppg_std": 20.1,
+            "ppg_half": 20.1,
+            "ppg_ppr": 20.1
+          },
+          {
+            "year": 2028,
+            "games": 14,
+            "pass_yd": 3300,
+            "pass_td": 20,
+            "int": 11,
+            "rush_yd": 700,
+            "rush_td": 8,
+            "rec": 0,
+            "rec_yd": 0,
+            "rec_td": 0,
+            "ppg_std": 22,
+            "ppg_half": 22,
+            "ppg_ppr": 22
+          }
+        ]
+      },
+      {
         "rank": 17,
         "sleeper_id": "8151",
         "name": "Kenneth Walker III",
@@ -989,7 +989,7 @@
         "ppg_half": 17.9,
         "ppg_ppr": 19.6,
         "ppg_std": 16.2,
-        "dynasty_val": 6099,
+        "dynasty_val": 6162,
         "dynasty_rank": 15,
         "stats": [
           {
@@ -1050,7 +1050,7 @@
         "ppg_half": 17.7,
         "ppg_ppr": 21.2,
         "ppg_std": 14.2,
-        "dynasty_val": 7617,
+        "dynasty_val": 7671,
         "dynasty_rank": 9,
         "stats": [
           {
@@ -1111,8 +1111,8 @@
         "ppg_half": 17.6,
         "ppg_ppr": 18.9,
         "ppg_std": 16.4,
-        "dynasty_val": 2728,
-        "dynasty_rank": 64,
+        "dynasty_val": 2932,
+        "dynasty_rank": 54,
         "stats": [
           {
             "year": 2026,
@@ -1163,67 +1163,6 @@
       },
       {
         "rank": 20,
-        "sleeper_id": "11557",
-        "name": "Joe Milton",
-        "position": "QB",
-        "team": "PHI",
-        "age": 26.8,
-        "ppg": 17.6,
-        "ppg_half": 17.6,
-        "ppg_ppr": 17.6,
-        "ppg_std": 17.6,
-        "dynasty_val": 564,
-        "dynasty_rank": 139,
-        "stats": [
-          {
-            "year": 2026,
-            "games": 8,
-            "pass_yd": 1650,
-            "pass_td": 11,
-            "int": 8,
-            "rush_yd": 285,
-            "rush_td": 3,
-            "rec": 0,
-            "rec_yd": 0,
-            "rec_td": 0,
-            "ppg_std": 17.6,
-            "ppg_half": 17.6,
-            "ppg_ppr": 17.6
-          },
-          {
-            "year": 2027,
-            "games": 4,
-            "pass_yd": 820,
-            "pass_td": 5,
-            "int": 4,
-            "rush_yd": 140,
-            "rush_td": 1,
-            "rec": 0,
-            "rec_yd": 0,
-            "rec_td": 0,
-            "ppg_std": 16.2,
-            "ppg_half": 16.2,
-            "ppg_ppr": 16.2
-          },
-          {
-            "year": 2028,
-            "games": 2,
-            "pass_yd": 410,
-            "pass_td": 2,
-            "int": 3,
-            "rush_yd": 65,
-            "rush_td": 0,
-            "rec": 0,
-            "rec_yd": 0,
-            "rec_td": 0,
-            "ppg_std": 12.5,
-            "ppg_half": 12.5,
-            "ppg_ppr": 12.5
-          }
-        ]
-      },
-      {
-        "rank": 21,
         "sleeper_id": "9758",
         "name": "C.J. Stroud",
         "position": "QB",
@@ -1233,7 +1172,7 @@
         "ppg_half": 17.4,
         "ppg_ppr": 17.4,
         "ppg_std": 17.4,
-        "dynasty_val": 4912,
+        "dynasty_val": 4915,
         "dynasty_rank": 26,
         "stats": [
           {
@@ -1284,7 +1223,7 @@
         ]
       },
       {
-        "rank": 22,
+        "rank": 21,
         "sleeper_id": "9226",
         "name": "De'Von Achane",
         "position": "RB",
@@ -1294,8 +1233,8 @@
         "ppg_half": 17.2,
         "ppg_ppr": 19.4,
         "ppg_std": 15,
-        "dynasty_val": 3401,
-        "dynasty_rank": 44,
+        "dynasty_val": 3461,
+        "dynasty_rank": 43,
         "stats": [
           {
             "year": 2026,
@@ -1345,6 +1284,67 @@
         ]
       },
       {
+        "rank": 22,
+        "sleeper_id": "1166",
+        "name": "Kirk Cousins",
+        "position": "QB",
+        "team": "MIN",
+        "age": 38.3,
+        "ppg": 17.2,
+        "ppg_half": 17.2,
+        "ppg_ppr": 17.2,
+        "ppg_std": 17.2,
+        "dynasty_val": 1145,
+        "dynasty_rank": 114,
+        "stats": [
+          {
+            "year": 2026,
+            "games": 13,
+            "pass_yd": 3350,
+            "pass_td": 25,
+            "int": 12,
+            "rush_yd": 20,
+            "rush_td": 2,
+            "rec": 0,
+            "rec_yd": 0,
+            "rec_td": 0,
+            "ppg_std": 17.2,
+            "ppg_half": 17.2,
+            "ppg_ppr": 17.2
+          },
+          {
+            "year": 2027,
+            "games": 11,
+            "pass_yd": 2650,
+            "pass_td": 17,
+            "int": 10,
+            "rush_yd": 10,
+            "rush_td": 0,
+            "rec": 0,
+            "rec_yd": 0,
+            "rec_td": 0,
+            "ppg_std": 14.1,
+            "ppg_half": 14.1,
+            "ppg_ppr": 14.1
+          },
+          {
+            "year": 2028,
+            "games": 6,
+            "pass_yd": 1200,
+            "pass_td": 7,
+            "int": 6,
+            "rush_yd": 0,
+            "rush_td": 0,
+            "rec": 0,
+            "rec_yd": 0,
+            "rec_td": 0,
+            "ppg_std": 10.7,
+            "ppg_half": 10.7,
+            "ppg_ppr": 10.7
+          }
+        ]
+      },
+      {
         "rank": 23,
         "sleeper_id": "6797",
         "name": "Justin Herbert",
@@ -1355,7 +1355,7 @@
         "ppg_half": 17.1,
         "ppg_ppr": 17.1,
         "ppg_std": 17.1,
-        "dynasty_val": 3056,
+        "dynasty_val": 3034,
         "dynasty_rank": 52,
         "stats": [
           {
@@ -1416,8 +1416,8 @@
         "ppg_half": 17,
         "ppg_ppr": 20.4,
         "ppg_std": 13.6,
-        "dynasty_val": 6210,
-        "dynasty_rank": 13,
+        "dynasty_val": 6235,
+        "dynasty_rank": 14,
         "stats": [
           {
             "year": 2026,
@@ -1468,62 +1468,62 @@
       },
       {
         "rank": 25,
-        "sleeper_id": "5854",
-        "name": "Drew Lock",
+        "sleeper_id": "11557",
+        "name": "Joe Milton",
         "position": "QB",
-        "team": "SEA",
-        "age": 30.1,
-        "ppg": 16.6,
-        "ppg_half": 16.6,
-        "ppg_ppr": 16.6,
-        "ppg_std": 16.6,
-        "dynasty_val": 182,
-        "dynasty_rank": 219,
+        "team": "PHI",
+        "age": 26.8,
+        "ppg": 16.7,
+        "ppg_half": 16.7,
+        "ppg_ppr": 16.7,
+        "ppg_std": 16.7,
+        "dynasty_val": 540,
+        "dynasty_rank": 141,
         "stats": [
           {
             "year": 2026,
-            "games": 4,
-            "pass_yd": 837,
-            "pass_td": 7,
-            "int": 0,
-            "rush_yd": 49,
-            "rush_td": 0,
+            "games": 6,
+            "pass_yd": 1240,
+            "pass_td": 8,
+            "int": 5,
+            "rush_yd": 165,
+            "rush_td": 2,
             "rec": 0,
             "rec_yd": 0,
             "rec_td": 0,
-            "ppg_std": 16.6,
-            "ppg_half": 16.6,
-            "ppg_ppr": 16.6
+            "ppg_std": 16.7,
+            "ppg_half": 16.7,
+            "ppg_ppr": 16.7
           },
           {
             "year": 2027,
-            "games": 2,
-            "pass_yd": 410,
-            "pass_td": 3,
-            "int": 2,
-            "rush_yd": 20,
-            "rush_td": 0,
+            "games": 3,
+            "pass_yd": 620,
+            "pass_td": 4,
+            "int": 3,
+            "rush_yd": 75,
+            "rush_td": 1,
             "rec": 0,
             "rec_yd": 0,
             "rec_td": 0,
-            "ppg_std": 13.2,
-            "ppg_half": 13.2,
-            "ppg_ppr": 13.2
+            "ppg_std": 16.1,
+            "ppg_half": 16.1,
+            "ppg_ppr": 16.1
           },
           {
             "year": 2028,
-            "games": 1,
-            "pass_yd": 180,
-            "pass_td": 1,
-            "int": 1,
-            "rush_yd": 5,
+            "games": 2,
+            "pass_yd": 410,
+            "pass_td": 2,
+            "int": 2,
+            "rush_yd": 40,
             "rush_td": 0,
             "rec": 0,
             "rec_yd": 0,
             "rec_td": 0,
-            "ppg_std": 9.7,
-            "ppg_half": 9.7,
-            "ppg_ppr": 9.7
+            "ppg_std": 12.2,
+            "ppg_half": 12.2,
+            "ppg_ppr": 12.2
           }
         ]
       },
@@ -1538,7 +1538,7 @@
         "ppg_half": 16.6,
         "ppg_ppr": 16.6,
         "ppg_std": 16.6,
-        "dynasty_val": 3147,
+        "dynasty_val": 3140,
         "dynasty_rank": 50,
         "stats": [
           {
@@ -1590,67 +1590,6 @@
       },
       {
         "rank": 27,
-        "sleeper_id": "12510",
-        "name": "Jalen Milroe",
-        "position": "QB",
-        "team": "SEA",
-        "age": 24,
-        "ppg": 16.5,
-        "ppg_half": 16.5,
-        "ppg_ppr": 16.5,
-        "ppg_std": 16.5,
-        "dynasty_val": 155,
-        "dynasty_rank": 240,
-        "stats": [
-          {
-            "year": 2026,
-            "games": 4,
-            "pass_yd": 650,
-            "pass_td": 4,
-            "int": 3,
-            "rush_yd": 180,
-            "rush_td": 2,
-            "rec": 0,
-            "rec_yd": 0,
-            "rec_td": 0,
-            "ppg_std": 16.5,
-            "ppg_half": 16.5,
-            "ppg_ppr": 16.5
-          },
-          {
-            "year": 2027,
-            "games": 14,
-            "pass_yd": 2850,
-            "pass_td": 18,
-            "int": 12,
-            "rush_yd": 620,
-            "rush_td": 6,
-            "rec": 0,
-            "rec_yd": 0,
-            "rec_td": 0,
-            "ppg_std": 18.6,
-            "ppg_half": 18.6,
-            "ppg_ppr": 18.6
-          },
-          {
-            "year": 2028,
-            "games": 16,
-            "pass_yd": 3300,
-            "pass_td": 21,
-            "int": 14,
-            "rush_yd": 710,
-            "rush_td": 8,
-            "rec": 0,
-            "rec_yd": 0,
-            "rec_td": 0,
-            "ppg_std": 19.2,
-            "ppg_half": 19.2,
-            "ppg_ppr": 19.2
-          }
-        ]
-      },
-      {
-        "rank": 28,
         "sleeper_id": "11563",
         "name": "Bo Nix",
         "position": "QB",
@@ -1660,8 +1599,8 @@
         "ppg_half": 16.4,
         "ppg_ppr": 16.4,
         "ppg_std": 16.4,
-        "dynasty_val": 2731,
-        "dynasty_rank": 63,
+        "dynasty_val": 2768,
+        "dynasty_rank": 60,
         "stats": [
           {
             "year": 2026,
@@ -1711,7 +1650,7 @@
         ]
       },
       {
-        "rank": 29,
+        "rank": 28,
         "sleeper_id": "9493",
         "name": "Puka Nacua",
         "position": "WR",
@@ -1721,8 +1660,8 @@
         "ppg_half": 16.3,
         "ppg_ppr": 20,
         "ppg_std": 12.7,
-        "dynasty_val": 6191,
-        "dynasty_rank": 14,
+        "dynasty_val": 6294,
+        "dynasty_rank": 13,
         "stats": [
           {
             "year": 2026,
@@ -1772,6 +1711,67 @@
         ]
       },
       {
+        "rank": 29,
+        "sleeper_id": "4017",
+        "name": "Deshaun Watson",
+        "position": "QB",
+        "team": "CLE",
+        "age": 31.3,
+        "ppg": 16.1,
+        "ppg_half": 16.1,
+        "ppg_ppr": 16.1,
+        "ppg_std": 16.1,
+        "dynasty_val": 585,
+        "dynasty_rank": 136,
+        "stats": [
+          {
+            "year": 2026,
+            "games": 10,
+            "pass_yd": 2388,
+            "pass_td": 8,
+            "int": 4,
+            "rush_yd": 292,
+            "rush_td": 2,
+            "rec": 0,
+            "rec_yd": 0,
+            "rec_td": 0,
+            "ppg_std": 16.1,
+            "ppg_half": 16.1,
+            "ppg_ppr": 16.1
+          },
+          {
+            "year": 2027,
+            "games": 5,
+            "pass_yd": 1150,
+            "pass_td": 5,
+            "int": 6,
+            "rush_yd": 110,
+            "rush_td": 1,
+            "rec": 0,
+            "rec_yd": 0,
+            "rec_td": 0,
+            "ppg_std": 14.2,
+            "ppg_half": 14.2,
+            "ppg_ppr": 14.2
+          },
+          {
+            "year": 2028,
+            "games": 2,
+            "pass_yd": 420,
+            "pass_td": 2,
+            "int": 3,
+            "rush_yd": 35,
+            "rush_td": 0,
+            "rec": 0,
+            "rec_yd": 0,
+            "rec_td": 0,
+            "ppg_std": 11.2,
+            "ppg_half": 11.2,
+            "ppg_ppr": 11.2
+          }
+        ]
+      },
+      {
         "rank": 30,
         "sleeper_id": "11566",
         "name": "Jayden Daniels",
@@ -1782,8 +1782,8 @@
         "ppg_half": 16.1,
         "ppg_ppr": 16.1,
         "ppg_std": 16.1,
-        "dynasty_val": 5151,
-        "dynasty_rank": 24,
+        "dynasty_val": 5329,
+        "dynasty_rank": 22,
         "stats": [
           {
             "year": 2026,
@@ -1843,8 +1843,8 @@
         "ppg_half": 16,
         "ppg_ppr": 16,
         "ppg_std": 16,
-        "dynasty_val": 2512,
-        "dynasty_rank": 67,
+        "dynasty_val": 2503,
+        "dynasty_rank": 66,
         "stats": [
           {
             "year": 2026,
@@ -1904,8 +1904,8 @@
         "ppg_half": 15.9,
         "ppg_ppr": 15.9,
         "ppg_std": 15.9,
-        "dynasty_val": 2912,
-        "dynasty_rank": 55,
+        "dynasty_val": 2839,
+        "dynasty_rank": 58,
         "stats": [
           {
             "year": 2026,
@@ -1965,7 +1965,7 @@
         "ppg_half": 15.8,
         "ppg_ppr": 15.8,
         "ppg_std": 15.8,
-        "dynasty_val": 2983,
+        "dynasty_val": 2994,
         "dynasty_rank": 53,
         "stats": [
           {
@@ -2026,8 +2026,8 @@
         "ppg_half": 15.8,
         "ppg_ppr": 15.8,
         "ppg_std": 15.8,
-        "dynasty_val": 9,
-        "dynasty_rank": 419,
+        "dynasty_val": 10,
+        "dynasty_rank": 444,
         "stats": [
           {
             "year": 2026,
@@ -2078,67 +2078,6 @@
       },
       {
         "rank": 35,
-        "sleeper_id": "1166",
-        "name": "Kirk Cousins",
-        "position": "QB",
-        "team": "MIN",
-        "age": 38.3,
-        "ppg": 15.8,
-        "ppg_half": 15.8,
-        "ppg_ppr": 15.8,
-        "ppg_std": 15.8,
-        "dynasty_val": 1200,
-        "dynasty_rank": 111,
-        "stats": [
-          {
-            "year": 2026,
-            "games": 16,
-            "pass_yd": 4150,
-            "pass_td": 26,
-            "int": 12,
-            "rush_yd": 15,
-            "rush_td": 1,
-            "rec": 0,
-            "rec_yd": 0,
-            "rec_td": 0,
-            "ppg_std": 15.8,
-            "ppg_half": 15.8,
-            "ppg_ppr": 15.8
-          },
-          {
-            "year": 2027,
-            "games": 14,
-            "pass_yd": 3400,
-            "pass_td": 20,
-            "int": 13,
-            "rush_yd": 5,
-            "rush_td": 0,
-            "rec": 0,
-            "rec_yd": 0,
-            "rec_td": 0,
-            "ppg_std": 13.6,
-            "ppg_half": 13.6,
-            "ppg_ppr": 13.6
-          },
-          {
-            "year": 2028,
-            "games": 10,
-            "pass_yd": 2100,
-            "pass_td": 11,
-            "int": 9,
-            "rush_yd": 0,
-            "rush_td": 0,
-            "rec": 0,
-            "rec_yd": 0,
-            "rec_td": 0,
-            "ppg_std": 11,
-            "ppg_half": 11,
-            "ppg_ppr": 11
-          }
-        ]
-      },
-      {
-        "rank": 36,
         "sleeper_id": "7547",
         "name": "Amon-Ra St. Brown",
         "position": "WR",
@@ -2148,8 +2087,8 @@
         "ppg_half": 15.7,
         "ppg_ppr": 19.2,
         "ppg_std": 12.2,
-        "dynasty_val": 7864,
-        "dynasty_rank": 7,
+        "dynasty_val": 7904,
+        "dynasty_rank": 8,
         "stats": [
           {
             "year": 2026,
@@ -2199,68 +2138,68 @@
         ]
       },
       {
-        "rank": 37,
-        "sleeper_id": "421",
-        "name": "Matthew Stafford",
+        "rank": 36,
+        "sleeper_id": "4892",
+        "name": "Baker Mayfield",
         "position": "QB",
-        "team": "LAR",
-        "age": 38.9,
-        "ppg": 15.5,
-        "ppg_half": 15.5,
-        "ppg_ppr": 15.5,
-        "ppg_std": 15.5,
-        "dynasty_val": 1270,
-        "dynasty_rank": 107,
+        "team": "TB",
+        "age": 31.7,
+        "ppg": 15.7,
+        "ppg_half": 15.7,
+        "ppg_ppr": 15.7,
+        "ppg_std": 15.7,
+        "dynasty_val": 2116,
+        "dynasty_rank": 77,
         "stats": [
           {
             "year": 2026,
-            "games": 15,
-            "pass_yd": 3950,
+            "games": 16,
+            "pass_yd": 3850,
             "pass_td": 24,
             "int": 12,
-            "rush_yd": 25,
-            "rush_td": 0,
+            "rush_yd": 185,
+            "rush_td": 1,
             "rec": 0,
             "rec_yd": 0,
             "rec_td": 0,
-            "ppg_std": 15.5,
-            "ppg_half": 15.5,
-            "ppg_ppr": 15.5
+            "ppg_std": 15.7,
+            "ppg_half": 15.7,
+            "ppg_ppr": 15.7
           },
           {
             "year": 2027,
-            "games": 13,
-            "pass_yd": 3200,
-            "pass_td": 19,
-            "int": 10,
-            "rush_yd": 10,
-            "rush_td": 0,
+            "games": 17,
+            "pass_yd": 4100,
+            "pass_td": 27,
+            "int": 13,
+            "rush_yd": 150,
+            "rush_td": 1,
             "rec": 0,
             "rec_yd": 0,
             "rec_td": 0,
-            "ppg_std": 14.2,
-            "ppg_half": 14.2,
-            "ppg_ppr": 14.2
+            "ppg_std": 15.7,
+            "ppg_half": 15.7,
+            "ppg_ppr": 15.7
           },
           {
             "year": 2028,
-            "games": 8,
-            "pass_yd": 1850,
-            "pass_td": 11,
-            "int": 7,
-            "rush_yd": 5,
+            "games": 14,
+            "pass_yd": 3200,
+            "pass_td": 19,
+            "int": 14,
+            "rush_yd": 90,
             "rush_td": 0,
             "rec": 0,
             "rec_yd": 0,
             "rec_td": 0,
-            "ppg_std": 13.1,
-            "ppg_half": 13.1,
-            "ppg_ppr": 13.1
+            "ppg_std": 13.2,
+            "ppg_half": 13.2,
+            "ppg_ppr": 13.2
           }
         ]
       },
       {
-        "rank": 38,
+        "rank": 37,
         "sleeper_id": "13269",
         "name": "Fernando Mendoza",
         "position": "QB",
@@ -2270,8 +2209,8 @@
         "ppg_half": 15.5,
         "ppg_ppr": 15.5,
         "ppg_std": 15.5,
-        "dynasty_val": 4027,
-        "dynasty_rank": 34,
+        "dynasty_val": 4011,
+        "dynasty_rank": 35,
         "stats": [
           {
             "year": 2026,
@@ -2321,7 +2260,7 @@
         ]
       },
       {
-        "rank": 39,
+        "rank": 38,
         "sleeper_id": "12545",
         "name": "Tyler Shough",
         "position": "QB",
@@ -2331,8 +2270,8 @@
         "ppg_half": 15.5,
         "ppg_ppr": 15.5,
         "ppg_std": 15.5,
-        "dynasty_val": 2378,
-        "dynasty_rank": 69,
+        "dynasty_val": 2455,
+        "dynasty_rank": 68,
         "stats": [
           {
             "year": 2026,
@@ -2382,7 +2321,7 @@
         ]
       },
       {
-        "rank": 40,
+        "rank": 39,
         "sleeper_id": "7594",
         "name": "Chuba Hubbard",
         "position": "RB",
@@ -2392,7 +2331,7 @@
         "ppg_half": 15.4,
         "ppg_ppr": 16.9,
         "ppg_std": 13.9,
-        "dynasty_val": 3200,
+        "dynasty_val": 3190,
         "dynasty_rank": 49,
         "stats": [
           {
@@ -2443,68 +2382,7 @@
         ]
       },
       {
-        "rank": 41,
-        "sleeper_id": "4892",
-        "name": "Baker Mayfield",
-        "position": "QB",
-        "team": "TB",
-        "age": 31.7,
-        "ppg": 15.4,
-        "ppg_half": 15.4,
-        "ppg_ppr": 15.4,
-        "ppg_std": 15.4,
-        "dynasty_val": 1988,
-        "dynasty_rank": 85,
-        "stats": [
-          {
-            "year": 2026,
-            "games": 17,
-            "pass_yd": 3950,
-            "pass_td": 25,
-            "int": 12,
-            "rush_yd": 210,
-            "rush_td": 1,
-            "rec": 0,
-            "rec_yd": 0,
-            "rec_td": 0,
-            "ppg_std": 15.4,
-            "ppg_half": 15.4,
-            "ppg_ppr": 15.4
-          },
-          {
-            "year": 2027,
-            "games": 16,
-            "pass_yd": 3700,
-            "pass_td": 22,
-            "int": 13,
-            "rush_yd": 150,
-            "rush_td": 1,
-            "rec": 0,
-            "rec_yd": 0,
-            "rec_td": 0,
-            "ppg_std": 14.4,
-            "ppg_half": 14.4,
-            "ppg_ppr": 14.4
-          },
-          {
-            "year": 2028,
-            "games": 15,
-            "pass_yd": 3400,
-            "pass_td": 18,
-            "int": 14,
-            "rush_yd": 100,
-            "rush_td": 0,
-            "rec": 0,
-            "rec_yd": 0,
-            "rec_td": 0,
-            "ppg_std": 12.7,
-            "ppg_half": 12.7,
-            "ppg_ppr": 12.7
-          }
-        ]
-      },
-      {
-        "rank": 42,
+        "rank": 40,
         "sleeper_id": "8138",
         "name": "James Cook III",
         "position": "RB",
@@ -2514,7 +2392,7 @@
         "ppg_half": 15.2,
         "ppg_ppr": 16.5,
         "ppg_std": 13.9,
-        "dynasty_val": 5333,
+        "dynasty_val": 5341,
         "dynasty_rank": 21,
         "stats": [
           {
@@ -2565,7 +2443,68 @@
         ]
       },
       {
-        "rank": 43,
+        "rank": 41,
+        "sleeper_id": "421",
+        "name": "Matthew Stafford",
+        "position": "QB",
+        "team": "LAR",
+        "age": 38.9,
+        "ppg": 15.2,
+        "ppg_half": 15.2,
+        "ppg_ppr": 15.2,
+        "ppg_std": 15.2,
+        "dynasty_val": 1263,
+        "dynasty_rank": 107,
+        "stats": [
+          {
+            "year": 2026,
+            "games": 15,
+            "pass_yd": 3850,
+            "pass_td": 24,
+            "int": 12,
+            "rush_yd": 25,
+            "rush_td": 0,
+            "rec": 0,
+            "rec_yd": 0,
+            "rec_td": 0,
+            "ppg_std": 15.2,
+            "ppg_half": 15.2,
+            "ppg_ppr": 15.2
+          },
+          {
+            "year": 2027,
+            "games": 13,
+            "pass_yd": 3100,
+            "pass_td": 18,
+            "int": 11,
+            "rush_yd": 15,
+            "rush_td": 0,
+            "rec": 0,
+            "rec_yd": 0,
+            "rec_td": 0,
+            "ppg_std": 13.5,
+            "ppg_half": 13.5,
+            "ppg_ppr": 13.5
+          },
+          {
+            "year": 2028,
+            "games": 8,
+            "pass_yd": 1600,
+            "pass_td": 9,
+            "int": 7,
+            "rush_yd": 5,
+            "rush_td": 0,
+            "rec": 0,
+            "rec_yd": 0,
+            "rec_td": 0,
+            "ppg_std": 10.8,
+            "ppg_half": 10.8,
+            "ppg_ppr": 10.8
+          }
+        ]
+      },
+      {
+        "rank": 42,
         "sleeper_id": "11632",
         "name": "Malik Nabers",
         "position": "WR",
@@ -2575,7 +2514,7 @@
         "ppg_half": 15.2,
         "ppg_ppr": 18.6,
         "ppg_std": 11.8,
-        "dynasty_val": 6271,
+        "dynasty_val": 6349,
         "dynasty_rank": 12,
         "stats": [
           {
@@ -2626,7 +2565,7 @@
         ]
       },
       {
-        "rank": 44,
+        "rank": 43,
         "sleeper_id": "6813",
         "name": "Jonathan Taylor",
         "position": "RB",
@@ -2636,8 +2575,8 @@
         "ppg_half": 15.1,
         "ppg_ppr": 16.3,
         "ppg_std": 14,
-        "dynasty_val": 4303,
-        "dynasty_rank": 29,
+        "dynasty_val": 4292,
+        "dynasty_rank": 30,
         "stats": [
           {
             "year": 2026,
@@ -2687,7 +2626,129 @@
         ]
       },
       {
+        "rank": 44,
+        "sleeper_id": "5854",
+        "name": "Drew Lock",
+        "position": "QB",
+        "team": "SEA",
+        "age": 30.1,
+        "ppg": 15.1,
+        "ppg_half": 15.1,
+        "ppg_ppr": 15.1,
+        "ppg_std": 15.1,
+        "dynasty_val": 169,
+        "dynasty_rank": 231,
+        "stats": [
+          {
+            "year": 2026,
+            "games": 4,
+            "pass_yd": 837,
+            "pass_td": 7,
+            "int": 3,
+            "rush_yd": 49,
+            "rush_td": 0,
+            "rec": 0,
+            "rec_yd": 0,
+            "rec_td": 0,
+            "ppg_std": 15.1,
+            "ppg_half": 15.1,
+            "ppg_ppr": 15.1
+          },
+          {
+            "year": 2027,
+            "games": 3,
+            "pass_yd": 620,
+            "pass_td": 4,
+            "int": 3,
+            "rush_yd": 32,
+            "rush_td": 0,
+            "rec": 0,
+            "rec_yd": 0,
+            "rec_td": 0,
+            "ppg_std": 12.7,
+            "ppg_half": 12.7,
+            "ppg_ppr": 12.7
+          },
+          {
+            "year": 2028,
+            "games": 2,
+            "pass_yd": 410,
+            "pass_td": 2,
+            "int": 2,
+            "rush_yd": 18,
+            "rush_td": 0,
+            "rec": 0,
+            "rec_yd": 0,
+            "rec_td": 0,
+            "ppg_std": 11.1,
+            "ppg_half": 11.1,
+            "ppg_ppr": 11.1
+          }
+        ]
+      },
+      {
         "rank": 45,
+        "sleeper_id": "13275",
+        "name": "Ty Simpson",
+        "position": "QB",
+        "team": "LAR",
+        "age": 24,
+        "ppg": 15.1,
+        "ppg_half": 15.1,
+        "ppg_ppr": 15.1,
+        "ppg_std": 15.1,
+        "dynasty_val": 1322,
+        "dynasty_rank": 104,
+        "stats": [
+          {
+            "year": 2026,
+            "games": 4,
+            "pass_yd": 850,
+            "pass_td": 5,
+            "int": 3,
+            "rush_yd": 65,
+            "rush_td": 1,
+            "rec": 0,
+            "rec_yd": 0,
+            "rec_td": 0,
+            "ppg_std": 15.1,
+            "ppg_half": 15.1,
+            "ppg_ppr": 15.1
+          },
+          {
+            "year": 2027,
+            "games": 15,
+            "pass_yd": 3650,
+            "pass_td": 22,
+            "int": 12,
+            "rush_yd": 210,
+            "rush_td": 2,
+            "rec": 0,
+            "rec_yd": 0,
+            "rec_td": 0,
+            "ppg_std": 16.2,
+            "ppg_half": 16.2,
+            "ppg_ppr": 16.2
+          },
+          {
+            "year": 2028,
+            "games": 17,
+            "pass_yd": 4150,
+            "pass_td": 28,
+            "int": 11,
+            "rush_yd": 240,
+            "rush_td": 3,
+            "rec": 0,
+            "rec_yd": 0,
+            "rec_td": 0,
+            "ppg_std": 17.5,
+            "ppg_half": 17.5,
+            "ppg_ppr": 17.5
+          }
+        ]
+      },
+      {
+        "rank": 46,
         "sleeper_id": "13345",
         "name": "Jonah Coleman",
         "position": "RB",
@@ -2697,8 +2758,8 @@
         "ppg_half": 15,
         "ppg_ppr": 16.6,
         "ppg_std": 13.4,
-        "dynasty_val": 3422,
-        "dynasty_rank": 43,
+        "dynasty_val": 3371,
+        "dynasty_rank": 44,
         "stats": [
           {
             "year": 2026,
@@ -2748,7 +2809,7 @@
         ]
       },
       {
-        "rank": 46,
+        "rank": 47,
         "sleeper_id": "13306",
         "name": "Taylen Green",
         "position": "QB",
@@ -2759,7 +2820,7 @@
         "ppg_ppr": 15,
         "ppg_std": 15,
         "dynasty_val": 0,
-        "dynasty_rank": 1087,
+        "dynasty_rank": 1116,
         "stats": [
           {
             "year": 2026,
@@ -2809,7 +2870,7 @@
         ]
       },
       {
-        "rank": 47,
+        "rank": 48,
         "sleeper_id": "2306",
         "name": "Jameis Winston",
         "position": "QB",
@@ -2819,8 +2880,8 @@
         "ppg_half": 14.9,
         "ppg_ppr": 14.9,
         "ppg_std": 14.9,
-        "dynasty_val": 126,
-        "dynasty_rank": 269,
+        "dynasty_val": 134,
+        "dynasty_rank": 266,
         "stats": [
           {
             "year": 2026,
@@ -2870,7 +2931,7 @@
         ]
       },
       {
-        "rank": 48,
+        "rank": 49,
         "sleeper_id": "12501",
         "name": "Matthew Golden",
         "position": "WR",
@@ -2880,7 +2941,7 @@
         "ppg_half": 14.7,
         "ppg_ppr": 17.6,
         "ppg_std": 11.8,
-        "dynasty_val": 5337,
+        "dynasty_val": 5410,
         "dynasty_rank": 20,
         "stats": [
           {
@@ -2931,7 +2992,7 @@
         ]
       },
       {
-        "rank": 49,
+        "rank": 50,
         "sleeper_id": "8112",
         "name": "Drake London",
         "position": "WR",
@@ -2941,8 +3002,8 @@
         "ppg_half": 14.5,
         "ppg_ppr": 17.8,
         "ppg_std": 11.3,
-        "dynasty_val": 5175,
-        "dynasty_rank": 23,
+        "dynasty_val": 5125,
+        "dynasty_rank": 24,
         "stats": [
           {
             "year": 2026,
@@ -2992,7 +3053,7 @@
         ]
       },
       {
-        "rank": 50,
+        "rank": 51,
         "sleeper_id": "7588",
         "name": "Javonte Williams",
         "position": "RB",
@@ -3002,8 +3063,8 @@
         "ppg_half": 14.5,
         "ppg_ppr": 15.9,
         "ppg_std": 13.1,
-        "dynasty_val": 3245,
-        "dynasty_rank": 47,
+        "dynasty_val": 3201,
+        "dynasty_rank": 48,
         "stats": [
           {
             "year": 2026,
@@ -3053,7 +3114,7 @@
         ]
       },
       {
-        "rank": 51,
+        "rank": 52,
         "sleeper_id": "8155",
         "name": "Breece Hall",
         "position": "RB",
@@ -3063,8 +3124,8 @@
         "ppg_half": 14.2,
         "ppg_ppr": 16,
         "ppg_std": 12.5,
-        "dynasty_val": 2765,
-        "dynasty_rank": 62,
+        "dynasty_val": 2813,
+        "dynasty_rank": 59,
         "stats": [
           {
             "year": 2026,
@@ -3114,7 +3175,7 @@
         ]
       },
       {
-        "rank": 52,
+        "rank": 53,
         "sleeper_id": "7525",
         "name": "DeVonta Smith",
         "position": "WR",
@@ -3124,8 +3185,8 @@
         "ppg_half": 14.2,
         "ppg_ppr": 17.3,
         "ppg_std": 11.2,
-        "dynasty_val": 2832,
-        "dynasty_rank": 58,
+        "dynasty_val": 2742,
+        "dynasty_rank": 62,
         "stats": [
           {
             "year": 2026,
@@ -3175,7 +3236,7 @@
         ]
       },
       {
-        "rank": 53,
+        "rank": 54,
         "sleeper_id": "7083",
         "name": "Tyler Huntley",
         "position": "QB",
@@ -3185,8 +3246,8 @@
         "ppg_half": 14.2,
         "ppg_ppr": 14.2,
         "ppg_std": 14.2,
-        "dynasty_val": 14,
-        "dynasty_rank": 359,
+        "dynasty_val": 16,
+        "dynasty_rank": 366,
         "stats": [
           {
             "year": 2026,
@@ -3236,67 +3297,6 @@
         ]
       },
       {
-        "rank": 54,
-        "sleeper_id": "13275",
-        "name": "Ty Simpson",
-        "position": "QB",
-        "team": "LAR",
-        "age": 24,
-        "ppg": 14.2,
-        "ppg_half": 14.2,
-        "ppg_ppr": 14.2,
-        "ppg_std": 14.2,
-        "dynasty_val": 1309,
-        "dynasty_rank": 106,
-        "stats": [
-          {
-            "year": 2026,
-            "games": 3,
-            "pass_yd": 650,
-            "pass_td": 4,
-            "int": 2,
-            "rush_yd": 45,
-            "rush_td": 0,
-            "rec": 0,
-            "rec_yd": 0,
-            "rec_td": 0,
-            "ppg_std": 14.2,
-            "ppg_half": 14.2,
-            "ppg_ppr": 14.2
-          },
-          {
-            "year": 2027,
-            "games": 14,
-            "pass_yd": 3450,
-            "pass_td": 21,
-            "int": 13,
-            "rush_yd": 280,
-            "rush_td": 2,
-            "rec": 0,
-            "rec_yd": 0,
-            "rec_td": 0,
-            "ppg_std": 16.9,
-            "ppg_half": 16.9,
-            "ppg_ppr": 16.9
-          },
-          {
-            "year": 2028,
-            "games": 17,
-            "pass_yd": 4120,
-            "pass_td": 27,
-            "int": 14,
-            "rush_yd": 310,
-            "rush_td": 3,
-            "rec": 0,
-            "rec_yd": 0,
-            "rec_td": 0,
-            "ppg_std": 17.3,
-            "ppg_half": 17.3,
-            "ppg_ppr": 17.3
-          }
-        ]
-      },
-      {
         "rank": 55,
         "sleeper_id": "12526",
         "name": "Tetairoa McMillan",
@@ -3307,8 +3307,8 @@
         "ppg_half": 14.2,
         "ppg_ppr": 17.1,
         "ppg_std": 11.3,
-        "dynasty_val": 4183,
-        "dynasty_rank": 31,
+        "dynasty_val": 4137,
+        "dynasty_rank": 32,
         "stats": [
           {
             "year": 2026,
@@ -3368,8 +3368,8 @@
         "ppg_half": 14.1,
         "ppg_ppr": 17,
         "ppg_std": 11.2,
-        "dynasty_val": 3889,
-        "dynasty_rank": 39,
+        "dynasty_val": 3918,
+        "dynasty_rank": 38,
         "stats": [
           {
             "year": 2026,
@@ -3420,26 +3420,26 @@
       },
       {
         "rank": 57,
-        "sleeper_id": "4943",
-        "name": "Sam Darnold",
+        "sleeper_id": "1373",
+        "name": "Geno Smith",
         "position": "QB",
-        "team": "SEA",
-        "age": 29.5,
+        "team": "NYJ",
+        "age": 36.2,
         "ppg": 14.1,
         "ppg_half": 14.1,
         "ppg_ppr": 14.1,
         "ppg_std": 14.1,
-        "dynasty_val": 1623,
-        "dynasty_rank": 94,
+        "dynasty_val": 515,
+        "dynasty_rank": 142,
         "stats": [
           {
             "year": 2026,
-            "games": 15,
-            "pass_yd": 3450,
-            "pass_td": 21,
-            "int": 14,
-            "rush_yd": 110,
-            "rush_td": 1,
+            "games": 12,
+            "pass_yd": 2645,
+            "pass_td": 16,
+            "int": 3,
+            "rush_yd": 56,
+            "rush_td": 0,
             "rec": 0,
             "rec_yd": 0,
             "rec_td": 0,
@@ -3449,57 +3449,57 @@
           },
           {
             "year": 2027,
-            "games": 12,
-            "pass_yd": 2600,
-            "pass_td": 15,
-            "int": 11,
-            "rush_yd": 75,
+            "games": 6,
+            "pass_yd": 1250,
+            "pass_td": 7,
+            "int": 6,
+            "rush_yd": 20,
             "rush_td": 0,
             "rec": 0,
             "rec_yd": 0,
             "rec_td": 0,
-            "ppg_std": 12.5,
-            "ppg_half": 12.5,
-            "ppg_ppr": 12.5
+            "ppg_std": 11.3,
+            "ppg_half": 11.3,
+            "ppg_ppr": 11.3
           },
           {
             "year": 2028,
-            "games": 6,
-            "pass_yd": 1300,
-            "pass_td": 8,
-            "int": 7,
-            "rush_yd": 30,
+            "games": 2,
+            "pass_yd": 350,
+            "pass_td": 2,
+            "int": 2,
+            "rush_yd": 5,
             "rush_td": 0,
             "rec": 0,
             "rec_yd": 0,
             "rec_td": 0,
-            "ppg_std": 12.2,
-            "ppg_half": 12.2,
-            "ppg_ppr": 12.2
+            "ppg_std": 9.3,
+            "ppg_half": 9.3,
+            "ppg_ppr": 9.3
           }
         ]
       },
       {
         "rank": 58,
-        "sleeper_id": "13303",
-        "name": "Cade Klubnik",
+        "sleeper_id": "13425",
+        "name": "Jalon Daniels",
         "position": "QB",
-        "team": "NYJ",
-        "age": 23.2,
+        "team": "TB",
+        "age": 24.1,
         "ppg": 14.1,
         "ppg_half": 14.1,
         "ppg_ppr": 14.1,
         "ppg_std": 14.1,
-        "dynasty_val": 146,
-        "dynasty_rank": 249,
+        "dynasty_val": 225,
+        "dynasty_rank": 204,
         "stats": [
           {
             "year": 2026,
-            "games": 6,
-            "pass_yd": 1150,
-            "pass_td": 6,
-            "int": 5,
-            "rush_yd": 185,
+            "games": 4,
+            "pass_yd": 650,
+            "pass_td": 4,
+            "int": 3,
+            "rush_yd": 145,
             "rush_td": 1,
             "rec": 0,
             "rec_yd": 0,
@@ -3510,33 +3510,33 @@
           },
           {
             "year": 2027,
-            "games": 15,
-            "pass_yd": 3100,
-            "pass_td": 18,
-            "int": 13,
-            "rush_yd": 420,
+            "games": 6,
+            "pass_yd": 1100,
+            "pass_td": 7,
+            "int": 5,
+            "rush_yd": 220,
+            "rush_td": 2,
+            "rec": 0,
+            "rec_yd": 0,
+            "rec_td": 0,
+            "ppg_std": 16,
+            "ppg_half": 16,
+            "ppg_ppr": 16
+          },
+          {
+            "year": 2028,
+            "games": 13,
+            "pass_yd": 2600,
+            "pass_td": 15,
+            "int": 11,
+            "rush_yd": 480,
             "rush_td": 4,
             "rec": 0,
             "rec_yd": 0,
             "rec_td": 0,
-            "ppg_std": 15.7,
-            "ppg_half": 15.7,
-            "ppg_ppr": 15.7
-          },
-          {
-            "year": 2028,
-            "games": 17,
-            "pass_yd": 3650,
-            "pass_td": 24,
-            "int": 11,
-            "rush_yd": 510,
-            "rush_td": 5,
-            "rec": 0,
-            "rec_yd": 0,
-            "rec_td": 0,
-            "ppg_std": 17.7,
-            "ppg_half": 17.7,
-            "ppg_ppr": 17.7
+            "ppg_std": 16.5,
+            "ppg_half": 16.5,
+            "ppg_ppr": 16.5
           }
         ]
       },
@@ -3551,17 +3551,17 @@
         "ppg_half": 14.1,
         "ppg_ppr": 14.1,
         "ppg_std": 14.1,
-        "dynasty_val": 1316,
-        "dynasty_rank": 105,
+        "dynasty_val": 1372,
+        "dynasty_rank": 102,
         "stats": [
           {
             "year": 2026,
-            "games": 14,
-            "pass_yd": 2950,
-            "pass_td": 18,
-            "int": 13,
-            "rush_yd": 210,
-            "rush_td": 2,
+            "games": 10,
+            "pass_yd": 2150,
+            "pass_td": 12,
+            "int": 9,
+            "rush_yd": 185,
+            "rush_td": 1,
             "rec": 0,
             "rec_yd": 0,
             "rec_td": 0,
@@ -3571,79 +3571,94 @@
           },
           {
             "year": 2027,
-            "games": 16,
-            "pass_yd": 3450,
-            "pass_td": 22,
-            "int": 14,
-            "rush_yd": 245,
+            "games": 14,
+            "pass_yd": 3100,
+            "pass_td": 19,
+            "int": 13,
+            "rush_yd": 240,
             "rush_td": 3,
             "rec": 0,
             "rec_yd": 0,
             "rec_td": 0,
-            "ppg_std": 15,
-            "ppg_half": 15,
-            "ppg_ppr": 15
+            "ppg_std": 15.4,
+            "ppg_half": 15.4,
+            "ppg_ppr": 15.4
           },
           {
             "year": 2028,
-            "games": 17,
-            "pass_yd": 3850,
-            "pass_td": 26,
-            "int": 12,
-            "rush_yd": 280,
-            "rush_td": 3,
+            "games": 16,
+            "pass_yd": 3650,
+            "pass_td": 24,
+            "int": 14,
+            "rush_yd": 210,
+            "rush_td": 2,
             "rec": 0,
             "rec_yd": 0,
             "rec_td": 0,
-            "ppg_std": 16.5,
-            "ppg_half": 16.5,
-            "ppg_ppr": 16.5
+            "ppg_std": 15.4,
+            "ppg_half": 15.4,
+            "ppg_ppr": 15.4
           }
         ]
       },
       {
         "rank": 60,
-        "sleeper_id": "96",
-        "name": "Aaron Rodgers",
+        "sleeper_id": "11562",
+        "name": "Spencer Rattler",
         "position": "QB",
-        "team": "",
-        "age": 43,
-        "ppg": 14,
-        "ppg_half": 14,
-        "ppg_ppr": 14,
-        "ppg_std": 14,
-        "dynasty_val": 250,
-        "dynasty_rank": 197,
+        "team": "NO",
+        "age": 26.2,
+        "ppg": 14.1,
+        "ppg_half": 14.1,
+        "ppg_ppr": 14.1,
+        "ppg_std": 14.1,
+        "dynasty_val": 150,
+        "dynasty_rank": 251,
         "stats": [
           {
             "year": 2026,
-            "games": 14,
-            "pass_yd": 3150,
-            "pass_td": 21,
+            "games": 10,
+            "pass_yd": 2150,
+            "pass_td": 12,
             "int": 9,
-            "rush_yd": 45,
-            "rush_td": 0,
+            "rush_yd": 185,
+            "rush_td": 1,
             "rec": 0,
             "rec_yd": 0,
             "rec_td": 0,
-            "ppg_std": 14,
-            "ppg_half": 14,
-            "ppg_ppr": 14
+            "ppg_std": 14.1,
+            "ppg_half": 14.1,
+            "ppg_ppr": 14.1
           },
           {
             "year": 2027,
-            "games": 8,
-            "pass_yd": 1600,
-            "pass_td": 10,
-            "int": 6,
-            "rush_yd": 10,
-            "rush_td": 0,
+            "games": 15,
+            "pass_yd": 3350,
+            "pass_td": 19,
+            "int": 14,
+            "rush_yd": 240,
+            "rush_td": 2,
             "rec": 0,
             "rec_yd": 0,
             "rec_td": 0,
-            "ppg_std": 11.6,
-            "ppg_half": 11.6,
-            "ppg_ppr": 11.6
+            "ppg_std": 14.5,
+            "ppg_half": 14.5,
+            "ppg_ppr": 14.5
+          },
+          {
+            "year": 2028,
+            "games": 12,
+            "pass_yd": 2600,
+            "pass_td": 14,
+            "int": 11,
+            "rush_yd": 190,
+            "rush_td": 1,
+            "rec": 0,
+            "rec_yd": 0,
+            "rec_td": 0,
+            "ppg_std": 13.6,
+            "ppg_half": 13.6,
+            "ppg_ppr": 13.6
           }
         ]
       },
@@ -3658,8 +3673,8 @@
         "ppg_half": 14,
         "ppg_ppr": 14,
         "ppg_std": 14,
-        "dynasty_val": 66,
-        "dynasty_rank": 300,
+        "dynasty_val": 67,
+        "dynasty_rank": 303,
         "stats": [
           {
             "year": 2026,
@@ -3710,87 +3725,26 @@
       },
       {
         "rank": 62,
-        "sleeper_id": "8161",
-        "name": "Malik Willis",
+        "sleeper_id": "5870",
+        "name": "Daniel Jones",
         "position": "QB",
-        "team": "MIA",
-        "age": 27.6,
+        "team": "ATL",
+        "age": 29.6,
         "ppg": 13.8,
         "ppg_half": 13.8,
         "ppg_ppr": 13.8,
         "ppg_std": 13.8,
-        "dynasty_val": 686,
-        "dynasty_rank": 131,
+        "dynasty_val": 297,
+        "dynasty_rank": 176,
         "stats": [
           {
             "year": 2026,
             "games": 8,
-            "pass_yd": 1450,
-            "pass_td": 7,
-            "int": 6,
-            "rush_yd": 245,
-            "rush_td": 2,
-            "rec": 0,
-            "rec_yd": 0,
-            "rec_td": 0,
-            "ppg_std": 13.8,
-            "ppg_half": 13.8,
-            "ppg_ppr": 13.8
-          },
-          {
-            "year": 2027,
-            "games": 10,
-            "pass_yd": 1800,
-            "pass_td": 10,
-            "int": 9,
-            "rush_yd": 310,
-            "rush_td": 3,
-            "rec": 0,
-            "rec_yd": 0,
-            "rec_td": 0,
-            "ppg_std": 14.3,
-            "ppg_half": 14.3,
-            "ppg_ppr": 14.3
-          },
-          {
-            "year": 2028,
-            "games": 6,
-            "pass_yd": 950,
-            "pass_td": 5,
-            "int": 5,
-            "rush_yd": 140,
+            "pass_yd": 1650,
+            "pass_td": 9,
+            "int": 8,
+            "rush_yd": 180,
             "rush_td": 1,
-            "rec": 0,
-            "rec_yd": 0,
-            "rec_td": 0,
-            "ppg_std": 11.3,
-            "ppg_half": 11.3,
-            "ppg_ppr": 11.3
-          }
-        ]
-      },
-      {
-        "rank": 63,
-        "sleeper_id": "3257",
-        "name": "Jacoby Brissett",
-        "position": "QB",
-        "team": "BAL",
-        "age": 34,
-        "ppg": 13.8,
-        "ppg_half": 13.8,
-        "ppg_ppr": 13.8,
-        "ppg_std": 13.8,
-        "dynasty_val": 275,
-        "dynasty_rank": 188,
-        "stats": [
-          {
-            "year": 2026,
-            "games": 6,
-            "pass_yd": 1350,
-            "pass_td": 8,
-            "int": 4,
-            "rush_yd": 45,
-            "rush_td": 0,
             "rec": 0,
             "rec_yd": 0,
             "rec_td": 0,
@@ -3801,32 +3755,78 @@
           {
             "year": 2027,
             "games": 3,
-            "pass_yd": 620,
+            "pass_yd": 550,
             "pass_td": 3,
-            "int": 2,
-            "rush_yd": 15,
+            "int": 3,
+            "rush_yd": 45,
             "rush_td": 0,
             "rec": 0,
             "rec_yd": 0,
             "rec_td": 0,
-            "ppg_std": 11.4,
-            "ppg_half": 11.4,
-            "ppg_ppr": 11.4
+            "ppg_std": 10.8,
+            "ppg_half": 10.8,
+            "ppg_ppr": 10.8
+          }
+        ]
+      },
+      {
+        "rank": 63,
+        "sleeper_id": "4943",
+        "name": "Sam Darnold",
+        "position": "QB",
+        "team": "SEA",
+        "age": 29.5,
+        "ppg": 13.8,
+        "ppg_half": 13.8,
+        "ppg_ppr": 13.8,
+        "ppg_std": 13.8,
+        "dynasty_val": 1614,
+        "dynasty_rank": 94,
+        "stats": [
+          {
+            "year": 2026,
+            "games": 12,
+            "pass_yd": 2650,
+            "pass_td": 16,
+            "int": 11,
+            "rush_yd": 120,
+            "rush_td": 1,
+            "rec": 0,
+            "rec_yd": 0,
+            "rec_td": 0,
+            "ppg_std": 13.8,
+            "ppg_half": 13.8,
+            "ppg_ppr": 13.8
+          },
+          {
+            "year": 2027,
+            "games": 10,
+            "pass_yd": 2100,
+            "pass_td": 12,
+            "int": 9,
+            "rush_yd": 85,
+            "rush_td": 0,
+            "rec": 0,
+            "rec_yd": 0,
+            "rec_td": 0,
+            "ppg_std": 12.3,
+            "ppg_half": 12.3,
+            "ppg_ppr": 12.3
           },
           {
             "year": 2028,
-            "games": 1,
-            "pass_yd": 210,
-            "pass_td": 1,
-            "int": 1,
-            "rush_yd": 5,
+            "games": 6,
+            "pass_yd": 1350,
+            "pass_td": 8,
+            "int": 6,
+            "rush_yd": 45,
             "rush_td": 0,
             "rec": 0,
             "rec_yd": 0,
             "rec_td": 0,
-            "ppg_std": 10.9,
-            "ppg_half": 10.9,
-            "ppg_ppr": 10.9
+            "ppg_std": 13.1,
+            "ppg_half": 13.1,
+            "ppg_ppr": 13.1
           }
         ]
       },
@@ -3842,7 +3842,7 @@
         "ppg_ppr": 13.8,
         "ppg_std": 13.8,
         "dynasty_val": 0,
-        "dynasty_rank": 3448,
+        "dynasty_rank": 3456,
         "stats": [
           {
             "year": 2026,
@@ -3902,8 +3902,8 @@
         "ppg_half": 13.7,
         "ppg_ppr": 13.7,
         "ppg_std": 13.7,
-        "dynasty_val": 3287,
-        "dynasty_rank": 45,
+        "dynasty_val": 3316,
+        "dynasty_rank": 46,
         "stats": [
           {
             "year": 2026,
@@ -3964,7 +3964,7 @@
         "ppg_ppr": 13.7,
         "ppg_std": 13.7,
         "dynasty_val": 0,
-        "dynasty_rank": 3001,
+        "dynasty_rank": 3019,
         "stats": [
           {
             "year": 2026,
@@ -4009,7 +4009,7 @@
         "ppg_half": 13.7,
         "ppg_ppr": 17.1,
         "ppg_std": 10.3,
-        "dynasty_val": 7061,
+        "dynasty_val": 7097,
         "dynasty_rank": 10,
         "stats": [
           {
@@ -4061,6 +4061,67 @@
       },
       {
         "rank": 68,
+        "sleeper_id": "8161",
+        "name": "Malik Willis",
+        "position": "QB",
+        "team": "MIA",
+        "age": 27.6,
+        "ppg": 13.6,
+        "ppg_half": 13.6,
+        "ppg_ppr": 13.6,
+        "ppg_std": 13.6,
+        "dynasty_val": 691,
+        "dynasty_rank": 132,
+        "stats": [
+          {
+            "year": 2026,
+            "games": 8,
+            "pass_yd": 1396,
+            "pass_td": 6,
+            "int": 6,
+            "rush_yd": 232,
+            "rush_td": 3,
+            "rec": 0,
+            "rec_yd": 0,
+            "rec_td": 0,
+            "ppg_std": 13.6,
+            "ppg_half": 13.6,
+            "ppg_ppr": 13.6
+          },
+          {
+            "year": 2027,
+            "games": 4,
+            "pass_yd": 750,
+            "pass_td": 4,
+            "int": 3,
+            "rush_yd": 140,
+            "rush_td": 1,
+            "rec": 0,
+            "rec_yd": 0,
+            "rec_td": 0,
+            "ppg_std": 15,
+            "ppg_half": 15,
+            "ppg_ppr": 15
+          },
+          {
+            "year": 2028,
+            "games": 2,
+            "pass_yd": 300,
+            "pass_td": 1,
+            "int": 2,
+            "rush_yd": 45,
+            "rush_td": 0,
+            "rec": 0,
+            "rec_yd": 0,
+            "rec_td": 0,
+            "ppg_std": 8.3,
+            "ppg_half": 8.3,
+            "ppg_ppr": 8.3
+          }
+        ]
+      },
+      {
+        "rank": 69,
         "sleeper_id": "8137",
         "name": "George Pickens",
         "position": "WR",
@@ -4070,8 +4131,8 @@
         "ppg_half": 13.6,
         "ppg_ppr": 16.3,
         "ppg_std": 10.8,
-        "dynasty_val": 3950,
-        "dynasty_rank": 37,
+        "dynasty_val": 3888,
+        "dynasty_rank": 39,
         "stats": [
           {
             "year": 2026,
@@ -4121,67 +4182,6 @@
         ]
       },
       {
-        "rank": 69,
-        "sleeper_id": "4017",
-        "name": "Deshaun Watson",
-        "position": "QB",
-        "team": "CLE",
-        "age": 31.3,
-        "ppg": 13.6,
-        "ppg_half": 13.6,
-        "ppg_ppr": 13.6,
-        "ppg_std": 13.6,
-        "dynasty_val": 577,
-        "dynasty_rank": 138,
-        "stats": [
-          {
-            "year": 2026,
-            "games": 8,
-            "pass_yd": 1650,
-            "pass_td": 9,
-            "int": 7,
-            "rush_yd": 145,
-            "rush_td": 1,
-            "rec": 0,
-            "rec_yd": 0,
-            "rec_td": 0,
-            "ppg_std": 13.6,
-            "ppg_half": 13.6,
-            "ppg_ppr": 13.6
-          },
-          {
-            "year": 2027,
-            "games": 4,
-            "pass_yd": 820,
-            "pass_td": 4,
-            "int": 5,
-            "rush_yd": 60,
-            "rush_td": 0,
-            "rec": 0,
-            "rec_yd": 0,
-            "rec_td": 0,
-            "ppg_std": 11.2,
-            "ppg_half": 11.2,
-            "ppg_ppr": 11.2
-          },
-          {
-            "year": 2028,
-            "games": 2,
-            "pass_yd": 350,
-            "pass_td": 1,
-            "int": 3,
-            "rush_yd": 15,
-            "rush_td": 0,
-            "rec": 0,
-            "rec_yd": 0,
-            "rec_td": 0,
-            "ppg_std": 6.8,
-            "ppg_half": 6.8,
-            "ppg_ppr": 6.8
-          }
-        ]
-      },
-      {
         "rank": 70,
         "sleeper_id": "7610",
         "name": "Trey Lance",
@@ -4192,8 +4192,8 @@
         "ppg_half": 13.5,
         "ppg_ppr": 13.5,
         "ppg_std": 13.5,
-        "dynasty_val": 0,
-        "dynasty_rank": 1065,
+        "dynasty_val": 13,
+        "dynasty_rank": 393,
         "stats": [
           {
             "year": 2026,
@@ -4253,7 +4253,7 @@
         "ppg_half": 13.5,
         "ppg_ppr": 16.3,
         "ppg_std": 10.8,
-        "dynasty_val": 3818,
+        "dynasty_val": 3784,
         "dynasty_rank": 41,
         "stats": [
           {
@@ -4315,7 +4315,7 @@
         "ppg_ppr": 13.5,
         "ppg_std": 13.5,
         "dynasty_val": 0,
-        "dynasty_rank": 1419,
+        "dynasty_rank": 1446,
         "stats": [
           {
             "year": 2026,
@@ -4366,128 +4366,6 @@
       },
       {
         "rank": 73,
-        "sleeper_id": "2133",
-        "name": "Davante Adams",
-        "position": "WR",
-        "team": "LAR",
-        "age": 34,
-        "ppg": 13.5,
-        "ppg_half": 13.5,
-        "ppg_ppr": 16.5,
-        "ppg_std": 10.5,
-        "dynasty_val": 1345,
-        "dynasty_rank": 104,
-        "stats": [
-          {
-            "year": 2026,
-            "games": 13,
-            "pass_yd": 0,
-            "pass_td": 0,
-            "int": 0,
-            "rush_yd": 0,
-            "rush_td": 0,
-            "rec": 78,
-            "rec_yd": 940,
-            "rec_td": 7,
-            "ppg_std": 10.5,
-            "ppg_half": 13.5,
-            "ppg_ppr": 16.5
-          },
-          {
-            "year": 2027,
-            "games": 11,
-            "pass_yd": 0,
-            "pass_td": 0,
-            "int": 0,
-            "rush_yd": 0,
-            "rush_td": 0,
-            "rec": 55,
-            "rec_yd": 620,
-            "rec_td": 4,
-            "ppg_std": 7.8,
-            "ppg_half": 10.3,
-            "ppg_ppr": 12.8
-          },
-          {
-            "year": 2028,
-            "games": 8,
-            "pass_yd": 0,
-            "pass_td": 0,
-            "int": 0,
-            "rush_yd": 0,
-            "rush_td": 0,
-            "rec": 32,
-            "rec_yd": 380,
-            "rec_td": 2,
-            "ppg_std": 6.3,
-            "ppg_half": 8.3,
-            "ppg_ppr": 10.3
-          }
-        ]
-      },
-      {
-        "rank": 74,
-        "sleeper_id": "13276",
-        "name": "Omar Cooper Jr.",
-        "position": "WR",
-        "team": "NYJ",
-        "age": 23,
-        "ppg": 13.5,
-        "ppg_half": 13.5,
-        "ppg_ppr": 16,
-        "ppg_std": 11,
-        "dynasty_val": 1967,
-        "dynasty_rank": 86,
-        "stats": [
-          {
-            "year": 2026,
-            "games": 4,
-            "pass_yd": 0,
-            "pass_td": 0,
-            "int": 0,
-            "rush_yd": 12,
-            "rush_td": 0,
-            "rec": 20,
-            "rec_yd": 306,
-            "rec_td": 2,
-            "ppg_std": 11,
-            "ppg_half": 13.5,
-            "ppg_ppr": 16
-          },
-          {
-            "year": 2027,
-            "games": 14,
-            "pass_yd": 0,
-            "pass_td": 0,
-            "int": 0,
-            "rush_yd": 45,
-            "rush_td": 0,
-            "rec": 74,
-            "rec_yd": 985,
-            "rec_td": 6,
-            "ppg_std": 9.9,
-            "ppg_half": 12.6,
-            "ppg_ppr": 15.2
-          },
-          {
-            "year": 2028,
-            "games": 16,
-            "pass_yd": 0,
-            "pass_td": 0,
-            "int": 0,
-            "rush_yd": 38,
-            "rush_td": 0,
-            "rec": 88,
-            "rec_yd": 1140,
-            "rec_td": 8,
-            "ppg_std": 10.4,
-            "ppg_half": 13.1,
-            "ppg_ppr": 15.9
-          }
-        ]
-      },
-      {
-        "rank": 75,
         "sleeper_id": "12486",
         "name": "Dillon Gabriel",
         "position": "QB",
@@ -4497,8 +4375,8 @@
         "ppg_half": 13.5,
         "ppg_ppr": 13.5,
         "ppg_std": 13.5,
-        "dynasty_val": 10,
-        "dynasty_rank": 397,
+        "dynasty_val": 13,
+        "dynasty_rank": 395,
         "stats": [
           {
             "year": 2026,
@@ -4548,7 +4426,7 @@
         ]
       },
       {
-        "rank": 76,
+        "rank": 74,
         "sleeper_id": "12470",
         "name": "Riley Leonard",
         "position": "QB",
@@ -4558,8 +4436,8 @@
         "ppg_half": 13.5,
         "ppg_ppr": 13.5,
         "ppg_std": 13.5,
-        "dynasty_val": 14,
-        "dynasty_rank": 353,
+        "dynasty_val": 16,
+        "dynasty_rank": 362,
         "stats": [
           {
             "year": 2026,
@@ -4609,7 +4487,68 @@
         ]
       },
       {
-        "rank": 77,
+        "rank": 75,
+        "sleeper_id": "11559",
+        "name": "Michael Penix Jr.",
+        "position": "QB",
+        "team": "ATL",
+        "age": 26.6,
+        "ppg": 13.5,
+        "ppg_half": 13.5,
+        "ppg_ppr": 13.5,
+        "ppg_std": 13.5,
+        "dynasty_val": 1013,
+        "dynasty_rank": 119,
+        "stats": [
+          {
+            "year": 2026,
+            "games": 10,
+            "pass_yd": 2150,
+            "pass_td": 13,
+            "int": 9,
+            "rush_yd": 85,
+            "rush_td": 1,
+            "rec": 0,
+            "rec_yd": 0,
+            "rec_td": 0,
+            "ppg_std": 13.5,
+            "ppg_half": 13.5,
+            "ppg_ppr": 13.5
+          },
+          {
+            "year": 2027,
+            "games": 16,
+            "pass_yd": 4050,
+            "pass_td": 26,
+            "int": 14,
+            "rush_yd": 145,
+            "rush_td": 2,
+            "rec": 0,
+            "rec_yd": 0,
+            "rec_td": 0,
+            "ppg_std": 16.5,
+            "ppg_half": 16.5,
+            "ppg_ppr": 16.5
+          },
+          {
+            "year": 2028,
+            "games": 15,
+            "pass_yd": 3850,
+            "pass_td": 24,
+            "int": 12,
+            "rush_yd": 110,
+            "rush_td": 1,
+            "rec": 0,
+            "rec_yd": 0,
+            "rec_td": 0,
+            "ppg_std": 16.2,
+            "ppg_half": 16.2,
+            "ppg_ppr": 16.2
+          }
+        ]
+      },
+      {
+        "rank": 76,
         "sleeper_id": "8144",
         "name": "Chris Olave",
         "position": "WR",
@@ -4619,8 +4558,8 @@
         "ppg_half": 13.4,
         "ppg_ppr": 16.5,
         "ppg_std": 10.3,
-        "dynasty_val": 4027,
-        "dynasty_rank": 35,
+        "dynasty_val": 4099,
+        "dynasty_rank": 34,
         "stats": [
           {
             "year": 2026,
@@ -4670,7 +4609,7 @@
         ]
       },
       {
-        "rank": 78,
+        "rank": 77,
         "sleeper_id": "6790",
         "name": "D'Andre Swift",
         "position": "RB",
@@ -4680,7 +4619,7 @@
         "ppg_half": 13.4,
         "ppg_ppr": 14.9,
         "ppg_std": 11.9,
-        "dynasty_val": 2548,
+        "dynasty_val": 2569,
         "dynasty_rank": 65,
         "stats": [
           {
@@ -4731,6 +4670,67 @@
         ]
       },
       {
+        "rank": 78,
+        "sleeper_id": "5859",
+        "name": "A.J. Brown",
+        "position": "WR",
+        "team": "NE",
+        "age": 29.5,
+        "ppg": 13.4,
+        "ppg_half": 13.4,
+        "ppg_ppr": 16.3,
+        "ppg_std": 10.6,
+        "dynasty_val": 1243,
+        "dynasty_rank": 109,
+        "stats": [
+          {
+            "year": 2026,
+            "games": 12,
+            "pass_yd": 0,
+            "pass_td": 0,
+            "int": 0,
+            "rush_yd": 0,
+            "rush_td": 0,
+            "rec": 68,
+            "rec_yd": 910,
+            "rec_td": 6,
+            "ppg_std": 10.6,
+            "ppg_half": 13.4,
+            "ppg_ppr": 16.3
+          },
+          {
+            "year": 2027,
+            "games": 13,
+            "pass_yd": 0,
+            "pass_td": 0,
+            "int": 0,
+            "rush_yd": 0,
+            "rush_td": 0,
+            "rec": 62,
+            "rec_yd": 820,
+            "rec_td": 5,
+            "ppg_std": 8.6,
+            "ppg_half": 11,
+            "ppg_ppr": 13.4
+          },
+          {
+            "year": 2028,
+            "games": 11,
+            "pass_yd": 0,
+            "pass_td": 0,
+            "int": 0,
+            "rush_yd": 0,
+            "rush_td": 0,
+            "rec": 45,
+            "rec_yd": 550,
+            "rec_td": 3,
+            "ppg_std": 6.6,
+            "ppg_half": 8.7,
+            "ppg_ppr": 10.7
+          }
+        ]
+      },
+      {
         "rank": 79,
         "sleeper_id": "12507",
         "name": "Omarion Hampton",
@@ -4741,8 +4741,8 @@
         "ppg_half": 13.4,
         "ppg_ppr": 14.4,
         "ppg_std": 12.4,
-        "dynasty_val": 2813,
-        "dynasty_rank": 60,
+        "dynasty_val": 2761,
+        "dynasty_rank": 61,
         "stats": [
           {
             "year": 2026,
@@ -4793,16 +4793,62 @@
       },
       {
         "rank": 80,
+        "sleeper_id": "96",
+        "name": "Aaron Rodgers",
+        "position": "QB",
+        "team": "",
+        "age": 43.1,
+        "ppg": 13.3,
+        "ppg_half": 13.3,
+        "ppg_ppr": 13.3,
+        "ppg_std": 13.3,
+        "dynasty_val": 264,
+        "dynasty_rank": 195,
+        "stats": [
+          {
+            "year": 2026,
+            "games": 9,
+            "pass_yd": 1950,
+            "pass_td": 13,
+            "int": 7,
+            "rush_yd": 35,
+            "rush_td": 0,
+            "rec": 0,
+            "rec_yd": 0,
+            "rec_td": 0,
+            "ppg_std": 13.3,
+            "ppg_half": 13.3,
+            "ppg_ppr": 13.3
+          },
+          {
+            "year": 2027,
+            "games": 3,
+            "pass_yd": 600,
+            "pass_td": 4,
+            "int": 2,
+            "rush_yd": 5,
+            "rush_td": 0,
+            "rec": 0,
+            "rec_yd": 0,
+            "rec_td": 0,
+            "ppg_std": 12.2,
+            "ppg_half": 12.2,
+            "ppg_ppr": 12.2
+          }
+        ]
+      },
+      {
+        "rank": 81,
         "sleeper_id": "9487",
         "name": "Parker Washington",
         "position": "WR",
         "team": "JAX",
-        "age": 24.7,
+        "age": 24.8,
         "ppg": 13.3,
         "ppg_half": 13.3,
         "ppg_ppr": 16,
         "ppg_std": 10.5,
-        "dynasty_val": 3963,
+        "dynasty_val": 3946,
         "dynasty_rank": 36,
         "stats": [
           {
@@ -4853,7 +4899,7 @@
         ]
       },
       {
-        "rank": 81,
+        "rank": 82,
         "sleeper_id": "8167",
         "name": "Christian Watson",
         "position": "WR",
@@ -4863,8 +4909,8 @@
         "ppg_half": 13.3,
         "ppg_ppr": 15.5,
         "ppg_std": 11.1,
-        "dynasty_val": 3905,
-        "dynasty_rank": 38,
+        "dynasty_val": 3936,
+        "dynasty_rank": 37,
         "stats": [
           {
             "year": 2026,
@@ -4914,88 +4960,27 @@
         ]
       },
       {
-        "rank": 82,
-        "sleeper_id": "3198",
-        "name": "Derrick Henry",
-        "position": "RB",
-        "team": "BAL",
-        "age": 33,
-        "ppg": 13.3,
-        "ppg_half": 13.3,
-        "ppg_ppr": 13.9,
-        "ppg_std": 12.7,
-        "dynasty_val": 1774,
-        "dynasty_rank": 92,
-        "stats": [
-          {
-            "year": 2026,
-            "games": 15,
-            "pass_yd": 0,
-            "pass_td": 0,
-            "int": 0,
-            "rush_yd": 1050,
-            "rush_td": 12,
-            "rec": 18,
-            "rec_yd": 130,
-            "rec_td": 0,
-            "ppg_std": 12.7,
-            "ppg_half": 13.3,
-            "ppg_ppr": 13.9
-          },
-          {
-            "year": 2027,
-            "games": 12,
-            "pass_yd": 0,
-            "pass_td": 0,
-            "int": 0,
-            "rush_yd": 650,
-            "rush_td": 6,
-            "rec": 10,
-            "rec_yd": 70,
-            "rec_td": 0,
-            "ppg_std": 9,
-            "ppg_half": 9.4,
-            "ppg_ppr": 9.8
-          },
-          {
-            "year": 2028,
-            "games": 8,
-            "pass_yd": 0,
-            "pass_td": 0,
-            "int": 0,
-            "rush_yd": 300,
-            "rush_td": 2,
-            "rec": 5,
-            "rec_yd": 30,
-            "rec_td": 0,
-            "ppg_std": 5.6,
-            "ppg_half": 5.9,
-            "ppg_ppr": 6.3
-          }
-        ]
-      },
-      {
         "rank": 83,
-        "sleeper_id": "1373",
-        "name": "Geno Smith",
+        "sleeper_id": "12524",
+        "name": "Shedeur Sanders",
         "position": "QB",
-        "team": "NYJ",
-        "age": 36.2,
+        "team": "CLE",
+        "age": 24.9,
         "ppg": 13.3,
         "ppg_half": 13.3,
         "ppg_ppr": 13.3,
         "ppg_std": 13.3,
-        "dynasty_val": 361,
-        "dynasty_rank": 159,
+        "dynasty_val": 895,
+        "dynasty_rank": 124,
         "stats": [
           {
             "year": 2026,
             "games": 12,
-            "pass_yd": 2645,
-            "pass_td": 16,
-            "int": 8,
-            "rush_yd": 56,
-            "rush_td": 0,
+            "pass_yd": 2450,
+            "pass_td": 15,
+            "int": 9,
+            "rush_yd": 140,
+            "rush_td": 1,
             "rec": 0,
             "rec_yd": 0,
             "rec_td": 0,
@@ -5005,33 +4990,33 @@
           },
           {
             "year": 2027,
-            "games": 9,
-            "pass_yd": 1850,
-            "pass_td": 11,
-            "int": 7,
-            "rush_yd": 30,
-            "rush_td": 0,
+            "games": 17,
+            "pass_yd": 3950,
+            "pass_td": 26,
+            "int": 12,
+            "rush_yd": 215,
+            "rush_td": 2,
             "rec": 0,
             "rec_yd": 0,
             "rec_td": 0,
-            "ppg_std": 11.9,
-            "ppg_half": 11.9,
-            "ppg_ppr": 11.9
+            "ppg_std": 16,
+            "ppg_half": 16,
+            "ppg_ppr": 16
           },
           {
             "year": 2028,
-            "games": 4,
-            "pass_yd": 750,
-            "pass_td": 4,
-            "int": 3,
-            "rush_yd": 10,
-            "rush_td": 0,
+            "games": 17,
+            "pass_yd": 4250,
+            "pass_td": 30,
+            "int": 11,
+            "rush_yd": 190,
+            "rush_td": 1,
             "rec": 0,
             "rec_yd": 0,
             "rec_td": 0,
-            "ppg_std": 10.3,
-            "ppg_half": 10.3,
-            "ppg_ppr": 10.3
+            "ppg_std": 17.2,
+            "ppg_half": 17.2,
+            "ppg_ppr": 17.2
           }
         ]
       },
@@ -5046,8 +5031,8 @@
         "ppg_half": 13.3,
         "ppg_ppr": 14.4,
         "ppg_std": 12.3,
-        "dynasty_val": 3232,
-        "dynasty_rank": 48,
+        "dynasty_val": 3285,
+        "dynasty_rank": 47,
         "stats": [
           {
             "year": 2026,
@@ -5098,6 +5083,189 @@
       },
       {
         "rank": 85,
+        "sleeper_id": "8228",
+        "name": "Jaylen Warren",
+        "position": "RB",
+        "team": "PIT",
+        "age": 28.1,
+        "ppg": 13.2,
+        "ppg_half": 13.2,
+        "ppg_ppr": 14.8,
+        "ppg_std": 11.6,
+        "dynasty_val": 1997,
+        "dynasty_rank": 83,
+        "stats": [
+          {
+            "year": 2026,
+            "games": 14,
+            "pass_yd": 0,
+            "pass_td": 0,
+            "int": 0,
+            "rush_yd": 880,
+            "rush_td": 4,
+            "rec": 45,
+            "rec_yd": 380,
+            "rec_td": 2,
+            "ppg_std": 11.6,
+            "ppg_half": 13.2,
+            "ppg_ppr": 14.8
+          },
+          {
+            "year": 2027,
+            "games": 12,
+            "pass_yd": 0,
+            "pass_td": 0,
+            "int": 0,
+            "rush_yd": 620,
+            "rush_td": 3,
+            "rec": 32,
+            "rec_yd": 250,
+            "rec_td": 1,
+            "ppg_std": 9.3,
+            "ppg_half": 10.6,
+            "ppg_ppr": 11.9
+          },
+          {
+            "year": 2028,
+            "games": 10,
+            "pass_yd": 0,
+            "pass_td": 0,
+            "int": 0,
+            "rush_yd": 350,
+            "rush_td": 1,
+            "rec": 20,
+            "rec_yd": 140,
+            "rec_td": 0,
+            "ppg_std": 5.5,
+            "ppg_half": 6.5,
+            "ppg_ppr": 7.5
+          }
+        ]
+      },
+      {
+        "rank": 86,
+        "sleeper_id": "3257",
+        "name": "Jacoby Brissett",
+        "position": "QB",
+        "team": "BAL",
+        "age": 34,
+        "ppg": 13.2,
+        "ppg_half": 13.2,
+        "ppg_ppr": 13.2,
+        "ppg_std": 13.2,
+        "dynasty_val": 279,
+        "dynasty_rank": 186,
+        "stats": [
+          {
+            "year": 2026,
+            "games": 11,
+            "pass_yd": 2350,
+            "pass_td": 13,
+            "int": 8,
+            "rush_yd": 95,
+            "rush_td": 1,
+            "rec": 0,
+            "rec_yd": 0,
+            "rec_td": 0,
+            "ppg_std": 13.2,
+            "ppg_half": 13.2,
+            "ppg_ppr": 13.2
+          },
+          {
+            "year": 2027,
+            "games": 5,
+            "pass_yd": 1050,
+            "pass_td": 6,
+            "int": 4,
+            "rush_yd": 35,
+            "rush_td": 0,
+            "rec": 0,
+            "rec_yd": 0,
+            "rec_td": 0,
+            "ppg_std": 12.3,
+            "ppg_half": 12.3,
+            "ppg_ppr": 12.3
+          },
+          {
+            "year": 2028,
+            "games": 2,
+            "pass_yd": 420,
+            "pass_td": 2,
+            "int": 2,
+            "rush_yd": 10,
+            "rush_td": 0,
+            "rec": 0,
+            "rec_yd": 0,
+            "rec_td": 0,
+            "ppg_std": 10.9,
+            "ppg_half": 10.9,
+            "ppg_ppr": 10.9
+          }
+        ]
+      },
+      {
+        "rank": 87,
+        "sleeper_id": "11648",
+        "name": "Kedon Slovis",
+        "position": "QB",
+        "team": "ARI",
+        "age": 25.7,
+        "ppg": 13.2,
+        "ppg_half": 13.2,
+        "ppg_ppr": 13.2,
+        "ppg_std": 13.2,
+        "dynasty_val": 120,
+        "dynasty_rank": 272,
+        "stats": [
+          {
+            "year": 2026,
+            "games": 3,
+            "pass_yd": 680,
+            "pass_td": 4,
+            "int": 3,
+            "rush_yd": 25,
+            "rush_td": 0,
+            "rec": 0,
+            "rec_yd": 0,
+            "rec_td": 0,
+            "ppg_std": 13.2,
+            "ppg_half": 13.2,
+            "ppg_ppr": 13.2
+          },
+          {
+            "year": 2027,
+            "games": 5,
+            "pass_yd": 1150,
+            "pass_td": 7,
+            "int": 5,
+            "rush_yd": 45,
+            "rush_td": 0,
+            "rec": 0,
+            "rec_yd": 0,
+            "rec_td": 0,
+            "ppg_std": 13.7,
+            "ppg_half": 13.7,
+            "ppg_ppr": 13.7
+          },
+          {
+            "year": 2028,
+            "games": 4,
+            "pass_yd": 920,
+            "pass_td": 5,
+            "int": 4,
+            "rush_yd": 35,
+            "rush_td": 0,
+            "rec": 0,
+            "rec_yd": 0,
+            "rec_td": 0,
+            "ppg_std": 13.1,
+            "ppg_half": 13.1,
+            "ppg_ppr": 13.1
+          }
+        ]
+      },
+      {
+        "rank": 88,
         "sleeper_id": "6011",
         "name": "Gardner Minshew II",
         "position": "QB",
@@ -5107,8 +5275,8 @@
         "ppg_half": 13.1,
         "ppg_ppr": 13.1,
         "ppg_std": 13.1,
-        "dynasty_val": 63,
-        "dynasty_rank": 304,
+        "dynasty_val": 70,
+        "dynasty_rank": 301,
         "stats": [
           {
             "year": 2026,
@@ -5158,7 +5326,7 @@
         ]
       },
       {
-        "rank": 86,
+        "rank": 89,
         "sleeper_id": "5850",
         "name": "Josh Jacobs",
         "position": "RB",
@@ -5168,8 +5336,8 @@
         "ppg_half": 13.1,
         "ppg_ppr": 14.4,
         "ppg_std": 11.9,
-        "dynasty_val": 2233,
-        "dynasty_rank": 78,
+        "dynasty_val": 1937,
+        "dynasty_rank": 86,
         "stats": [
           {
             "year": 2026,
@@ -5219,68 +5387,7 @@
         ]
       },
       {
-        "rank": 87,
-        "sleeper_id": "11562",
-        "name": "Spencer Rattler",
-        "position": "QB",
-        "team": "NO",
-        "age": 26.2,
-        "ppg": 13.1,
-        "ppg_half": 13.1,
-        "ppg_ppr": 13.1,
-        "ppg_std": 13.1,
-        "dynasty_val": 160,
-        "dynasty_rank": 233,
-        "stats": [
-          {
-            "year": 2026,
-            "games": 4,
-            "pass_yd": 850,
-            "pass_td": 5,
-            "int": 4,
-            "rush_yd": 65,
-            "rush_td": 0,
-            "rec": 0,
-            "rec_yd": 0,
-            "rec_td": 0,
-            "ppg_std": 13.1,
-            "ppg_half": 13.1,
-            "ppg_ppr": 13.1
-          },
-          {
-            "year": 2027,
-            "games": 3,
-            "pass_yd": 620,
-            "pass_td": 3,
-            "int": 3,
-            "rush_yd": 45,
-            "rush_td": 0,
-            "rec": 0,
-            "rec_yd": 0,
-            "rec_td": 0,
-            "ppg_std": 11.8,
-            "ppg_half": 11.8,
-            "ppg_ppr": 11.8
-          },
-          {
-            "year": 2028,
-            "games": 2,
-            "pass_yd": 410,
-            "pass_td": 2,
-            "int": 2,
-            "rush_yd": 30,
-            "rush_td": 0,
-            "rec": 0,
-            "rec_yd": 0,
-            "rec_td": 0,
-            "ppg_std": 11.7,
-            "ppg_half": 11.7,
-            "ppg_ppr": 11.7
-          }
-        ]
-      },
-      {
-        "rank": 88,
+        "rank": 90,
         "sleeper_id": "10229",
         "name": "Rashee Rice",
         "position": "WR",
@@ -5290,19 +5397,19 @@
         "ppg_half": 13.1,
         "ppg_ppr": 16.1,
         "ppg_std": 10.1,
-        "dynasty_val": 2042,
-        "dynasty_rank": 81,
+        "dynasty_val": 2089,
+        "dynasty_rank": 79,
         "stats": [
           {
             "year": 2026,
-            "games": 13,
+            "games": 12,
             "pass_yd": 0,
             "pass_td": 0,
             "int": 0,
-            "rush_yd": 12,
+            "rush_yd": 15,
             "rush_td": 0,
-            "rec": 78,
-            "rec_yd": 940,
+            "rec": 72,
+            "rec_yd": 840,
             "rec_td": 6,
             "ppg_std": 10.1,
             "ppg_half": 13.1,
@@ -5310,18 +5417,18 @@
           },
           {
             "year": 2027,
-            "games": 15,
+            "games": 16,
             "pass_yd": 0,
             "pass_td": 0,
             "int": 0,
-            "rush_yd": 15,
+            "rush_yd": 22,
             "rush_td": 0,
-            "rec": 92,
-            "rec_yd": 1120,
-            "rec_td": 8,
-            "ppg_std": 10.8,
-            "ppg_half": 13.8,
-            "ppg_ppr": 16.9
+            "rec": 98,
+            "rec_yd": 1180,
+            "rec_td": 9,
+            "ppg_std": 10.9,
+            "ppg_half": 14,
+            "ppg_ppr": 17
           },
           {
             "year": 2028,
@@ -5331,78 +5438,17 @@
             "int": 0,
             "rush_yd": 10,
             "rush_td": 0,
-            "rec": 88,
-            "rec_yd": 1050,
+            "rec": 92,
+            "rec_yd": 1090,
             "rec_td": 7,
-            "ppg_std": 9.9,
-            "ppg_half": 12.8,
-            "ppg_ppr": 15.7
+            "ppg_std": 10.1,
+            "ppg_half": 13.2,
+            "ppg_ppr": 16.3
           }
         ]
       },
       {
-        "rank": 89,
-        "sleeper_id": "4866",
-        "name": "Saquon Barkley",
-        "position": "RB",
-        "team": "PHI",
-        "age": 29.9,
-        "ppg": 13,
-        "ppg_half": 13,
-        "ppg_ppr": 14.4,
-        "ppg_std": 11.6,
-        "dynasty_val": 1915,
-        "dynasty_rank": 88,
-        "stats": [
-          {
-            "year": 2026,
-            "games": 14,
-            "pass_yd": 0,
-            "pass_td": 0,
-            "int": 0,
-            "rush_yd": 885,
-            "rush_td": 7,
-            "rec": 38,
-            "rec_yd": 265,
-            "rec_td": 1,
-            "ppg_std": 11.6,
-            "ppg_half": 13,
-            "ppg_ppr": 14.4
-          },
-          {
-            "year": 2027,
-            "games": 12,
-            "pass_yd": 0,
-            "pass_td": 0,
-            "int": 0,
-            "rush_yd": 640,
-            "rush_td": 5,
-            "rec": 28,
-            "rec_yd": 190,
-            "rec_td": 1,
-            "ppg_std": 9.9,
-            "ppg_half": 11.1,
-            "ppg_ppr": 12.3
-          },
-          {
-            "year": 2028,
-            "games": 10,
-            "pass_yd": 0,
-            "pass_td": 0,
-            "int": 0,
-            "rush_yd": 380,
-            "rush_td": 2,
-            "rec": 18,
-            "rec_yd": 110,
-            "rec_td": 0,
-            "ppg_std": 6.1,
-            "ppg_half": 7,
-            "ppg_ppr": 7.9
-          }
-        ]
-      },
-      {
-        "rank": 90,
+        "rank": 91,
         "sleeper_id": "827",
         "name": "Tyrod Taylor",
         "position": "QB",
@@ -5413,7 +5459,7 @@
         "ppg_ppr": 12.9,
         "ppg_std": 12.9,
         "dynasty_val": 0,
-        "dynasty_rank": 1463,
+        "dynasty_rank": 1490,
         "stats": [
           {
             "year": 2026,
@@ -5448,7 +5494,7 @@
         ]
       },
       {
-        "rank": 91,
+        "rank": 92,
         "sleeper_id": "8150",
         "name": "Kyren Williams",
         "position": "RB",
@@ -5458,8 +5504,8 @@
         "ppg_half": 12.9,
         "ppg_ppr": 14.3,
         "ppg_std": 11.6,
-        "dynasty_val": 2353,
-        "dynasty_rank": 72,
+        "dynasty_val": 2383,
+        "dynasty_rank": 70,
         "stats": [
           {
             "year": 2026,
@@ -5509,67 +5555,6 @@
         ]
       },
       {
-        "rank": 92,
-        "sleeper_id": "7611",
-        "name": "Rhamondre Stevenson",
-        "position": "RB",
-        "team": "NE",
-        "age": 28.8,
-        "ppg": 12.9,
-        "ppg_half": 12.9,
-        "ppg_ppr": 14.3,
-        "ppg_std": 11.4,
-        "dynasty_val": 1553,
-        "dynasty_rank": 95,
-        "stats": [
-          {
-            "year": 2026,
-            "games": 13,
-            "pass_yd": 0,
-            "pass_td": 0,
-            "int": 0,
-            "rush_yd": 780,
-            "rush_td": 6,
-            "rec": 38,
-            "rec_yd": 285,
-            "rec_td": 1,
-            "ppg_std": 11.4,
-            "ppg_half": 12.9,
-            "ppg_ppr": 14.3
-          },
-          {
-            "year": 2027,
-            "games": 11,
-            "pass_yd": 0,
-            "pass_td": 0,
-            "int": 0,
-            "rush_yd": 540,
-            "rush_td": 4,
-            "rec": 29,
-            "rec_yd": 210,
-            "rec_td": 0,
-            "ppg_std": 9,
-            "ppg_half": 10.3,
-            "ppg_ppr": 11.6
-          },
-          {
-            "year": 2028,
-            "games": 9,
-            "pass_yd": 0,
-            "pass_td": 0,
-            "int": 0,
-            "rush_yd": 320,
-            "rush_td": 2,
-            "rec": 18,
-            "rec_yd": 130,
-            "rec_td": 0,
-            "ppg_std": 6.3,
-            "ppg_half": 7.3,
-            "ppg_ppr": 8.3
-          }
-        ]
-      },
-      {
         "rank": 93,
         "sleeper_id": "9997",
         "name": "Zay Flowers",
@@ -5580,7 +5565,7 @@
         "ppg_half": 12.8,
         "ppg_ppr": 15.5,
         "ppg_std": 10,
-        "dynasty_val": 4109,
+        "dynasty_val": 4123,
         "dynasty_rank": 33,
         "stats": [
           {
@@ -5642,7 +5627,7 @@
         "ppg_ppr": 12.8,
         "ppg_std": 12.8,
         "dynasty_val": 19,
-        "dynasty_rank": 340,
+        "dynasty_rank": 353,
         "stats": [
           {
             "year": 2026,
@@ -5682,13 +5667,13 @@
         "name": "Ashton Jeanty",
         "position": "RB",
         "team": "LV",
-        "age": 23,
+        "age": 23.1,
         "ppg": 12.7,
         "ppg_half": 12.7,
         "ppg_ppr": 15,
         "ppg_std": 10.5,
-        "dynasty_val": 4993,
-        "dynasty_rank": 25,
+        "dynasty_val": 4818,
+        "dynasty_rank": 27,
         "stats": [
           {
             "year": 2026,
@@ -5739,77 +5724,16 @@
       },
       {
         "rank": 96,
-        "sleeper_id": "9230",
-        "name": "Tanner McKee",
-        "position": "QB",
-        "team": "PHI",
-        "age": 26.6,
-        "ppg": 12.6,
-        "ppg_half": 12.6,
-        "ppg_ppr": 12.6,
-        "ppg_std": 12.6,
-        "dynasty_val": 120,
-        "dynasty_rank": 271,
-        "stats": [
-          {
-            "year": 2026,
-            "games": 4,
-            "pass_yd": 880,
-            "pass_td": 5,
-            "int": 3,
-            "rush_yd": 12,
-            "rush_td": 0,
-            "rec": 0,
-            "rec_yd": 0,
-            "rec_td": 0,
-            "ppg_std": 12.6,
-            "ppg_half": 12.6,
-            "ppg_ppr": 12.6
-          },
-          {
-            "year": 2027,
-            "games": 2,
-            "pass_yd": 410,
-            "pass_td": 2,
-            "int": 2,
-            "rush_yd": 5,
-            "rush_td": 0,
-            "rec": 0,
-            "rec_yd": 0,
-            "rec_td": 0,
-            "ppg_std": 10.5,
-            "ppg_half": 10.5,
-            "ppg_ppr": 10.5
-          },
-          {
-            "year": 2028,
-            "games": 6,
-            "pass_yd": 1350,
-            "pass_td": 8,
-            "int": 5,
-            "rush_yd": 18,
-            "rush_td": 0,
-            "rec": 0,
-            "rec_yd": 0,
-            "rec_td": 0,
-            "ppg_std": 13,
-            "ppg_half": 13,
-            "ppg_ppr": 13
-          }
-        ]
-      },
-      {
-        "rank": 97,
         "sleeper_id": "9224",
         "name": "Chase Brown",
         "position": "RB",
         "team": "CIN",
-        "age": 26.7,
+        "age": 26.8,
         "ppg": 12.6,
         "ppg_half": 12.6,
         "ppg_ppr": 14.5,
         "ppg_std": 10.8,
-        "dynasty_val": 2337,
+        "dynasty_val": 2314,
         "dynasty_rank": 73,
         "stats": [
           {
@@ -5860,68 +5784,68 @@
         ]
       },
       {
-        "rank": 98,
-        "sleeper_id": "7527",
-        "name": "Mac Jones",
-        "position": "QB",
-        "team": "SF",
-        "age": 28.3,
+        "rank": 97,
+        "sleeper_id": "7611",
+        "name": "Rhamondre Stevenson",
+        "position": "RB",
+        "team": "NE",
+        "age": 28.8,
         "ppg": 12.6,
         "ppg_half": 12.6,
-        "ppg_ppr": 12.6,
-        "ppg_std": 12.6,
-        "dynasty_val": 335,
-        "dynasty_rank": 162,
+        "ppg_ppr": 14.1,
+        "ppg_std": 11.1,
+        "dynasty_val": 1394,
+        "dynasty_rank": 100,
         "stats": [
           {
             "year": 2026,
-            "games": 4,
-            "pass_yd": 850,
-            "pass_td": 5,
-            "int": 3,
-            "rush_yd": 22,
-            "rush_td": 0,
-            "rec": 0,
-            "rec_yd": 0,
-            "rec_td": 0,
-            "ppg_std": 12.6,
+            "games": 14,
+            "pass_yd": 0,
+            "pass_td": 0,
+            "int": 0,
+            "rush_yd": 820,
+            "rush_td": 6,
+            "rec": 42,
+            "rec_yd": 310,
+            "rec_td": 1,
+            "ppg_std": 11.1,
             "ppg_half": 12.6,
-            "ppg_ppr": 12.6
+            "ppg_ppr": 14.1
           },
           {
             "year": 2027,
-            "games": 6,
-            "pass_yd": 1350,
-            "pass_td": 8,
-            "int": 6,
-            "rush_yd": 35,
-            "rush_td": 0,
-            "rec": 0,
-            "rec_yd": 0,
+            "games": 12,
+            "pass_yd": 0,
+            "pass_td": 0,
+            "int": 0,
+            "rush_yd": 550,
+            "rush_td": 4,
+            "rec": 28,
+            "rec_yd": 190,
             "rec_td": 0,
-            "ppg_std": 12.9,
-            "ppg_half": 12.9,
-            "ppg_ppr": 12.9
+            "ppg_std": 8.2,
+            "ppg_half": 9.3,
+            "ppg_ppr": 10.5
           },
           {
             "year": 2028,
-            "games": 3,
-            "pass_yd": 620,
-            "pass_td": 3,
-            "int": 3,
-            "rush_yd": 10,
-            "rush_td": 0,
-            "rec": 0,
-            "rec_yd": 0,
+            "games": 10,
+            "pass_yd": 0,
+            "pass_td": 0,
+            "int": 0,
+            "rush_yd": 310,
+            "rush_td": 2,
+            "rec": 15,
+            "rec_yd": 95,
             "rec_td": 0,
-            "ppg_std": 10.6,
-            "ppg_half": 10.6,
-            "ppg_ppr": 10.6
+            "ppg_std": 5.3,
+            "ppg_half": 6,
+            "ppg_ppr": 6.8
           }
         ]
       },
       {
-        "rank": 99,
+        "rank": 98,
         "sleeper_id": "19",
         "name": "Joe Flacco",
         "position": "QB",
@@ -5931,8 +5855,8 @@
         "ppg_half": 12.6,
         "ppg_ppr": 12.6,
         "ppg_std": 12.6,
-        "dynasty_val": 48,
-        "dynasty_rank": 311,
+        "dynasty_val": 63,
+        "dynasty_rank": 309,
         "stats": [
           {
             "year": 2026,
@@ -5967,7 +5891,7 @@
         ]
       },
       {
-        "rank": 100,
+        "rank": 99,
         "sleeper_id": "13289",
         "name": "Drew Allar",
         "position": "QB",
@@ -5977,8 +5901,8 @@
         "ppg_half": 12.6,
         "ppg_ppr": 12.6,
         "ppg_std": 12.6,
-        "dynasty_val": 173,
-        "dynasty_rank": 225,
+        "dynasty_val": 190,
+        "dynasty_rank": 220,
         "stats": [
           {
             "year": 2026,
@@ -5997,33 +5921,94 @@
           },
           {
             "year": 2027,
-            "games": 14,
-            "pass_yd": 3100,
-            "pass_td": 18,
-            "int": 12,
-            "rush_yd": 110,
+            "games": 15,
+            "pass_yd": 3250,
+            "pass_td": 19,
+            "int": 13,
+            "rush_yd": 140,
             "rush_td": 1,
             "rec": 0,
             "rec_yd": 0,
             "rec_td": 0,
-            "ppg_std": 13.5,
-            "ppg_half": 13.5,
-            "ppg_ppr": 13.5
+            "ppg_std": 13.3,
+            "ppg_half": 13.3,
+            "ppg_ppr": 13.3
           },
           {
             "year": 2028,
             "games": 17,
-            "pass_yd": 3850,
+            "pass_yd": 3800,
             "pass_td": 24,
-            "int": 13,
-            "rush_yd": 140,
+            "int": 11,
+            "rush_yd": 165,
             "rush_td": 2,
             "rec": 0,
             "rec_yd": 0,
             "rec_td": 0,
-            "ppg_std": 14.7,
-            "ppg_half": 14.7,
-            "ppg_ppr": 14.7
+            "ppg_std": 15,
+            "ppg_half": 15,
+            "ppg_ppr": 15
+          }
+        ]
+      },
+      {
+        "rank": 100,
+        "sleeper_id": "12481",
+        "name": "Cam Skattebo",
+        "position": "RB",
+        "team": "NYG",
+        "age": 24.9,
+        "ppg": 12.6,
+        "ppg_half": 12.6,
+        "ppg_ppr": 13.8,
+        "ppg_std": 11.4,
+        "dynasty_val": 2037,
+        "dynasty_rank": 81,
+        "stats": [
+          {
+            "year": 2026,
+            "games": 13,
+            "pass_yd": 0,
+            "pass_td": 0,
+            "int": 0,
+            "rush_yd": 820,
+            "rush_td": 6,
+            "rec": 32,
+            "rec_yd": 240,
+            "rec_td": 1,
+            "ppg_std": 11.4,
+            "ppg_half": 12.6,
+            "ppg_ppr": 13.8
+          },
+          {
+            "year": 2027,
+            "games": 14,
+            "pass_yd": 0,
+            "pass_td": 0,
+            "int": 0,
+            "rush_yd": 910,
+            "rush_td": 7,
+            "rec": 38,
+            "rec_yd": 290,
+            "rec_td": 2,
+            "ppg_std": 12.4,
+            "ppg_half": 13.8,
+            "ppg_ppr": 15.1
+          },
+          {
+            "year": 2028,
+            "games": 11,
+            "pass_yd": 0,
+            "pass_td": 0,
+            "int": 0,
+            "rush_yd": 620,
+            "rush_td": 4,
+            "rec": 22,
+            "rec_yd": 160,
+            "rec_td": 1,
+            "ppg_std": 9.8,
+            "ppg_half": 10.8,
+            "ppg_ppr": 11.8
           }
         ]
       }
