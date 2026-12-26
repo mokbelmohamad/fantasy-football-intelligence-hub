@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T17:13:38.623Z",
+  "generatedAt": "2026-12-26T16:23:01.990Z",
   "data": {
     "rankings": [
       {
@@ -740,7 +740,7 @@
         "name": "Christian McCaffrey",
         "position": "RB",
         "team": "SF",
-        "age": 30.5,
+        "age": 30.6,
         "ppg": 18.4,
         "ppg_half": 18.4,
         "ppg_ppr": 20.6,
@@ -1289,7 +1289,7 @@
         "name": "Kirk Cousins",
         "position": "QB",
         "team": "MIN",
-        "age": 38.3,
+        "age": 38.4,
         "ppg": 17.2,
         "ppg_half": 17.2,
         "ppg_ppr": 17.2,
@@ -2387,7 +2387,7 @@
         "name": "James Cook III",
         "position": "RB",
         "team": "BUF",
-        "age": 27.2,
+        "age": 27.3,
         "ppg": 15.2,
         "ppg_half": 15.2,
         "ppg_ppr": 16.5,
@@ -2753,7 +2753,7 @@
         "name": "Jonah Coleman",
         "position": "RB",
         "team": "DEN",
-        "age": 23.3,
+        "age": 23.4,
         "ppg": 15,
         "ppg_half": 15,
         "ppg_ppr": 16.6,
@@ -5087,7 +5087,7 @@
         "name": "Jaylen Warren",
         "position": "RB",
         "team": "PIT",
-        "age": 28.1,
+        "age": 28.2,
         "ppg": 13.2,
         "ppg_half": 13.2,
         "ppg_ppr": 14.8,
@@ -5449,6 +5449,67 @@
       },
       {
         "rank": 91,
+        "sleeper_id": "7591",
+        "name": "Justin Fields",
+        "position": "QB",
+        "team": "KC",
+        "age": 27.8,
+        "ppg": 13,
+        "ppg_half": 13,
+        "ppg_ppr": 13,
+        "ppg_std": 13,
+        "dynasty_val": 163,
+        "dynasty_rank": 245,
+        "stats": [
+          {
+            "year": 2026,
+            "games": 2,
+            "pass_yd": 210,
+            "pass_td": 1,
+            "int": 1,
+            "rush_yd": 95,
+            "rush_td": 1,
+            "rec": 0,
+            "rec_yd": 0,
+            "rec_td": 0,
+            "ppg_std": 13,
+            "ppg_half": 13,
+            "ppg_ppr": 13
+          },
+          {
+            "year": 2027,
+            "games": 5,
+            "pass_yd": 780,
+            "pass_td": 4,
+            "int": 3,
+            "rush_yd": 310,
+            "rush_td": 3,
+            "rec": 0,
+            "rec_yd": 0,
+            "rec_td": 0,
+            "ppg_std": 18,
+            "ppg_half": 18,
+            "ppg_ppr": 18
+          },
+          {
+            "year": 2028,
+            "games": 4,
+            "pass_yd": 550,
+            "pass_td": 3,
+            "int": 2,
+            "rush_yd": 220,
+            "rush_td": 2,
+            "rec": 0,
+            "rec_yd": 0,
+            "rec_td": 0,
+            "ppg_std": 16,
+            "ppg_half": 16,
+            "ppg_ppr": 16
+          }
+        ]
+      },
+      {
+        "rank": 92,
         "sleeper_id": "827",
         "name": "Tyrod Taylor",
         "position": "QB",
@@ -5494,7 +5555,7 @@
         ]
       },
       {
-        "rank": 92,
+        "rank": 93,
         "sleeper_id": "8150",
         "name": "Kyren Williams",
         "position": "RB",
@@ -5555,7 +5616,7 @@
         ]
       },
       {
-        "rank": 93,
+        "rank": 94,
         "sleeper_id": "9997",
         "name": "Zay Flowers",
         "position": "WR",
@@ -5616,7 +5677,7 @@
         ]
       },
       {
-        "rank": 94,
+        "rank": 95,
         "sleeper_id": "829",
         "name": "Andy Dalton",
         "position": "QB",
@@ -5662,7 +5723,7 @@
         ]
       },
       {
-        "rank": 95,
+        "rank": 96,
         "sleeper_id": "12527",
         "name": "Ashton Jeanty",
         "position": "RB",
@@ -5723,7 +5784,7 @@
         ]
       },
       {
-        "rank": 96,
+        "rank": 97,
         "sleeper_id": "9224",
         "name": "Chase Brown",
         "position": "RB",
@@ -5784,7 +5845,7 @@
         ]
       },
       {
-        "rank": 97,
+        "rank": 98,
         "sleeper_id": "7611",
         "name": "Rhamondre Stevenson",
         "position": "RB",
@@ -5845,7 +5906,7 @@
         ]
       },
       {
-        "rank": 98,
+        "rank": 99,
         "sleeper_id": "19",
         "name": "Joe Flacco",
         "position": "QB",
@@ -5891,7 +5952,7 @@
         ]
       },
       {
-        "rank": 99,
+        "rank": 100,
         "sleeper_id": "13289",
         "name": "Drew Allar",
         "position": "QB",
@@ -5948,67 +6009,6 @@
             "ppg_std": 15,
             "ppg_half": 15,
             "ppg_ppr": 15
-          }
-        ]
-      },
-      {
-        "rank": 100,
-        "sleeper_id": "12481",
-        "name": "Cam Skattebo",
-        "position": "RB",
-        "team": "NYG",
-        "age": 24.9,
-        "ppg": 12.6,
-        "ppg_half": 12.6,
-        "ppg_ppr": 13.8,
-        "ppg_std": 11.4,
-        "dynasty_val": 2041,
-        "dynasty_rank": 79,
-        "stats": [
-          {
-            "year": 2026,
-            "games": 13,
-            "pass_yd": 0,
-            "pass_td": 0,
-            "int": 0,
-            "rush_yd": 820,
-            "rush_td": 6,
-            "rec": 32,
-            "rec_yd": 240,
-            "rec_td": 1,
-            "ppg_std": 11.4,
-            "ppg_half": 12.6,
-            "ppg_ppr": 13.8
-          },
-          {
-            "year": 2027,
-            "games": 14,
-            "pass_yd": 0,
-            "pass_td": 0,
-            "int": 0,
-            "rush_yd": 910,
-            "rush_td": 7,
-            "rec": 38,
-            "rec_yd": 290,
-            "rec_td": 2,
-            "ppg_std": 12.4,
-            "ppg_half": 13.8,
-            "ppg_ppr": 15.1
-          },
-          {
-            "year": 2028,
-            "games": 11,
-            "pass_yd": 0,
-            "pass_td": 0,
-            "int": 0,
-            "rush_yd": 620,
-            "rush_td": 4,
-            "rec": 22,
-            "rec_yd": 160,
-            "rec_td": 1,
-            "ppg_std": 9.8,
-            "ppg_half": 10.8,
-            "ppg_ppr": 11.8
           }
         ]
       }
