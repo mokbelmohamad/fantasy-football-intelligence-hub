@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T16:57:51.866Z",
+  "generatedAt": "2026-12-28T20:48:57.463Z",
   "data": {
     "rankings": [
       {
@@ -13,7 +13,7 @@
         "ppg_half": 22.1,
         "ppg_ppr": 22.1,
         "ppg_std": 22.1,
-        "dynasty_val": 9791,
+        "dynasty_val": 9820,
         "dynasty_rank": 3,
         "stats": [
           {
@@ -74,7 +74,7 @@
         "ppg_half": 21.1,
         "ppg_ppr": 21.1,
         "ppg_std": 21.1,
-        "dynasty_val": 7968,
+        "dynasty_val": 7977,
         "dynasty_rank": 6,
         "stats": [
           {
@@ -135,8 +135,8 @@
         "ppg_half": 21.1,
         "ppg_ppr": 21.1,
         "ppg_std": 21.1,
-        "dynasty_val": 4849,
-        "dynasty_rank": 26,
+        "dynasty_val": 4919,
+        "dynasty_rank": 25,
         "stats": [
           {
             "year": 2026,
@@ -257,7 +257,7 @@
         "ppg_half": 20,
         "ppg_ppr": 22.1,
         "ppg_std": 17.9,
-        "dynasty_val": 9409,
+        "dynasty_val": 9433,
         "dynasty_rank": 4,
         "stats": [
           {
@@ -318,8 +318,8 @@
         "ppg_half": 19.3,
         "ppg_ppr": 19.3,
         "ppg_std": 19.3,
-        "dynasty_val": 7777,
-        "dynasty_rank": 8,
+        "dynasty_val": 7873,
+        "dynasty_rank": 7,
         "stats": [
           {
             "year": 2026,
@@ -379,7 +379,7 @@
         "ppg_half": 19.2,
         "ppg_ppr": 19.2,
         "ppg_std": 19.2,
-        "dynasty_val": 6655,
+        "dynasty_val": 6564,
         "dynasty_rank": 11,
         "stats": [
           {
@@ -440,7 +440,7 @@
         "ppg_half": 18.9,
         "ppg_ppr": 18.9,
         "ppg_std": 18.9,
-        "dynasty_val": 6038,
+        "dynasty_val": 6039,
         "dynasty_rank": 17,
         "stats": [
           {
@@ -496,12 +496,12 @@
         "name": "Jordan Love",
         "position": "QB",
         "team": "GB",
-        "age": 28.1,
+        "age": 28.2,
         "ppg": 18.8,
         "ppg_half": 18.8,
         "ppg_ppr": 18.8,
         "ppg_std": 18.8,
-        "dynasty_val": 5242,
+        "dynasty_val": 5252,
         "dynasty_rank": 23,
         "stats": [
           {
@@ -623,7 +623,7 @@
         "ppg_half": 18.5,
         "ppg_ppr": 18.5,
         "ppg_std": 18.5,
-        "dynasty_val": 3647,
+        "dynasty_val": 3626,
         "dynasty_rank": 43,
         "stats": [
           {
@@ -684,7 +684,7 @@
         "ppg_half": 18.4,
         "ppg_ppr": 18.4,
         "ppg_std": 18.4,
-        "dynasty_val": 5986,
+        "dynasty_val": 5996,
         "dynasty_rank": 18,
         "stats": [
           {
@@ -745,7 +745,7 @@
         "ppg_half": 18.4,
         "ppg_ppr": 20.6,
         "ppg_std": 16.3,
-        "dynasty_val": 4182,
+        "dynasty_val": 4178,
         "dynasty_rank": 31,
         "stats": [
           {
@@ -806,7 +806,7 @@
         "ppg_half": 18.2,
         "ppg_ppr": 21.7,
         "ppg_std": 14.7,
-        "dynasty_val": 9945,
+        "dynasty_val": 9923,
         "dynasty_rank": 2,
         "stats": [
           {
@@ -867,7 +867,7 @@
         "ppg_half": 18.1,
         "ppg_ppr": 21.8,
         "ppg_std": 14.5,
-        "dynasty_val": 9345,
+        "dynasty_val": 9332,
         "dynasty_rank": 5,
         "stats": [
           {
@@ -928,8 +928,8 @@
         "ppg_half": 17.9,
         "ppg_ppr": 17.9,
         "ppg_std": 17.9,
-        "dynasty_val": 1009,
-        "dynasty_rank": 122,
+        "dynasty_val": 841,
+        "dynasty_rank": 130,
         "stats": [
           {
             "year": 2026,
@@ -989,7 +989,7 @@
         "ppg_half": 17.9,
         "ppg_ppr": 19.6,
         "ppg_std": 16.2,
-        "dynasty_val": 6179,
+        "dynasty_val": 6183,
         "dynasty_rank": 15,
         "stats": [
           {
@@ -1050,8 +1050,8 @@
         "ppg_half": 17.7,
         "ppg_ppr": 21.2,
         "ppg_std": 14.2,
-        "dynasty_val": 7887,
-        "dynasty_rank": 7,
+        "dynasty_val": 7872,
+        "dynasty_rank": 8,
         "stats": [
           {
             "year": 2026,
@@ -1111,8 +1111,8 @@
         "ppg_half": 17.6,
         "ppg_ppr": 18.9,
         "ppg_std": 16.4,
-        "dynasty_val": 4129,
-        "dynasty_rank": 33,
+        "dynasty_val": 3384,
+        "dynasty_rank": 47,
         "stats": [
           {
             "year": 2026,
@@ -1172,7 +1172,7 @@
         "ppg_half": 17.4,
         "ppg_ppr": 17.4,
         "ppg_std": 17.4,
-        "dynasty_val": 4607,
+        "dynasty_val": 4587,
         "dynasty_rank": 28,
         "stats": [
           {
@@ -1233,8 +1233,8 @@
         "ppg_half": 17.2,
         "ppg_ppr": 19.4,
         "ppg_std": 15,
-        "dynasty_val": 3451,
-        "dynasty_rank": 45,
+        "dynasty_val": 3435,
+        "dynasty_rank": 44,
         "stats": [
           {
             "year": 2026,
@@ -1294,8 +1294,8 @@
         "ppg_half": 17.2,
         "ppg_ppr": 17.2,
         "ppg_std": 17.2,
-        "dynasty_val": 1181,
-        "dynasty_rank": 116,
+        "dynasty_val": 1307,
+        "dynasty_rank": 112,
         "stats": [
           {
             "year": 2026,
@@ -1355,7 +1355,7 @@
         "ppg_half": 17.1,
         "ppg_ppr": 17.1,
         "ppg_std": 17.1,
-        "dynasty_val": 2934,
+        "dynasty_val": 2932,
         "dynasty_rank": 54,
         "stats": [
           {
@@ -1416,7 +1416,7 @@
         "ppg_half": 17,
         "ppg_ppr": 20.4,
         "ppg_std": 13.6,
-        "dynasty_val": 6235,
+        "dynasty_val": 6216,
         "dynasty_rank": 14,
         "stats": [
           {
@@ -1477,8 +1477,8 @@
         "ppg_half": 16.7,
         "ppg_ppr": 16.7,
         "ppg_std": 16.7,
-        "dynasty_val": 470,
-        "dynasty_rank": 148,
+        "dynasty_val": 455,
+        "dynasty_rank": 150,
         "stats": [
           {
             "year": 2026,
@@ -1538,8 +1538,8 @@
         "ppg_half": 16.6,
         "ppg_ppr": 16.6,
         "ppg_std": 16.6,
-        "dynasty_val": 3098,
-        "dynasty_rank": 51,
+        "dynasty_val": 3084,
+        "dynasty_rank": 52,
         "stats": [
           {
             "year": 2026,
@@ -1599,8 +1599,8 @@
         "ppg_half": 16.4,
         "ppg_ppr": 16.4,
         "ppg_std": 16.4,
-        "dynasty_val": 2827,
-        "dynasty_rank": 57,
+        "dynasty_val": 2847,
+        "dynasty_rank": 56,
         "stats": [
           {
             "year": 2026,
@@ -1660,7 +1660,7 @@
         "ppg_half": 16.3,
         "ppg_ppr": 20,
         "ppg_std": 12.7,
-        "dynasty_val": 6325,
+        "dynasty_val": 6351,
         "dynasty_rank": 13,
         "stats": [
           {
@@ -1721,8 +1721,8 @@
         "ppg_half": 16.1,
         "ppg_ppr": 16.1,
         "ppg_std": 16.1,
-        "dynasty_val": 591,
-        "dynasty_rank": 138,
+        "dynasty_val": 610,
+        "dynasty_rank": 137,
         "stats": [
           {
             "year": 2026,
@@ -1782,7 +1782,7 @@
         "ppg_half": 16.1,
         "ppg_ppr": 16.1,
         "ppg_std": 16.1,
-        "dynasty_val": 5255,
+        "dynasty_val": 5254,
         "dynasty_rank": 22,
         "stats": [
           {
@@ -1843,8 +1843,8 @@
         "ppg_half": 16,
         "ppg_ppr": 16,
         "ppg_std": 16,
-        "dynasty_val": 2494,
-        "dynasty_rank": 65,
+        "dynasty_val": 2500,
+        "dynasty_rank": 66,
         "stats": [
           {
             "year": 2026,
@@ -1904,7 +1904,7 @@
         "ppg_half": 15.9,
         "ppg_ppr": 15.9,
         "ppg_std": 15.9,
-        "dynasty_val": 2761,
+        "dynasty_val": 2723,
         "dynasty_rank": 59,
         "stats": [
           {
@@ -1965,7 +1965,7 @@
         "ppg_half": 15.8,
         "ppg_ppr": 15.8,
         "ppg_std": 15.8,
-        "dynasty_val": 3028,
+        "dynasty_val": 3023,
         "dynasty_rank": 53,
         "stats": [
           {
@@ -2026,8 +2026,8 @@
         "ppg_half": 15.8,
         "ppg_ppr": 15.8,
         "ppg_std": 15.8,
-        "dynasty_val": 10,
-        "dynasty_rank": 465,
+        "dynasty_val": 11,
+        "dynasty_rank": 462,
         "stats": [
           {
             "year": 2026,
@@ -2087,7 +2087,7 @@
         "ppg_half": 15.7,
         "ppg_ppr": 19.2,
         "ppg_std": 12.2,
-        "dynasty_val": 7427,
+        "dynasty_val": 7398,
         "dynasty_rank": 9,
         "stats": [
           {
@@ -2148,8 +2148,8 @@
         "ppg_half": 15.7,
         "ppg_ppr": 15.7,
         "ppg_std": 15.7,
-        "dynasty_val": 1770,
-        "dynasty_rank": 92,
+        "dynasty_val": 1764,
+        "dynasty_rank": 90,
         "stats": [
           {
             "year": 2026,
@@ -2209,7 +2209,7 @@
         "ppg_half": 15.5,
         "ppg_ppr": 15.5,
         "ppg_std": 15.5,
-        "dynasty_val": 3990,
+        "dynasty_val": 3975,
         "dynasty_rank": 36,
         "stats": [
           {
@@ -2270,8 +2270,8 @@
         "ppg_half": 15.5,
         "ppg_ppr": 15.5,
         "ppg_std": 15.5,
-        "dynasty_val": 2516,
-        "dynasty_rank": 64,
+        "dynasty_val": 2534,
+        "dynasty_rank": 65,
         "stats": [
           {
             "year": 2026,
@@ -2331,8 +2331,8 @@
         "ppg_half": 15.4,
         "ppg_ppr": 16.9,
         "ppg_std": 13.9,
-        "dynasty_val": 3458,
-        "dynasty_rank": 44,
+        "dynasty_val": 3628,
+        "dynasty_rank": 42,
         "stats": [
           {
             "year": 2026,
@@ -2392,7 +2392,7 @@
         "ppg_half": 15.2,
         "ppg_ppr": 16.5,
         "ppg_std": 13.9,
-        "dynasty_val": 5279,
+        "dynasty_val": 5275,
         "dynasty_rank": 21,
         "stats": [
           {
@@ -2453,8 +2453,8 @@
         "ppg_half": 15.2,
         "ppg_ppr": 15.2,
         "ppg_std": 15.2,
-        "dynasty_val": 1387,
-        "dynasty_rank": 104,
+        "dynasty_val": 1430,
+        "dynasty_rank": 102,
         "stats": [
           {
             "year": 2026,
@@ -2514,7 +2514,7 @@
         "ppg_half": 15.2,
         "ppg_ppr": 18.6,
         "ppg_std": 11.8,
-        "dynasty_val": 6449,
+        "dynasty_val": 6490,
         "dynasty_rank": 12,
         "stats": [
           {
@@ -2575,8 +2575,8 @@
         "ppg_half": 15.1,
         "ppg_ppr": 16.3,
         "ppg_std": 14,
-        "dynasty_val": 4035,
-        "dynasty_rank": 35,
+        "dynasty_val": 4045,
+        "dynasty_rank": 34,
         "stats": [
           {
             "year": 2026,
@@ -2636,8 +2636,8 @@
         "ppg_half": 15.1,
         "ppg_ppr": 15.1,
         "ppg_std": 15.1,
-        "dynasty_val": 172,
-        "dynasty_rank": 242,
+        "dynasty_val": 173,
+        "dynasty_rank": 245,
         "stats": [
           {
             "year": 2026,
@@ -2697,8 +2697,8 @@
         "ppg_half": 15.1,
         "ppg_ppr": 15.1,
         "ppg_std": 15.1,
-        "dynasty_val": 1386,
-        "dynasty_rank": 105,
+        "dynasty_val": 1425,
+        "dynasty_rank": 103,
         "stats": [
           {
             "year": 2026,
@@ -2758,8 +2758,8 @@
         "ppg_half": 15,
         "ppg_ppr": 16.6,
         "ppg_std": 13.4,
-        "dynasty_val": 3272,
-        "dynasty_rank": 47,
+        "dynasty_val": 3239,
+        "dynasty_rank": 49,
         "stats": [
           {
             "year": 2026,
@@ -2820,7 +2820,7 @@
         "ppg_ppr": 15,
         "ppg_std": 15,
         "dynasty_val": 0,
-        "dynasty_rank": 1142,
+        "dynasty_rank": 1143,
         "stats": [
           {
             "year": 2026,
@@ -2880,8 +2880,8 @@
         "ppg_half": 14.9,
         "ppg_ppr": 14.9,
         "ppg_std": 14.9,
-        "dynasty_val": 144,
-        "dynasty_rank": 265,
+        "dynasty_val": 149,
+        "dynasty_rank": 264,
         "stats": [
           {
             "year": 2026,
@@ -2941,7 +2941,7 @@
         "ppg_half": 14.7,
         "ppg_ppr": 17.6,
         "ppg_std": 11.8,
-        "dynasty_val": 5615,
+        "dynasty_val": 5451,
         "dynasty_rank": 19,
         "stats": [
           {
@@ -3002,8 +3002,8 @@
         "ppg_half": 14.5,
         "ppg_ppr": 17.8,
         "ppg_std": 11.3,
-        "dynasty_val": 4851,
-        "dynasty_rank": 25,
+        "dynasty_val": 4875,
+        "dynasty_rank": 26,
         "stats": [
           {
             "year": 2026,
@@ -3063,7 +3063,7 @@
         "ppg_half": 14.5,
         "ppg_ppr": 15.9,
         "ppg_std": 13.1,
-        "dynasty_val": 3184,
+        "dynasty_val": 3166,
         "dynasty_rank": 50,
         "stats": [
           {
@@ -3124,7 +3124,7 @@
         "ppg_half": 14.2,
         "ppg_ppr": 16,
         "ppg_std": 12.5,
-        "dynasty_val": 2707,
+        "dynasty_val": 2688,
         "dynasty_rank": 60,
         "stats": [
           {
@@ -3185,7 +3185,7 @@
         "ppg_half": 14.2,
         "ppg_ppr": 17.3,
         "ppg_std": 11.2,
-        "dynasty_val": 2672,
+        "dynasty_val": 2659,
         "dynasty_rank": 62,
         "stats": [
           {
@@ -3246,8 +3246,8 @@
         "ppg_half": 14.2,
         "ppg_ppr": 14.2,
         "ppg_std": 14.2,
-        "dynasty_val": 15,
-        "dynasty_rank": 390,
+        "dynasty_val": 17,
+        "dynasty_rank": 382,
         "stats": [
           {
             "year": 2026,
@@ -3307,8 +3307,8 @@
         "ppg_half": 14.2,
         "ppg_ppr": 17.1,
         "ppg_std": 11.3,
-        "dynasty_val": 4219,
-        "dynasty_rank": 30,
+        "dynasty_val": 4186,
+        "dynasty_rank": 29,
         "stats": [
           {
             "year": 2026,
@@ -3368,8 +3368,8 @@
         "ppg_half": 14.1,
         "ppg_ppr": 17,
         "ppg_std": 11.2,
-        "dynasty_val": 4259,
-        "dynasty_rank": 29,
+        "dynasty_val": 4101,
+        "dynasty_rank": 33,
         "stats": [
           {
             "year": 2026,
@@ -3429,8 +3429,8 @@
         "ppg_half": 14.1,
         "ppg_ppr": 14.1,
         "ppg_std": 14.1,
-        "dynasty_val": 386,
-        "dynasty_rank": 157,
+        "dynasty_val": 403,
+        "dynasty_rank": 154,
         "stats": [
           {
             "year": 2026,
@@ -3490,8 +3490,8 @@
         "ppg_half": 14.1,
         "ppg_ppr": 14.1,
         "ppg_std": 14.1,
-        "dynasty_val": 251,
-        "dynasty_rank": 206,
+        "dynasty_val": 244,
+        "dynasty_rank": 208,
         "stats": [
           {
             "year": 2026,
@@ -3551,7 +3551,7 @@
         "ppg_half": 14.1,
         "ppg_ppr": 14.1,
         "ppg_std": 14.1,
-        "dynasty_val": 1370,
+        "dynasty_val": 1376,
         "dynasty_rank": 106,
         "stats": [
           {
@@ -3612,8 +3612,8 @@
         "ppg_half": 14.1,
         "ppg_ppr": 14.1,
         "ppg_std": 14.1,
-        "dynasty_val": 164,
-        "dynasty_rank": 248,
+        "dynasty_val": 165,
+        "dynasty_rank": 251,
         "stats": [
           {
             "year": 2026,
@@ -3673,8 +3673,8 @@
         "ppg_half": 14,
         "ppg_ppr": 14,
         "ppg_std": 14,
-        "dynasty_val": 61,
-        "dynasty_rank": 313,
+        "dynasty_val": 59,
+        "dynasty_rank": 319,
         "stats": [
           {
             "year": 2026,
@@ -3734,8 +3734,8 @@
         "ppg_half": 13.8,
         "ppg_ppr": 13.8,
         "ppg_std": 13.8,
-        "dynasty_val": 325,
-        "dynasty_rank": 176,
+        "dynasty_val": 340,
+        "dynasty_rank": 171,
         "stats": [
           {
             "year": 2026,
@@ -3780,7 +3780,7 @@
         "ppg_half": 13.8,
         "ppg_ppr": 13.8,
         "ppg_std": 13.8,
-        "dynasty_val": 1649,
+        "dynasty_val": 1665,
         "dynasty_rank": 94,
         "stats": [
           {
@@ -3836,7 +3836,7 @@
         "name": "Derek Carr",
         "position": "QB",
         "team": "",
-        "age": 35.7,
+        "age": 35.8,
         "ppg": 13.8,
         "ppg_half": 13.8,
         "ppg_ppr": 13.8,
@@ -3902,8 +3902,8 @@
         "ppg_half": 13.7,
         "ppg_ppr": 13.7,
         "ppg_std": 13.7,
-        "dynasty_val": 3233,
-        "dynasty_rank": 49,
+        "dynasty_val": 3246,
+        "dynasty_rank": 48,
         "stats": [
           {
             "year": 2026,
@@ -4009,7 +4009,7 @@
         "ppg_half": 13.7,
         "ppg_ppr": 17.1,
         "ppg_std": 10.3,
-        "dynasty_val": 7400,
+        "dynasty_val": 7379,
         "dynasty_rank": 10,
         "stats": [
           {
@@ -4070,8 +4070,8 @@
         "ppg_half": 13.6,
         "ppg_ppr": 13.6,
         "ppg_std": 13.6,
-        "dynasty_val": 744,
-        "dynasty_rank": 134,
+        "dynasty_val": 807,
+        "dynasty_rank": 132,
         "stats": [
           {
             "year": 2026,
@@ -4131,8 +4131,8 @@
         "ppg_half": 13.6,
         "ppg_ppr": 16.3,
         "ppg_std": 10.8,
-        "dynasty_val": 3802,
-        "dynasty_rank": 41,
+        "dynasty_val": 3813,
+        "dynasty_rank": 40,
         "stats": [
           {
             "year": 2026,
@@ -4193,7 +4193,7 @@
         "ppg_ppr": 13.5,
         "ppg_std": 13.5,
         "dynasty_val": 14,
-        "dynasty_rank": 396,
+        "dynasty_rank": 402,
         "stats": [
           {
             "year": 2026,
@@ -4253,8 +4253,8 @@
         "ppg_half": 13.5,
         "ppg_ppr": 16.3,
         "ppg_std": 10.8,
-        "dynasty_val": 3749,
-        "dynasty_rank": 42,
+        "dynasty_val": 3760,
+        "dynasty_rank": 41,
         "stats": [
           {
             "year": 2026,
@@ -4315,7 +4315,7 @@
         "ppg_ppr": 13.5,
         "ppg_std": 13.5,
         "dynasty_val": 0,
-        "dynasty_rank": 1468,
+        "dynasty_rank": 1469,
         "stats": [
           {
             "year": 2026,
@@ -4375,8 +4375,8 @@
         "ppg_half": 13.5,
         "ppg_ppr": 13.5,
         "ppg_std": 13.5,
-        "dynasty_val": 12,
-        "dynasty_rank": 434,
+        "dynasty_val": 13,
+        "dynasty_rank": 425,
         "stats": [
           {
             "year": 2026,
@@ -4437,7 +4437,7 @@
         "ppg_ppr": 13.5,
         "ppg_std": 13.5,
         "dynasty_val": 15,
-        "dynasty_rank": 382,
+        "dynasty_rank": 389,
         "stats": [
           {
             "year": 2026,
@@ -4497,8 +4497,8 @@
         "ppg_half": 13.5,
         "ppg_ppr": 13.5,
         "ppg_std": 13.5,
-        "dynasty_val": 1167,
-        "dynasty_rank": 117,
+        "dynasty_val": 1225,
+        "dynasty_rank": 114,
         "stats": [
           {
             "year": 2026,
@@ -4558,8 +4558,8 @@
         "ppg_half": 13.4,
         "ppg_ppr": 16.5,
         "ppg_std": 10.3,
-        "dynasty_val": 4147,
-        "dynasty_rank": 32,
+        "dynasty_val": 4186,
+        "dynasty_rank": 30,
         "stats": [
           {
             "year": 2026,
@@ -4614,13 +4614,13 @@
         "name": "D'Andre Swift",
         "position": "RB",
         "team": "CHI",
-        "age": 27.9,
+        "age": 28,
         "ppg": 13.4,
         "ppg_half": 13.4,
         "ppg_ppr": 14.9,
         "ppg_std": 11.9,
-        "dynasty_val": 2475,
-        "dynasty_rank": 66,
+        "dynasty_val": 2448,
+        "dynasty_rank": 68,
         "stats": [
           {
             "year": 2026,
@@ -4680,8 +4680,8 @@
         "ppg_half": 13.4,
         "ppg_ppr": 16.3,
         "ppg_std": 10.6,
-        "dynasty_val": 1391,
-        "dynasty_rank": 103,
+        "dynasty_val": 1424,
+        "dynasty_rank": 104,
         "stats": [
           {
             "year": 2026,
@@ -4741,7 +4741,7 @@
         "ppg_half": 13.4,
         "ppg_ppr": 14.4,
         "ppg_std": 12.4,
-        "dynasty_val": 2681,
+        "dynasty_val": 2673,
         "dynasty_rank": 61,
         "stats": [
           {
@@ -4802,8 +4802,8 @@
         "ppg_half": 13.3,
         "ppg_ppr": 13.3,
         "ppg_std": 13.3,
-        "dynasty_val": 291,
-        "dynasty_rank": 186,
+        "dynasty_val": 316,
+        "dynasty_rank": 181,
         "stats": [
           {
             "year": 2026,
@@ -4848,8 +4848,8 @@
         "ppg_half": 13.3,
         "ppg_ppr": 16,
         "ppg_std": 10.5,
-        "dynasty_val": 3911,
-        "dynasty_rank": 39,
+        "dynasty_val": 3955,
+        "dynasty_rank": 38,
         "stats": [
           {
             "year": 2026,
@@ -4909,7 +4909,7 @@
         "ppg_half": 13.3,
         "ppg_ppr": 15.5,
         "ppg_std": 11.1,
-        "dynasty_val": 3986,
+        "dynasty_val": 3965,
         "dynasty_rank": 37,
         "stats": [
           {
@@ -4970,8 +4970,8 @@
         "ppg_half": 13.3,
         "ppg_ppr": 13.3,
         "ppg_std": 13.3,
-        "dynasty_val": 854,
-        "dynasty_rank": 131,
+        "dynasty_val": 896,
+        "dynasty_rank": 129,
         "stats": [
           {
             "year": 2026,
@@ -5031,8 +5031,8 @@
         "ppg_half": 13.3,
         "ppg_ppr": 14.4,
         "ppg_std": 12.3,
-        "dynasty_val": 3271,
-        "dynasty_rank": 48,
+        "dynasty_val": 3410,
+        "dynasty_rank": 45,
         "stats": [
           {
             "year": 2026,
@@ -5092,8 +5092,8 @@
         "ppg_half": 13.2,
         "ppg_ppr": 14.8,
         "ppg_std": 11.6,
-        "dynasty_val": 2160,
-        "dynasty_rank": 77,
+        "dynasty_val": 2181,
+        "dynasty_rank": 76,
         "stats": [
           {
             "year": 2026,
@@ -5153,8 +5153,8 @@
         "ppg_half": 13.2,
         "ppg_ppr": 13.2,
         "ppg_std": 13.2,
-        "dynasty_val": 303,
-        "dynasty_rank": 183,
+        "dynasty_val": 321,
+        "dynasty_rank": 179,
         "stats": [
           {
             "year": 2026,
@@ -5215,7 +5215,7 @@
         "ppg_ppr": 13.2,
         "ppg_std": 13.2,
         "dynasty_val": 132,
-        "dynasty_rank": 277,
+        "dynasty_rank": 276,
         "stats": [
           {
             "year": 2026,
@@ -5275,8 +5275,8 @@
         "ppg_half": 13.1,
         "ppg_ppr": 13.1,
         "ppg_std": 13.1,
-        "dynasty_val": 99,
-        "dynasty_rank": 294,
+        "dynasty_val": 102,
+        "dynasty_rank": 293,
         "stats": [
           {
             "year": 2026,
@@ -5336,8 +5336,8 @@
         "ppg_half": 13.1,
         "ppg_ppr": 14.4,
         "ppg_std": 11.9,
-        "dynasty_val": 1818,
-        "dynasty_rank": 90,
+        "dynasty_val": 1819,
+        "dynasty_rank": 88,
         "stats": [
           {
             "year": 2026,
@@ -5397,8 +5397,8 @@
         "ppg_half": 13.1,
         "ppg_ppr": 16.1,
         "ppg_std": 10.1,
-        "dynasty_val": 2115,
-        "dynasty_rank": 79,
+        "dynasty_val": 2177,
+        "dynasty_rank": 77,
         "stats": [
           {
             "year": 2026,
@@ -5458,8 +5458,8 @@
         "ppg_half": 13,
         "ppg_ppr": 13,
         "ppg_std": 13,
-        "dynasty_val": 172,
-        "dynasty_rank": 243,
+        "dynasty_val": 176,
+        "dynasty_rank": 240,
         "stats": [
           {
             "year": 2026,
@@ -5520,7 +5520,7 @@
         "ppg_ppr": 12.9,
         "ppg_std": 12.9,
         "dynasty_val": 0,
-        "dynasty_rank": 1512,
+        "dynasty_rank": 1513,
         "stats": [
           {
             "year": 2026,
@@ -5565,7 +5565,7 @@
         "ppg_half": 12.9,
         "ppg_ppr": 14.3,
         "ppg_std": 11.6,
-        "dynasty_val": 2470,
+        "dynasty_val": 2477,
         "dynasty_rank": 67,
         "stats": [
           {
@@ -5626,8 +5626,8 @@
         "ppg_half": 12.8,
         "ppg_ppr": 15.5,
         "ppg_std": 10,
-        "dynasty_val": 4094,
-        "dynasty_rank": 34,
+        "dynasty_val": 4131,
+        "dynasty_rank": 32,
         "stats": [
           {
             "year": 2026,
@@ -5688,7 +5688,7 @@
         "ppg_ppr": 12.8,
         "ppg_std": 12.8,
         "dynasty_val": 19,
-        "dynasty_rank": 373,
+        "dynasty_rank": 375,
         "stats": [
           {
             "year": 2026,
@@ -5733,7 +5733,7 @@
         "ppg_half": 12.7,
         "ppg_ppr": 15,
         "ppg_std": 10.5,
-        "dynasty_val": 4730,
+        "dynasty_val": 4677,
         "dynasty_rank": 27,
         "stats": [
           {
@@ -5794,7 +5794,7 @@
         "ppg_half": 12.6,
         "ppg_ppr": 14.5,
         "ppg_std": 10.8,
-        "dynasty_val": 2389,
+        "dynasty_val": 2395,
         "dynasty_rank": 70,
         "stats": [
           {
@@ -5855,8 +5855,8 @@
         "ppg_half": 12.6,
         "ppg_ppr": 14.1,
         "ppg_std": 11.1,
-        "dynasty_val": 1679,
-        "dynasty_rank": 93,
+        "dynasty_val": 1513,
+        "dynasty_rank": 97,
         "stats": [
           {
             "year": 2026,
@@ -5916,8 +5916,8 @@
         "ppg_half": 12.6,
         "ppg_ppr": 12.6,
         "ppg_std": 12.6,
-        "dynasty_val": 78,
-        "dynasty_rank": 305,
+        "dynasty_val": 82,
+        "dynasty_rank": 302,
         "stats": [
           {
             "year": 2026,
@@ -5962,7 +5962,7 @@
         "ppg_half": 12.6,
         "ppg_ppr": 12.6,
         "ppg_std": 12.6,
-        "dynasty_val": 180,
+        "dynasty_val": 190,
         "dynasty_rank": 230,
         "stats": [
           {
