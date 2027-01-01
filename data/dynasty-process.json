@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T17:53:38.521Z",
+  "generatedAt": "2027-01-01T18:11:40.187Z",
   "ids": [
     {
       "mfl_id": "17462",
@@ -464660,7 +464660,7 @@
       "ecr_pos": "1.8",
       "value_1qb": "10089",
       "value_2qb": "8803",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23070"
     },
     {
@@ -464674,7 +464674,7 @@
       "ecr_pos": "2.2",
       "value_1qb": "9948",
       "value_2qb": "8639",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "19788"
     },
     {
@@ -464688,7 +464688,7 @@
       "ecr_pos": "1.6",
       "value_1qb": "9580",
       "value_2qb": "8321",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23133"
     },
     {
@@ -464702,7 +464702,7 @@
       "ecr_pos": "4.2",
       "value_1qb": "9249",
       "value_2qb": "8032",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "19202"
     },
     {
@@ -464716,7 +464716,7 @@
       "ecr_pos": "1.6",
       "value_1qb": "9184",
       "value_2qb": "7574",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "22968"
     },
     {
@@ -464730,7 +464730,7 @@
       "ecr_pos": "5",
       "value_1qb": "9141",
       "value_2qb": "7772",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "19799"
     },
     {
@@ -464744,7 +464744,7 @@
       "ecr_pos": "3",
       "value_1qb": "8700",
       "value_2qb": "7260",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23180"
     },
     {
@@ -464758,7 +464758,7 @@
       "ecr_pos": "8",
       "value_1qb": "8579",
       "value_2qb": "7363",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "19236"
     },
     {
@@ -464772,7 +464772,7 @@
       "ecr_pos": "3.8",
       "value_1qb": "8360",
       "value_2qb": "6671",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23021"
     },
     {
@@ -464786,7 +464786,7 @@
       "ecr_pos": "7.2",
       "value_1qb": "7976",
       "value_2qb": "6145",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25409"
     },
     {
@@ -464800,7 +464800,7 @@
       "ecr_pos": "5.4",
       "value_1qb": "7827",
       "value_2qb": "6116",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25989"
     },
     {
@@ -464814,7 +464814,7 @@
       "ecr_pos": "5.4",
       "value_1qb": "7700",
       "value_2qb": "5974",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "22958"
     },
     {
@@ -464828,7 +464828,7 @@
       "ecr_pos": "9.5",
       "value_1qb": "7075",
       "value_2qb": "5620",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23163"
     },
     {
@@ -464842,7 +464842,7 @@
       "ecr_pos": "10.8",
       "value_1qb": "6846",
       "value_2qb": "5092",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25417"
     },
     {
@@ -464856,7 +464856,7 @@
       "ecr_pos": "1.2",
       "value_1qb": "6703",
       "value_2qb": "10089",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "17298"
     },
     {
@@ -464870,7 +464870,7 @@
       "ecr_pos": "10",
       "value_1qb": "6593",
       "value_2qb": "4915",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "26024"
     },
     {
@@ -464884,21 +464884,21 @@
       "ecr_pos": "11.2",
       "value_1qb": "6471",
       "value_2qb": "4689",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "20111"
     },
     {
-      "player": "2026 Pick 1.01",
+      "player": "2027 Pick 1.01",
       "pos": "PICK",
       "team": "NA",
       "age": "NA",
       "draft_year": "NA",
-      "ecr_1qb": "22.5475",
-      "ecr_2qb": "16.185",
+      "ecr_1qb": "22.705",
+      "ecr_2qb": "12.48",
       "ecr_pos": "NA",
-      "value_1qb": "6181",
-      "value_2qb": "7178",
-      "scrape_date": "2026-12-25",
+      "value_1qb": "6158",
+      "value_2qb": "7831",
+      "scrape_date": "2027-01-01",
       "fp_id": "NA"
     },
     {
@@ -464912,7 +464912,7 @@
       "ecr_pos": "7.8",
       "value_1qb": "6145",
       "value_2qb": "4495",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "19217"
     },
     {
@@ -464926,7 +464926,7 @@
       "ecr_pos": "1",
       "value_1qb": "6087",
       "value_2qb": "4635",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "22955"
     },
     {
@@ -464940,7 +464940,7 @@
       "ecr_pos": "8.2",
       "value_1qb": "5932",
       "value_2qb": "4701",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25403"
     },
     {
@@ -464954,7 +464954,7 @@
       "ecr_pos": "14",
       "value_1qb": "5740",
       "value_2qb": "4131",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "26009"
     },
     {
@@ -464968,7 +464968,7 @@
       "ecr_pos": "22",
       "value_1qb": "5620",
       "value_2qb": "4140",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23072"
     },
     {
@@ -464982,8 +464982,22 @@
       "ecr_pos": "8",
       "value_1qb": "5567",
       "value_2qb": "4150",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23136"
+    },
+    {
+      "player": "2027 Pick 1.02",
+      "pos": "PICK",
+      "team": "NA",
+      "age": "NA",
+      "draft_year": "NA",
+      "ecr_1qb": "27.15",
+      "ecr_2qb": "17.16",
+      "ecr_pos": "NA",
+      "value_1qb": "5548",
+      "value_2qb": "7015",
+      "scrape_date": "2027-01-01",
+      "fp_id": "NA"
     },
     {
       "player": "Trey McBride",
@@ -464996,7 +465010,7 @@
       "ecr_pos": "2.2",
       "value_1qb": "5476",
       "value_2qb": "4111",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "22936"
     },
     {
@@ -465010,22 +465024,8 @@
       "ecr_pos": "15.5",
       "value_1qb": "5476",
       "value_2qb": "3969",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "20130"
-    },
-    {
-      "player": "2026 Pick 1.02",
-      "pos": "PICK",
-      "team": "NA",
-      "age": "NA",
-      "draft_year": "NA",
-      "ecr_1qb": "28.2",
-      "ecr_2qb": "24.4",
-      "ecr_pos": "NA",
-      "value_1qb": "5412",
-      "value_2qb": "5918",
-      "scrape_date": "2026-12-25",
-      "fp_id": "NA"
     },
     {
       "player": "Drake Maye",
@@ -465038,7 +465038,7 @@
       "ecr_pos": "3",
       "value_1qb": "5274",
       "value_2qb": "6291",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23046"
     },
     {
@@ -465052,7 +465052,7 @@
       "ecr_pos": "18.8",
       "value_1qb": "5213",
       "value_2qb": "3895",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23106"
     },
     {
@@ -465066,7 +465066,7 @@
       "ecr_pos": "15",
       "value_1qb": "5116",
       "value_2qb": "4453",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "22916"
     },
     {
@@ -465080,7 +465080,7 @@
       "ecr_pos": "16.2",
       "value_1qb": "5103",
       "value_2qb": "3690",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23886"
     },
     {
@@ -465094,7 +465094,7 @@
       "ecr_pos": "13.6",
       "value_1qb": "5080",
       "value_2qb": "3849",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "16393"
     },
     {
@@ -465108,7 +465108,7 @@
       "ecr_pos": "17.5",
       "value_1qb": "5056",
       "value_2qb": "3630",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "19222"
     },
     {
@@ -465122,7 +465122,7 @@
       "ecr_pos": "20.8",
       "value_1qb": "4973",
       "value_2qb": "3562",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27016"
     },
     {
@@ -465136,7 +465136,7 @@
       "ecr_pos": "11",
       "value_1qb": "4801",
       "value_2qb": "4329",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "22963"
     },
     {
@@ -465150,21 +465150,21 @@
       "ecr_pos": "16",
       "value_1qb": "4613",
       "value_2qb": "3521",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "22982"
     },
     {
-      "player": "2027 Early 1st",
+      "player": "2027 Pick 1.03",
       "pos": "PICK",
       "team": "NA",
       "age": "NA",
       "draft_year": "NA",
-      "ecr_1qb": "35.4358183781936",
-      "ecr_2qb": "30.5676933781936",
+      "ecr_1qb": "35.93",
+      "ecr_2qb": "25.73",
       "ecr_pos": "NA",
-      "value_1qb": "4566",
-      "value_2qb": "5119",
-      "scrape_date": "2026-12-25",
+      "value_1qb": "4513",
+      "value_2qb": "5736",
+      "scrape_date": "2027-01-01",
       "fp_id": "NA"
     },
     {
@@ -465178,22 +465178,8 @@
       "ecr_pos": "2.2",
       "value_1qb": "4443",
       "value_2qb": "8721",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "19196"
-    },
-    {
-      "player": "2026 Pick 1.03",
-      "pos": "PICK",
-      "team": "NA",
-      "age": "NA",
-      "draft_year": "NA",
-      "ecr_1qb": "36.87",
-      "ecr_2qb": "32.495",
-      "ecr_pos": "NA",
-      "value_1qb": "4415",
-      "value_2qb": "4893",
-      "scrape_date": "2026-12-25",
-      "fp_id": "NA"
     },
     {
       "player": "Bhayshul Tuten",
@@ -465206,7 +465192,7 @@
       "ecr_pos": "10.6",
       "value_1qb": "4370",
       "value_2qb": "3145",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27297"
     },
     {
@@ -465220,7 +465206,7 @@
       "ecr_pos": "23.8",
       "value_1qb": "4269",
       "value_2qb": "3160",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25411"
     },
     {
@@ -465234,7 +465220,7 @@
       "ecr_pos": "16.8",
       "value_1qb": "4229",
       "value_2qb": "3630",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "19211"
     },
     {
@@ -465248,7 +465234,7 @@
       "ecr_pos": "4.2",
       "value_1qb": "4150",
       "value_2qb": "8599",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23084"
     },
     {
@@ -465262,8 +465248,22 @@
       "ecr_pos": "22.2",
       "value_1qb": "3960",
       "value_2qb": "2849",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23062"
+    },
+    {
+      "player": "2028 Early 1st",
+      "pos": "PICK",
+      "team": "NA",
+      "age": "NA",
+      "draft_year": "NA",
+      "ecr_1qb": "42.0829702686898",
+      "ecr_2qb": "31.8779702686898",
+      "ecr_pos": "NA",
+      "value_1qb": "3906",
+      "value_2qb": "4964",
+      "scrape_date": "2027-01-01",
+      "fp_id": "NA"
     },
     {
       "player": "Colston Loveland",
@@ -465276,7 +465276,7 @@
       "ecr_pos": "4",
       "value_1qb": "3868",
       "value_2qb": "2836",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "26006"
     },
     {
@@ -465290,7 +465290,7 @@
       "ecr_pos": "7",
       "value_1qb": "3840",
       "value_2qb": "3050",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "22978"
     },
     {
@@ -465304,21 +465304,21 @@
       "ecr_pos": "10.2",
       "value_1qb": "3699",
       "value_2qb": "7827",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "16413"
     },
     {
-      "player": "2026 Pick 1.04",
+      "player": "2027 Pick 1.04",
       "pos": "PICK",
       "team": "NA",
       "age": "NA",
       "draft_year": "NA",
-      "ecr_1qb": "45.395",
-      "ecr_2qb": "40.46",
+      "ecr_1qb": "44.565",
+      "ecr_2qb": "34.16",
       "ecr_pos": "NA",
-      "value_1qb": "3613",
-      "value_2qb": "4057",
-      "scrape_date": "2026-12-25",
+      "value_1qb": "3684",
+      "value_2qb": "4705",
+      "scrape_date": "2027-01-01",
       "fp_id": "NA"
     },
     {
@@ -465332,7 +465332,7 @@
       "ecr_pos": "23.2",
       "value_1qb": "3604",
       "value_2qb": "2643",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27331"
     },
     {
@@ -465346,7 +465346,7 @@
       "ecr_pos": "13.2",
       "value_1qb": "3579",
       "value_2qb": "2624",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "22739"
     },
     {
@@ -465360,7 +465360,7 @@
       "ecr_pos": "5.5",
       "value_1qb": "3521",
       "value_2qb": "7009",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "19797"
     },
     {
@@ -465374,7 +465374,7 @@
       "ecr_pos": "14.6",
       "value_1qb": "3375",
       "value_2qb": "2545",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25395"
     },
     {
@@ -465388,7 +465388,7 @@
       "ecr_pos": "4.8",
       "value_1qb": "3375",
       "value_2qb": "2504",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "26434"
     },
     {
@@ -465402,7 +465402,7 @@
       "ecr_pos": "8.8",
       "value_1qb": "3343",
       "value_2qb": "7312",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "17233"
     },
     {
@@ -465416,7 +465416,7 @@
       "ecr_pos": "26.2",
       "value_1qb": "3281",
       "value_2qb": "2372",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23677"
     },
     {
@@ -465430,7 +465430,7 @@
       "ecr_pos": "4.5",
       "value_1qb": "3243",
       "value_2qb": "2378",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23781"
     },
     {
@@ -465444,7 +465444,7 @@
       "ecr_pos": "30.8",
       "value_1qb": "3138",
       "value_2qb": "2417",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "18218"
     },
     {
@@ -465458,7 +465458,7 @@
       "ecr_pos": "5.8",
       "value_1qb": "3130",
       "value_2qb": "2306",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27050"
     },
     {
@@ -465472,7 +465472,7 @@
       "ecr_pos": "29",
       "value_1qb": "3116",
       "value_2qb": "2323",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "26035"
     },
     {
@@ -465486,7 +465486,7 @@
       "ecr_pos": "8",
       "value_1qb": "3108",
       "value_2qb": "6943",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "19780"
     },
     {
@@ -465500,21 +465500,21 @@
       "ecr_pos": "12",
       "value_1qb": "3022",
       "value_2qb": "7025",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23071"
     },
     {
-      "player": "2026 Pick 1.05",
+      "player": "2027 Pick 1.05",
       "pos": "PICK",
       "team": "NA",
       "age": "NA",
       "draft_year": "NA",
-      "ecr_1qb": "53.79",
-      "ecr_2qb": "48.3225",
+      "ecr_1qb": "53.05",
+      "ecr_2qb": "42.455",
       "ecr_pos": "NA",
-      "value_1qb": "2966",
-      "value_2qb": "3373",
-      "scrape_date": "2026-12-25",
+      "value_1qb": "3018",
+      "value_2qb": "3872",
+      "scrape_date": "2027-01-01",
       "fp_id": "NA"
     },
     {
@@ -465528,7 +465528,7 @@
       "ecr_pos": "26.2",
       "value_1qb": "2883",
       "value_2qb": "2190",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "26122"
     },
     {
@@ -465542,7 +465542,7 @@
       "ecr_pos": "9.2",
       "value_1qb": "2764",
       "value_2qb": "6960",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "19246"
     },
     {
@@ -465556,7 +465556,7 @@
       "ecr_pos": "16.6",
       "value_1qb": "2693",
       "value_2qb": "1719",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23059"
     },
     {
@@ -465570,7 +465570,7 @@
       "ecr_pos": "10",
       "value_1qb": "2637",
       "value_2qb": "6059",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "22902"
     },
     {
@@ -465584,7 +465584,7 @@
       "ecr_pos": "14.8",
       "value_1qb": "2624",
       "value_2qb": "1902",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27320"
     },
     {
@@ -465598,7 +465598,7 @@
       "ecr_pos": "16",
       "value_1qb": "2594",
       "value_2qb": "1994",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25981"
     },
     {
@@ -465612,8 +465612,22 @@
       "ecr_pos": "14.8",
       "value_1qb": "2492",
       "value_2qb": "1898",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23013"
+    },
+    {
+      "player": "2027 Pick 1.06",
+      "pos": "PICK",
+      "team": "NA",
+      "age": "NA",
+      "draft_year": "NA",
+      "ecr_1qb": "61.4",
+      "ecr_2qb": "50.62",
+      "ecr_pos": "NA",
+      "value_1qb": "2481",
+      "value_2qb": "3196",
+      "scrape_date": "2027-01-01",
+      "fp_id": "NA"
     },
     {
       "player": "Makai Lemon",
@@ -465626,22 +465640,8 @@
       "ecr_pos": "29.2",
       "value_1qb": "2475",
       "value_2qb": "1898",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25420"
-    },
-    {
-      "player": "2026 Pick 1.06",
-      "pos": "PICK",
-      "team": "NA",
-      "age": "NA",
-      "draft_year": "NA",
-      "ecr_1qb": "62.05",
-      "ecr_2qb": "56.0625",
-      "ecr_pos": "NA",
-      "value_1qb": "2443",
-      "value_2qb": "2812",
-      "scrape_date": "2026-12-25",
-      "fp_id": "NA"
     },
     {
       "player": "Denzel Boston",
@@ -465654,7 +465654,7 @@
       "ecr_pos": "33.5",
       "value_1qb": "2345",
       "value_2qb": "1760",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27339"
     },
     {
@@ -465668,7 +465668,7 @@
       "ecr_pos": "13.5",
       "value_1qb": "2334",
       "value_2qb": "6563",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "19275"
     },
     {
@@ -465682,7 +465682,7 @@
       "ecr_pos": "44",
       "value_1qb": "2328",
       "value_2qb": "1828",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "19790"
     },
     {
@@ -465696,7 +465696,7 @@
       "ecr_pos": "34",
       "value_1qb": "2285",
       "value_2qb": "1252",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "17265"
     },
     {
@@ -465710,7 +465710,7 @@
       "ecr_pos": "10.8",
       "value_1qb": "2206",
       "value_2qb": "1727",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25247"
     },
     {
@@ -465724,7 +465724,7 @@
       "ecr_pos": "20.6",
       "value_1qb": "2149",
       "value_2qb": "1633",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25324"
     },
     {
@@ -465738,22 +465738,8 @@
       "ecr_pos": "20.8",
       "value_1qb": "2139",
       "value_2qb": "1595",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25391"
-    },
-    {
-      "player": "2027 1st",
-      "pos": "PICK",
-      "team": "NA",
-      "age": "NA",
-      "draft_year": "NA",
-      "ecr_1qb": "67.785401711527",
-      "ecr_2qb": "61.3889433781936",
-      "ecr_pos": "NA",
-      "value_1qb": "2135",
-      "value_2qb": "2481",
-      "scrape_date": "2026-12-25",
-      "fp_id": "NA"
     },
     {
       "player": "D'Andre Swift",
@@ -465766,22 +465752,8 @@
       "ecr_pos": "17.8",
       "value_1qb": "2134",
       "value_2qb": "1602",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "19210"
-    },
-    {
-      "player": "2027 Mid 1st",
-      "pos": "PICK",
-      "team": "NA",
-      "age": "NA",
-      "draft_year": "NA",
-      "ecr_1qb": "68.2314433781936",
-      "ecr_2qb": "62.0014433781936",
-      "ecr_pos": "NA",
-      "value_1qb": "2113",
-      "value_2qb": "2446",
-      "scrape_date": "2026-12-25",
-      "fp_id": "NA"
     },
     {
       "player": "Chuba Hubbard",
@@ -465794,21 +465766,21 @@
       "ecr_pos": "16.8",
       "value_1qb": "2060",
       "value_2qb": "1539",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "19792"
     },
     {
-      "player": "2026 Pick 1.07",
+      "player": "2027 Pick 1.07",
       "pos": "PICK",
       "team": "NA",
       "age": "NA",
       "draft_year": "NA",
-      "ecr_1qb": "70.18",
-      "ecr_2qb": "63.6875",
+      "ecr_1qb": "69.595",
+      "ecr_2qb": "58.655",
       "ecr_pos": "NA",
-      "value_1qb": "2018",
-      "value_2qb": "2351",
-      "scrape_date": "2026-12-25",
+      "value_1qb": "2046",
+      "value_2qb": "2646",
+      "scrape_date": "2027-01-01",
       "fp_id": "NA"
     },
     {
@@ -465822,7 +465794,7 @@
       "ecr_pos": "31.2",
       "value_1qb": "1943",
       "value_2qb": "1500",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23113"
     },
     {
@@ -465836,8 +465808,36 @@
       "ecr_pos": "11.2",
       "value_1qb": "1823",
       "value_2qb": "907",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "20164"
+    },
+    {
+      "player": "2028 1st",
+      "pos": "PICK",
+      "team": "NA",
+      "age": "NA",
+      "draft_year": "NA",
+      "ecr_1qb": "74.5258869353564",
+      "ecr_2qb": "63.6919286020231",
+      "ecr_pos": "NA",
+      "value_1qb": "1822",
+      "value_2qb": "2350",
+      "scrape_date": "2027-01-01",
+      "fp_id": "NA"
+    },
+    {
+      "player": "2028 Mid 1st",
+      "pos": "PICK",
+      "team": "NA",
+      "age": "NA",
+      "draft_year": "NA",
+      "ecr_1qb": "74.9192202686898",
+      "ecr_2qb": "64.0660952686898",
+      "ecr_pos": "NA",
+      "value_1qb": "1805",
+      "value_2qb": "2330",
+      "scrape_date": "2027-01-01",
+      "fp_id": "NA"
     },
     {
       "player": "Travis Etienne Jr.",
@@ -465850,7 +465850,7 @@
       "ecr_pos": "29.8",
       "value_1qb": "1794",
       "value_2qb": "1346",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "19231"
     },
     {
@@ -465864,35 +465864,21 @@
       "ecr_pos": "28.8",
       "value_1qb": "1719",
       "value_2qb": "801",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "17240"
     },
     {
-      "player": "2028 1st",
+      "player": "2027 Pick 1.08",
       "pos": "PICK",
       "team": "NA",
       "age": "NA",
       "draft_year": "NA",
-      "ecr_1qb": "77.2808719802168",
-      "ecr_2qb": "70.8844136468834",
+      "ecr_1qb": "77.65",
+      "ecr_2qb": "66.5525",
       "ecr_pos": "NA",
-      "value_1qb": "1708",
-      "value_2qb": "1985",
-      "scrape_date": "2026-12-25",
-      "fp_id": "NA"
-    },
-    {
-      "player": "2026 Pick 1.08",
-      "pos": "PICK",
-      "team": "NA",
-      "age": "NA",
-      "draft_year": "NA",
-      "ecr_1qb": "78.175",
-      "ecr_2qb": "71.2025",
-      "ecr_pos": "NA",
-      "value_1qb": "1672",
-      "value_2qb": "1970",
-      "scrape_date": "2026-12-25",
+      "value_1qb": "1693",
+      "value_2qb": "2198",
+      "scrape_date": "2027-01-01",
       "fp_id": "NA"
     },
     {
@@ -465906,7 +465892,7 @@
       "ecr_pos": "37.8",
       "value_1qb": "1633",
       "value_2qb": "1273",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "26403"
     },
     {
@@ -465920,7 +465906,7 @@
       "ecr_pos": "49.5",
       "value_1qb": "1595",
       "value_2qb": "644",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "18219"
     },
     {
@@ -465934,7 +465920,7 @@
       "ecr_pos": "35",
       "value_1qb": "1536",
       "value_2qb": "1153",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25333"
     },
     {
@@ -465948,7 +465934,7 @@
       "ecr_pos": "10.5",
       "value_1qb": "1476",
       "value_2qb": "1108",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "26055"
     },
     {
@@ -465962,8 +465948,22 @@
       "ecr_pos": "21",
       "value_1qb": "1458",
       "value_2qb": "1126",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "24209"
+    },
+    {
+      "player": "2029 1st",
+      "pos": "PICK",
+      "team": "NA",
+      "age": "NA",
+      "draft_year": "NA",
+      "ecr_1qb": "84.0213572040462",
+      "ecr_2qb": "73.1873988707129",
+      "ecr_pos": "NA",
+      "value_1qb": "1458",
+      "value_2qb": "1880",
+      "scrape_date": "2027-01-01",
+      "fp_id": "NA"
     },
     {
       "player": "Tucker Kraft",
@@ -465976,21 +465976,21 @@
       "ecr_pos": "10.8",
       "value_1qb": "1452",
       "value_2qb": "1118",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25298"
     },
     {
-      "player": "2026 Pick 1.09",
+      "player": "2027 Pick 1.09",
       "pos": "PICK",
       "team": "NA",
       "age": "NA",
       "draft_year": "NA",
-      "ecr_1qb": "86.04",
-      "ecr_2qb": "78.6025",
+      "ecr_1qb": "85.56",
+      "ecr_2qb": "74.3225",
       "ecr_pos": "NA",
-      "value_1qb": "1390",
-      "value_2qb": "1656",
-      "scrape_date": "2026-12-25",
+      "value_1qb": "1406",
+      "value_2qb": "1831",
+      "scrape_date": "2027-01-01",
       "fp_id": "NA"
     },
     {
@@ -466004,7 +466004,7 @@
       "ecr_pos": "43.5",
       "value_1qb": "1343",
       "value_2qb": "1067",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "28127"
     },
     {
@@ -466018,7 +466018,7 @@
       "ecr_pos": "50.5",
       "value_1qb": "1309",
       "value_2qb": "978",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23000"
     },
     {
@@ -466032,7 +466032,7 @@
       "ecr_pos": "12.8",
       "value_1qb": "1297",
       "value_2qb": "4391",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "15600"
     },
     {
@@ -466046,7 +466046,7 @@
       "ecr_pos": "44.8",
       "value_1qb": "1261",
       "value_2qb": "940",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25418"
     },
     {
@@ -466060,7 +466060,7 @@
       "ecr_pos": "11.5",
       "value_1qb": "1237",
       "value_2qb": "922",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "16499"
     },
     {
@@ -466074,7 +466074,7 @@
       "ecr_pos": "44.2",
       "value_1qb": "1194",
       "value_2qb": "907",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23064"
     },
     {
@@ -466088,21 +466088,21 @@
       "ecr_pos": "40.5",
       "value_1qb": "1186",
       "value_2qb": "922",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23107"
     },
     {
-      "player": "2026 Pick 1.10",
+      "player": "2027 Pick 1.10",
       "pos": "PICK",
       "team": "NA",
       "age": "NA",
       "draft_year": "NA",
-      "ecr_1qb": "93.775",
-      "ecr_2qb": "85.89",
+      "ecr_1qb": "93.335",
+      "ecr_2qb": "81.955",
       "ecr_pos": "NA",
-      "value_1qb": "1159",
-      "value_2qb": "1395",
-      "scrape_date": "2026-12-25",
+      "value_1qb": "1171",
+      "value_2qb": "1530",
+      "scrape_date": "2027-01-01",
       "fp_id": "NA"
     },
     {
@@ -466116,7 +466116,7 @@
       "ecr_pos": "20.8",
       "value_1qb": "1132",
       "value_2qb": "880",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23152"
     },
     {
@@ -466130,7 +466130,7 @@
       "ecr_pos": "26",
       "value_1qb": "1118",
       "value_2qb": "860",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27166"
     },
     {
@@ -466144,7 +466144,7 @@
       "ecr_pos": "17.8",
       "value_1qb": "1080",
       "value_2qb": "3296",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "28013"
     },
     {
@@ -466158,7 +466158,7 @@
       "ecr_pos": "48.8",
       "value_1qb": "1050",
       "value_2qb": "816",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "24706"
     },
     {
@@ -466172,7 +466172,7 @@
       "ecr_pos": "44.2",
       "value_1qb": "1050",
       "value_2qb": "782",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "12123"
     },
     {
@@ -466186,7 +466186,7 @@
       "ecr_pos": "16",
       "value_1qb": "1030",
       "value_2qb": "3488",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "15501"
     },
     {
@@ -466200,22 +466200,8 @@
       "ecr_pos": "15.5",
       "value_1qb": "1018",
       "value_2qb": "3868",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "24755"
-    },
-    {
-      "player": "2027 Late 1st",
-      "pos": "PICK",
-      "team": "NA",
-      "age": "NA",
-      "draft_year": "NA",
-      "ecr_1qb": "99.6889433781937",
-      "ecr_2qb": "91.5976933781937",
-      "ecr_pos": "NA",
-      "value_1qb": "1009",
-      "value_2qb": "1220",
-      "scrape_date": "2026-12-25",
-      "fp_id": "NA"
     },
     {
       "player": "TreVeyon Henderson",
@@ -466228,21 +466214,21 @@
       "ecr_pos": "28.8",
       "value_1qb": "985",
       "value_2qb": "755",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23065"
     },
     {
-      "player": "2026 Pick 1.11",
+      "player": "2027 Pick 1.11",
       "pos": "PICK",
       "team": "NA",
       "age": "NA",
       "draft_year": "NA",
-      "ecr_1qb": "101.37",
-      "ecr_2qb": "93.06",
+      "ecr_1qb": "100.965",
+      "ecr_2qb": "89.45",
       "ecr_pos": "NA",
-      "value_1qb": "970",
-      "value_2qb": "1179",
-      "scrape_date": "2026-12-25",
+      "value_1qb": "979",
+      "value_2qb": "1283",
+      "scrape_date": "2027-01-01",
       "fp_id": "NA"
     },
     {
@@ -466256,7 +466242,7 @@
       "ecr_pos": "44.8",
       "value_1qb": "949",
       "value_2qb": "750",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27211"
     },
     {
@@ -466270,7 +466256,7 @@
       "ecr_pos": "14",
       "value_1qb": "922",
       "value_2qb": "3673",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "22900"
     },
     {
@@ -466284,7 +466270,7 @@
       "ecr_pos": "51.8",
       "value_1qb": "918",
       "value_2qb": "699",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "28135"
     },
     {
@@ -466298,7 +466284,7 @@
       "ecr_pos": "73",
       "value_1qb": "899",
       "value_2qb": "247",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "19278"
     },
     {
@@ -466312,7 +466298,7 @@
       "ecr_pos": "30.2",
       "value_1qb": "895",
       "value_2qb": "701",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27329"
     },
     {
@@ -466326,7 +466312,7 @@
       "ecr_pos": "52",
       "value_1qb": "886",
       "value_2qb": "683",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "28138"
     },
     {
@@ -466340,7 +466326,7 @@
       "ecr_pos": "48.3",
       "value_1qb": "878",
       "value_2qb": "694",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "26039"
     },
     {
@@ -466354,7 +466340,7 @@
       "ecr_pos": "46.5",
       "value_1qb": "874",
       "value_2qb": "696",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23791"
     },
     {
@@ -466368,8 +466354,22 @@
       "ecr_pos": "26.4",
       "value_1qb": "866",
       "value_2qb": "664",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27131"
+    },
+    {
+      "player": "2028 Late 1st",
+      "pos": "PICK",
+      "team": "NA",
+      "age": "NA",
+      "draft_year": "NA",
+      "ecr_1qb": "106.57547026869",
+      "ecr_2qb": "95.1317202686898",
+      "ecr_pos": "NA",
+      "value_1qb": "858",
+      "value_2qb": "1123",
+      "scrape_date": "2027-01-01",
+      "fp_id": "NA"
     },
     {
       "player": "Derrick Henry",
@@ -466382,7 +466382,7 @@
       "ecr_pos": "30.2",
       "value_1qb": "853",
       "value_2qb": "645",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "15514"
     },
     {
@@ -466396,7 +466396,7 @@
       "ecr_pos": "16.8",
       "value_1qb": "844",
       "value_2qb": "3359",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23160"
     },
     {
@@ -466410,21 +466410,21 @@
       "ecr_pos": "51",
       "value_1qb": "836",
       "value_2qb": "636",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "12119"
     },
     {
-      "player": "2026 Pick 1.12",
+      "player": "2027 Pick 1.12",
       "pos": "PICK",
       "team": "NA",
       "age": "NA",
       "draft_year": "NA",
-      "ecr_1qb": "108.84",
-      "ecr_2qb": "100.1075",
+      "ecr_1qb": "108.46",
+      "ecr_2qb": "96.8175",
       "ecr_pos": "NA",
-      "value_1qb": "814",
-      "value_2qb": "999",
-      "scrape_date": "2026-12-25",
+      "value_1qb": "821",
+      "value_2qb": "1079",
+      "scrape_date": "2027-01-01",
       "fp_id": "NA"
     },
     {
@@ -466438,7 +466438,7 @@
       "ecr_pos": "16.8",
       "value_1qb": "797",
       "value_2qb": "3604",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "22910"
     },
     {
@@ -466452,7 +466452,7 @@
       "ecr_pos": "13.2",
       "value_1qb": "792",
       "value_2qb": "619",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "18290"
     },
     {
@@ -466466,7 +466466,7 @@
       "ecr_pos": "25.5",
       "value_1qb": "779",
       "value_2qb": "1832",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "24347"
     },
     {
@@ -466480,7 +466480,7 @@
       "ecr_pos": "56.5",
       "value_1qb": "762",
       "value_2qb": "592",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "24357"
     },
     {
@@ -466494,7 +466494,7 @@
       "ecr_pos": "28.6",
       "value_1qb": "761",
       "value_2qb": "594",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "28107"
     },
     {
@@ -466508,7 +466508,7 @@
       "ecr_pos": "32.4",
       "value_1qb": "759",
       "value_2qb": "570",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "18269"
     },
     {
@@ -466522,7 +466522,7 @@
       "ecr_pos": "63",
       "value_1qb": "752",
       "value_2qb": "570",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "26038"
     },
     {
@@ -466536,7 +466536,7 @@
       "ecr_pos": "54",
       "value_1qb": "721",
       "value_2qb": "570",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27077"
     },
     {
@@ -466550,7 +466550,7 @@
       "ecr_pos": "54.5",
       "value_1qb": "711",
       "value_2qb": "533",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "18466"
     },
     {
@@ -466564,7 +466564,7 @@
       "ecr_pos": "53",
       "value_1qb": "697",
       "value_2qb": "551",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23748"
     },
     {
@@ -466578,21 +466578,21 @@
       "ecr_pos": "17.5",
       "value_1qb": "691",
       "value_2qb": "3545",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23096"
     },
     {
-      "player": "2026 Pick 2.01",
+      "player": "2027 Pick 2.01",
       "pos": "PICK",
       "team": "NA",
       "age": "NA",
       "draft_year": "NA",
-      "ecr_1qb": "116.185",
-      "ecr_2qb": "107.045",
+      "ecr_1qb": "115.82",
+      "ecr_2qb": "104.0475",
       "ecr_pos": "NA",
-      "value_1qb": "685",
-      "value_2qb": "849",
-      "scrape_date": "2026-12-25",
+      "value_1qb": "690",
+      "value_2qb": "911",
+      "scrape_date": "2027-01-01",
       "fp_id": "NA"
     },
     {
@@ -466606,7 +466606,7 @@
       "ecr_pos": "19.5",
       "value_1qb": "684",
       "value_2qb": "5032",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "18635"
     },
     {
@@ -466620,7 +466620,7 @@
       "ecr_pos": "31",
       "value_1qb": "630",
       "value_2qb": "489",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "18705"
     },
     {
@@ -466634,7 +466634,7 @@
       "ecr_pos": "18",
       "value_1qb": "630",
       "value_2qb": "513",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23091"
     },
     {
@@ -466648,7 +466648,7 @@
       "ecr_pos": "30.8",
       "value_1qb": "604",
       "value_2qb": "497",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "24346"
     },
     {
@@ -466662,8 +466662,22 @@
       "ecr_pos": "49.4",
       "value_1qb": "585",
       "value_2qb": "148",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "26148"
+    },
+    {
+      "player": "2027 Pick 2.02",
+      "pos": "PICK",
+      "team": "NA",
+      "age": "NA",
+      "draft_year": "NA",
+      "ecr_1qb": "123.04",
+      "ecr_2qb": "111.1475",
+      "ecr_pos": "NA",
+      "value_1qb": "583",
+      "value_2qb": "771",
+      "scrape_date": "2027-01-01",
+      "fp_id": "NA"
     },
     {
       "player": "Brenton Strange",
@@ -466676,22 +466690,8 @@
       "ecr_pos": "16",
       "value_1qb": "579",
       "value_2qb": "445",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25345"
-    },
-    {
-      "player": "2026 Pick 2.02",
-      "pos": "PICK",
-      "team": "NA",
-      "age": "NA",
-      "draft_year": "NA",
-      "ecr_1qb": "123.39",
-      "ecr_2qb": "113.875",
-      "ecr_pos": "NA",
-      "value_1qb": "578",
-      "value_2qb": "723",
-      "scrape_date": "2026-12-25",
-      "fp_id": "NA"
     },
     {
       "player": "Xavier Worthy",
@@ -466704,7 +466704,7 @@
       "ecr_pos": "51.2",
       "value_1qb": "570",
       "value_2qb": "450",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23019"
     },
     {
@@ -466718,7 +466718,7 @@
       "ecr_pos": "16",
       "value_1qb": "567",
       "value_2qb": "446",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "28154"
     },
     {
@@ -466732,7 +466732,7 @@
       "ecr_pos": "83.7",
       "value_1qb": "551",
       "value_2qb": "124",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25361"
     },
     {
@@ -466746,7 +466746,7 @@
       "ecr_pos": "59.7",
       "value_1qb": "538",
       "value_2qb": "442",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "13981"
     },
     {
@@ -466760,7 +466760,7 @@
       "ecr_pos": "54.8",
       "value_1qb": "533",
       "value_2qb": "432",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "18598"
     },
     {
@@ -466774,7 +466774,7 @@
       "ecr_pos": "21.5",
       "value_1qb": "533",
       "value_2qb": "430",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23144"
     },
     {
@@ -466788,35 +466788,21 @@
       "ecr_pos": "34",
       "value_1qb": "516",
       "value_2qb": "417",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "22726"
     },
     {
-      "player": "2027 Early 2nd",
+      "player": "2027 Pick 2.03",
       "pos": "PICK",
       "team": "NA",
       "age": "NA",
       "draft_year": "NA",
-      "ecr_1qb": "129.053943378194",
-      "ecr_2qb": "119.355818378194",
+      "ecr_1qb": "130.125",
+      "ecr_2qb": "118.1275",
       "ecr_pos": "NA",
-      "value_1qb": "506",
-      "value_2qb": "635",
-      "scrape_date": "2026-12-25",
-      "fp_id": "NA"
-    },
-    {
-      "player": "2026 Pick 2.03",
-      "pos": "PICK",
-      "team": "NA",
-      "age": "NA",
-      "draft_year": "NA",
-      "ecr_1qb": "130.475",
-      "ecr_2qb": "120.585",
-      "ecr_pos": "NA",
-      "value_1qb": "489",
-      "value_2qb": "617",
-      "scrape_date": "2026-12-25",
+      "value_1qb": "493",
+      "value_2qb": "654",
+      "scrape_date": "2027-01-01",
       "fp_id": "NA"
     },
     {
@@ -466830,7 +466816,7 @@
       "ecr_pos": "53.3",
       "value_1qb": "486",
       "value_2qb": "402",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25337"
     },
     {
@@ -466844,7 +466830,7 @@
       "ecr_pos": "63.8",
       "value_1qb": "474",
       "value_2qb": "371",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27994"
     },
     {
@@ -466858,7 +466844,7 @@
       "ecr_pos": "60",
       "value_1qb": "461",
       "value_2qb": "389",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "26215"
     },
     {
@@ -466872,7 +466858,7 @@
       "ecr_pos": "57.3",
       "value_1qb": "446",
       "value_2qb": "343",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "18244"
     },
     {
@@ -466886,8 +466872,36 @@
       "ecr_pos": "34.4",
       "value_1qb": "438",
       "value_2qb": "358",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27142"
+    },
+    {
+      "player": "2028 Early 2nd",
+      "pos": "PICK",
+      "team": "NA",
+      "age": "NA",
+      "draft_year": "NA",
+      "ecr_1qb": "136.01047026869",
+      "ecr_2qb": "124.07109526869",
+      "ecr_pos": "NA",
+      "value_1qb": "430",
+      "value_2qb": "569",
+      "scrape_date": "2027-01-01",
+      "fp_id": "NA"
+    },
+    {
+      "player": "2027 Pick 2.04",
+      "pos": "PICK",
+      "team": "NA",
+      "age": "NA",
+      "draft_year": "NA",
+      "ecr_1qb": "137.075",
+      "ecr_2qb": "124.98",
+      "ecr_pos": "NA",
+      "value_1qb": "419",
+      "value_2qb": "557",
+      "scrape_date": "2027-01-01",
+      "fp_id": "NA"
     },
     {
       "player": "Romeo Doubs",
@@ -466900,22 +466914,8 @@
       "ecr_pos": "59.7",
       "value_1qb": "418",
       "value_2qb": "353",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23794"
-    },
-    {
-      "player": "2026 Pick 2.04",
-      "pos": "PICK",
-      "team": "NA",
-      "age": "NA",
-      "draft_year": "NA",
-      "ecr_1qb": "137.435",
-      "ecr_2qb": "127.1875",
-      "ecr_pos": "NA",
-      "value_1qb": "415",
-      "value_2qb": "529",
-      "scrape_date": "2026-12-25",
-      "fp_id": "NA"
     },
     {
       "player": "Michael Mayer",
@@ -466928,7 +466928,7 @@
       "ecr_pos": "16",
       "value_1qb": "415",
       "value_2qb": "330",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23056"
     },
     {
@@ -466942,7 +466942,7 @@
       "ecr_pos": "19",
       "value_1qb": "413",
       "value_2qb": "338",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23982"
     },
     {
@@ -466956,7 +466956,7 @@
       "ecr_pos": "64.3",
       "value_1qb": "382",
       "value_2qb": "311",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "28130"
     },
     {
@@ -466970,21 +466970,21 @@
       "ecr_pos": "55",
       "value_1qb": "371",
       "value_2qb": "297",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "22985"
     },
     {
-      "player": "2026 Pick 2.05",
+      "player": "2027 Pick 2.05",
       "pos": "PICK",
       "team": "NA",
       "age": "NA",
       "draft_year": "NA",
-      "ecr_1qb": "144.265",
-      "ecr_2qb": "133.68",
+      "ecr_1qb": "143.9",
+      "ecr_2qb": "131.705",
       "ecr_pos": "NA",
-      "value_1qb": "354",
-      "value_2qb": "454",
-      "scrape_date": "2026-12-25",
+      "value_1qb": "357",
+      "value_2qb": "475",
+      "scrape_date": "2027-01-01",
       "fp_id": "NA"
     },
     {
@@ -466998,7 +466998,7 @@
       "ecr_pos": "55",
       "value_1qb": "349",
       "value_2qb": "275",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23123"
     },
     {
@@ -467012,7 +467012,7 @@
       "ecr_pos": "24.2",
       "value_1qb": "346",
       "value_2qb": "1366",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "17236"
     },
     {
@@ -467026,7 +467026,7 @@
       "ecr_pos": "38.8",
       "value_1qb": "334",
       "value_2qb": "280",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27316"
     },
     {
@@ -467040,7 +467040,7 @@
       "ecr_pos": "62",
       "value_1qb": "333",
       "value_2qb": "261",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "26214"
     },
     {
@@ -467054,7 +467054,7 @@
       "ecr_pos": "43.8",
       "value_1qb": "327",
       "value_2qb": "265",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "19647"
     },
     {
@@ -467068,21 +467068,21 @@
       "ecr_pos": "23.2",
       "value_1qb": "318",
       "value_2qb": "1369",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "17237"
     },
     {
-      "player": "2026 Pick 2.06",
+      "player": "2027 Pick 2.06",
       "pos": "PICK",
       "team": "NA",
       "age": "NA",
       "draft_year": "NA",
-      "ecr_1qb": "150.97",
-      "ecr_2qb": "140.0525",
+      "ecr_1qb": "150.59",
+      "ecr_2qb": "138.3075",
       "ecr_pos": "NA",
-      "value_1qb": "302",
-      "value_2qb": "391",
-      "scrape_date": "2026-12-25",
+      "value_1qb": "305",
+      "value_2qb": "407",
+      "scrape_date": "2027-01-01",
       "fp_id": "NA"
     },
     {
@@ -467096,7 +467096,7 @@
       "ecr_pos": "38.4",
       "value_1qb": "299",
       "value_2qb": "258",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "28108"
     },
     {
@@ -467110,7 +467110,7 @@
       "ecr_pos": "26.7",
       "value_1qb": "285",
       "value_2qb": "955",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25368"
     },
     {
@@ -467124,7 +467124,7 @@
       "ecr_pos": "21.2",
       "value_1qb": "277",
       "value_2qb": "232",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "11594"
     },
     {
@@ -467138,7 +467138,7 @@
       "ecr_pos": "79",
       "value_1qb": "275",
       "value_2qb": "228",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "26398"
     },
     {
@@ -467152,7 +467152,7 @@
       "ecr_pos": "43.8",
       "value_1qb": "273",
       "value_2qb": "234",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "18239"
     },
     {
@@ -467166,22 +467166,8 @@
       "ecr_pos": "66.2",
       "value_1qb": "270",
       "value_2qb": "228",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23020"
-    },
-    {
-      "player": "2027 2nd",
-      "pos": "PICK",
-      "team": "NA",
-      "age": "NA",
-      "draft_year": "NA",
-      "ecr_1qb": "155.711026711527",
-      "ecr_2qb": "144.725818378194",
-      "ecr_pos": "NA",
-      "value_1qb": "270",
-      "value_2qb": "350",
-      "scrape_date": "2026-12-25",
-      "fp_id": "NA"
     },
     {
       "player": "Courtland Sutton",
@@ -467194,22 +467180,8 @@
       "ecr_pos": "73.5",
       "value_1qb": "267",
       "value_2qb": "205",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "17253"
-    },
-    {
-      "player": "2027 Mid 2nd",
-      "pos": "PICK",
-      "team": "NA",
-      "age": "NA",
-      "draft_year": "NA",
-      "ecr_1qb": "156.377693378194",
-      "ecr_2qb": "145.307068378194",
-      "ecr_pos": "NA",
-      "value_1qb": "266",
-      "value_2qb": "345",
-      "scrape_date": "2026-12-25",
-      "fp_id": "NA"
     },
     {
       "player": "Malik Washington",
@@ -467222,7 +467194,7 @@
       "ecr_pos": "62.7",
       "value_1qb": "264",
       "value_2qb": "215",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "26314"
     },
     {
@@ -467236,21 +467208,21 @@
       "ecr_pos": "21.8",
       "value_1qb": "262",
       "value_2qb": "218",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25997"
     },
     {
-      "player": "2026 Pick 2.07",
+      "player": "2027 Pick 2.07",
       "pos": "PICK",
       "team": "NA",
       "age": "NA",
       "draft_year": "NA",
-      "ecr_1qb": "157.545",
-      "ecr_2qb": "146.3125",
+      "ecr_1qb": "157.165",
+      "ecr_2qb": "144.775",
       "ecr_pos": "NA",
-      "value_1qb": "259",
-      "value_2qb": "337",
-      "scrape_date": "2026-12-25",
+      "value_1qb": "261",
+      "value_2qb": "350",
+      "scrape_date": "2027-01-01",
       "fp_id": "NA"
     },
     {
@@ -467264,7 +467236,7 @@
       "ecr_pos": "40.4",
       "value_1qb": "256",
       "value_2qb": "219",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "24172"
     },
     {
@@ -467278,7 +467250,7 @@
       "ecr_pos": "28.8",
       "value_1qb": "251",
       "value_2qb": "1148",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "22973"
     },
     {
@@ -467292,7 +467264,7 @@
       "ecr_pos": "21.2",
       "value_1qb": "250",
       "value_2qb": "211",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "17270"
     },
     {
@@ -467306,7 +467278,7 @@
       "ecr_pos": "81",
       "value_1qb": "250",
       "value_2qb": "187",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "16406"
     },
     {
@@ -467320,7 +467292,7 @@
       "ecr_pos": "39.4",
       "value_1qb": "243",
       "value_2qb": "214",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25984"
     },
     {
@@ -467334,7 +467306,7 @@
       "ecr_pos": "41.4",
       "value_1qb": "240",
       "value_2qb": "207",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "28401"
     },
     {
@@ -467348,8 +467320,22 @@
       "ecr_pos": "26.2",
       "value_1qb": "235",
       "value_2qb": "186",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "22718"
+    },
+    {
+      "player": "2028 2nd",
+      "pos": "PICK",
+      "team": "NA",
+      "age": "NA",
+      "draft_year": "NA",
+      "ecr_1qb": "162.585886935356",
+      "ecr_2qb": "150.28297026869",
+      "ecr_pos": "NA",
+      "value_1qb": "230",
+      "value_2qb": "307",
+      "scrape_date": "2027-01-01",
+      "fp_id": "NA"
     },
     {
       "player": "Malik Willis",
@@ -467362,7 +467348,7 @@
       "ecr_pos": "27",
       "value_1qb": "230",
       "value_2qb": "1040",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23499"
     },
     {
@@ -467376,21 +467362,35 @@
       "ecr_pos": "26.5",
       "value_1qb": "226",
       "value_2qb": "733",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "9451"
     },
     {
-      "player": "2026 Pick 2.08",
+      "player": "2028 Mid 2nd",
       "pos": "PICK",
       "team": "NA",
       "age": "NA",
       "draft_year": "NA",
-      "ecr_1qb": "164",
-      "ecr_2qb": "152.4525",
+      "ecr_1qb": "163.30797026869",
+      "ecr_2qb": "150.97047026869",
       "ecr_pos": "NA",
-      "value_1qb": "223",
-      "value_2qb": "292",
-      "scrape_date": "2026-12-25",
+      "value_1qb": "226",
+      "value_2qb": "302",
+      "scrape_date": "2027-01-01",
+      "fp_id": "NA"
+    },
+    {
+      "player": "2027 Pick 2.08",
+      "pos": "PICK",
+      "team": "NA",
+      "age": "NA",
+      "draft_year": "NA",
+      "ecr_1qb": "163.595",
+      "ecr_2qb": "151.1125",
+      "ecr_pos": "NA",
+      "value_1qb": "225",
+      "value_2qb": "301",
+      "scrape_date": "2027-01-01",
       "fp_id": "NA"
     },
     {
@@ -467404,7 +467404,7 @@
       "ecr_pos": "44.6",
       "value_1qb": "221",
       "value_2qb": "190",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23310"
     },
     {
@@ -467418,22 +467418,8 @@
       "ecr_pos": "42.6",
       "value_1qb": "219",
       "value_2qb": "183",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27102"
-    },
-    {
-      "player": "2028 2nd",
-      "pos": "PICK",
-      "team": "NA",
-      "age": "NA",
-      "draft_year": "NA",
-      "ecr_1qb": "165.206496980217",
-      "ecr_2qb": "154.221288646883",
-      "ecr_pos": "NA",
-      "value_1qb": "216",
-      "value_2qb": "280",
-      "scrape_date": "2026-12-25",
-      "fp_id": "NA"
     },
     {
       "player": "Ja'Kobi Lane",
@@ -467446,7 +467432,7 @@
       "ecr_pos": "79.5",
       "value_1qb": "215",
       "value_2qb": "186",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27337"
     },
     {
@@ -467460,7 +467446,7 @@
       "ecr_pos": "22.8",
       "value_1qb": "212",
       "value_2qb": "182",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "26335"
     },
     {
@@ -467474,7 +467460,7 @@
       "ecr_pos": "25.5",
       "value_1qb": "202",
       "value_2qb": "166",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "19562"
     },
     {
@@ -467488,7 +467474,7 @@
       "ecr_pos": "84",
       "value_1qb": "202",
       "value_2qb": "168",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "24687"
     },
     {
@@ -467502,7 +467488,7 @@
       "ecr_pos": "28.8",
       "value_1qb": "201",
       "value_2qb": "938",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23018"
     },
     {
@@ -467516,7 +467502,7 @@
       "ecr_pos": "45.6",
       "value_1qb": "198",
       "value_2qb": "167",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27520"
     },
     {
@@ -467530,8 +467516,22 @@
       "ecr_pos": "74.5",
       "value_1qb": "198",
       "value_2qb": "166",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "28137"
+    },
+    {
+      "player": "2027 Pick 2.09",
+      "pos": "PICK",
+      "team": "NA",
+      "age": "NA",
+      "draft_year": "NA",
+      "ecr_1qb": "169.87",
+      "ecr_2qb": "157.325",
+      "ecr_pos": "NA",
+      "value_1qb": "194",
+      "value_2qb": "260",
+      "scrape_date": "2027-01-01",
+      "fp_id": "NA"
     },
     {
       "player": "Travis Hunter",
@@ -467544,7 +467544,7 @@
       "ecr_pos": "86.5",
       "value_1qb": "193",
       "value_2qb": "154",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "26034"
     },
     {
@@ -467558,7 +467558,7 @@
       "ecr_pos": "44.8",
       "value_1qb": "192",
       "value_2qb": "171",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "22969"
     },
     {
@@ -467572,21 +467572,21 @@
       "ecr_pos": "47.8",
       "value_1qb": "192",
       "value_2qb": "165",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "16673"
     },
     {
-      "player": "2026 Pick 2.09",
+      "player": "2029 2nd",
       "pos": "PICK",
       "team": "NA",
       "age": "NA",
       "draft_year": "NA",
-      "ecr_1qb": "170.325",
-      "ecr_2qb": "158.5",
+      "ecr_1qb": "172.081357204046",
+      "ecr_2qb": "159.77844053738",
       "ecr_pos": "NA",
-      "value_1qb": "192",
-      "value_2qb": "253",
-      "scrape_date": "2026-12-25",
+      "value_1qb": "184",
+      "value_2qb": "246",
+      "scrape_date": "2027-01-01",
       "fp_id": "NA"
     },
     {
@@ -467600,7 +467600,7 @@
       "ecr_pos": "79",
       "value_1qb": "178",
       "value_2qb": "155",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "26019"
     },
     {
@@ -467614,7 +467614,7 @@
       "ecr_pos": "51",
       "value_1qb": "173",
       "value_2qb": "147",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23891"
     },
     {
@@ -467628,7 +467628,7 @@
       "ecr_pos": "73",
       "value_1qb": "172",
       "value_2qb": "140",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27122"
     },
     {
@@ -467642,7 +467642,7 @@
       "ecr_pos": "23.3",
       "value_1qb": "172",
       "value_2qb": "145",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "20163"
     },
     {
@@ -467656,21 +467656,21 @@
       "ecr_pos": "105",
       "value_1qb": "168",
       "value_2qb": "195",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "15802"
     },
     {
-      "player": "2026 Pick 2.10",
+      "player": "2027 Pick 2.10",
       "pos": "PICK",
       "team": "NA",
       "age": "NA",
       "draft_year": "NA",
-      "ecr_1qb": "176.535",
-      "ecr_2qb": "164.4525",
+      "ecr_1qb": "176.005",
+      "ecr_2qb": "163.4",
       "ecr_pos": "NA",
-      "value_1qb": "166",
-      "value_2qb": "220",
-      "scrape_date": "2026-12-25",
+      "value_1qb": "168",
+      "value_2qb": "226",
+      "scrape_date": "2027-01-01",
       "fp_id": "NA"
     },
     {
@@ -467684,7 +467684,7 @@
       "ecr_pos": "52.6",
       "value_1qb": "153",
       "value_2qb": "135",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "22986"
     },
     {
@@ -467698,35 +467698,21 @@
       "ecr_pos": "75",
       "value_1qb": "148",
       "value_2qb": "128",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "24354"
     },
     {
-      "player": "2027 Late 2nd",
+      "player": "2027 Pick 2.11",
       "pos": "PICK",
       "team": "NA",
       "age": "NA",
       "draft_year": "NA",
-      "ecr_1qb": "181.701443378194",
-      "ecr_2qb": "169.514568378194",
+      "ecr_1qb": "182.01",
+      "ecr_2qb": "169.35",
       "ecr_pos": "NA",
-      "value_1qb": "147",
-      "value_2qb": "195",
-      "scrape_date": "2026-12-25",
-      "fp_id": "NA"
-    },
-    {
-      "player": "2026 Pick 2.11",
-      "pos": "PICK",
-      "team": "NA",
-      "age": "NA",
-      "draft_year": "NA",
-      "ecr_1qb": "182.625",
-      "ecr_2qb": "170.3125",
-      "ecr_pos": "NA",
-      "value_1qb": "144",
-      "value_2qb": "192",
-      "scrape_date": "2026-12-25",
+      "value_1qb": "146",
+      "value_2qb": "196",
+      "scrape_date": "2027-01-01",
       "fp_id": "NA"
     },
     {
@@ -467740,7 +467726,7 @@
       "ecr_pos": "81.3",
       "value_1qb": "143",
       "value_2qb": "118",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27446"
     },
     {
@@ -467754,7 +467740,7 @@
       "ecr_pos": "92.5",
       "value_1qb": "142",
       "value_2qb": "110",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27449"
     },
     {
@@ -467768,7 +467754,7 @@
       "ecr_pos": "24.7",
       "value_1qb": "138",
       "value_2qb": "124",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "26005"
     },
     {
@@ -467782,7 +467768,7 @@
       "ecr_pos": "28.5",
       "value_1qb": "137",
       "value_2qb": "105",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "22967"
     },
     {
@@ -467796,7 +467782,7 @@
       "ecr_pos": "29.8",
       "value_1qb": "135",
       "value_2qb": "606",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25968"
     },
     {
@@ -467810,21 +467796,35 @@
       "ecr_pos": "27",
       "value_1qb": "131",
       "value_2qb": "116",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27109"
     },
     {
-      "player": "2026 Pick 2.12",
+      "player": "2027 Pick 2.12",
       "pos": "PICK",
       "team": "NA",
       "age": "NA",
       "draft_year": "NA",
-      "ecr_1qb": "188.59",
-      "ecr_2qb": "176.0625",
+      "ecr_1qb": "187.89",
+      "ecr_2qb": "175.1725",
+      "ecr_pos": "NA",
+      "value_1qb": "127",
+      "value_2qb": "171",
+      "scrape_date": "2027-01-01",
+      "fp_id": "NA"
+    },
+    {
+      "player": "2028 Late 2nd",
+      "pos": "PICK",
+      "team": "NA",
+      "age": "NA",
+      "draft_year": "NA",
+      "ecr_1qb": "188.43922026869",
+      "ecr_2qb": "175.80734526869",
       "ecr_pos": "NA",
       "value_1qb": "125",
-      "value_2qb": "168",
-      "scrape_date": "2026-12-25",
+      "value_2qb": "169",
+      "scrape_date": "2027-01-01",
       "fp_id": "NA"
     },
     {
@@ -467838,7 +467838,7 @@
       "ecr_pos": "31.2",
       "value_1qb": "121",
       "value_2qb": "101",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "17269"
     },
     {
@@ -467852,7 +467852,7 @@
       "ecr_pos": "30.2",
       "value_1qb": "117",
       "value_2qb": "101",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "15561"
     },
     {
@@ -467866,7 +467866,7 @@
       "ecr_pos": "31.2",
       "value_1qb": "115",
       "value_2qb": "501",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "11177"
     },
     {
@@ -467880,21 +467880,21 @@
       "ecr_pos": "69",
       "value_1qb": "113",
       "value_2qb": "100",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25304"
     },
     {
-      "player": "2026 Pick 3.01",
+      "player": "2027 Pick 3.01",
       "pos": "PICK",
       "team": "NA",
       "age": "NA",
       "draft_year": "NA",
-      "ecr_1qb": "194.435",
-      "ecr_2qb": "181.69",
+      "ecr_1qb": "193.66",
+      "ecr_2qb": "180.8525",
       "ecr_pos": "NA",
-      "value_1qb": "109",
-      "value_2qb": "147",
-      "scrape_date": "2026-12-25",
+      "value_1qb": "111",
+      "value_2qb": "150",
+      "scrape_date": "2027-01-01",
       "fp_id": "NA"
     },
     {
@@ -467908,7 +467908,7 @@
       "ecr_pos": "93",
       "value_1qb": "107",
       "value_2qb": "95",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "19252"
     },
     {
@@ -467922,7 +467922,7 @@
       "ecr_pos": "33.2",
       "value_1qb": "106",
       "value_2qb": "918",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "18232"
     },
     {
@@ -467936,7 +467936,7 @@
       "ecr_pos": "82",
       "value_1qb": "102",
       "value_2qb": "98",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27059"
     },
     {
@@ -467950,7 +467950,7 @@
       "ecr_pos": "85",
       "value_1qb": "99",
       "value_2qb": "92",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "26409"
     },
     {
@@ -467964,7 +467964,7 @@
       "ecr_pos": "97.7",
       "value_1qb": "98",
       "value_2qb": "80",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "11616"
     },
     {
@@ -467978,21 +467978,21 @@
       "ecr_pos": "41.7",
       "value_1qb": "97",
       "value_2qb": "311",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "20156"
     },
     {
-      "player": "2026 Pick 3.02",
+      "player": "2027 Pick 3.02",
       "pos": "PICK",
       "team": "NA",
       "age": "NA",
       "draft_year": "NA",
-      "ecr_1qb": "200.155",
-      "ecr_2qb": "187.195",
+      "ecr_1qb": "199.34",
+      "ecr_2qb": "186.4225",
       "ecr_pos": "NA",
-      "value_1qb": "95",
-      "value_2qb": "129",
-      "scrape_date": "2026-12-25",
+      "value_1qb": "97",
+      "value_2qb": "131",
+      "scrape_date": "2027-01-01",
       "fp_id": "NA"
     },
     {
@@ -468006,7 +468006,7 @@
       "ecr_pos": "61.6",
       "value_1qb": "94",
       "value_2qb": "81",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "22980"
     },
     {
@@ -468020,7 +468020,7 @@
       "ecr_pos": "39.5",
       "value_1qb": "94",
       "value_2qb": "91",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25430"
     },
     {
@@ -468034,7 +468034,7 @@
       "ecr_pos": "79.7",
       "value_1qb": "92",
       "value_2qb": "83",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "19201"
     },
     {
@@ -468048,7 +468048,7 @@
       "ecr_pos": "88.3",
       "value_1qb": "92",
       "value_2qb": "72",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "22989"
     },
     {
@@ -468062,7 +468062,7 @@
       "ecr_pos": "58",
       "value_1qb": "91",
       "value_2qb": "75",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "26355"
     },
     {
@@ -468076,7 +468076,7 @@
       "ecr_pos": "61.4",
       "value_1qb": "90",
       "value_2qb": "81",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "24343"
     },
     {
@@ -468090,7 +468090,7 @@
       "ecr_pos": "66",
       "value_1qb": "89",
       "value_2qb": "92",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25332"
     },
     {
@@ -468104,7 +468104,7 @@
       "ecr_pos": "34.2",
       "value_1qb": "87",
       "value_2qb": "74",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27993"
     },
     {
@@ -468118,8 +468118,22 @@
       "ecr_pos": "30.2",
       "value_1qb": "86",
       "value_2qb": "1550",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "18600"
+    },
+    {
+      "player": "2027 Pick 3.03",
+      "pos": "PICK",
+      "team": "NA",
+      "age": "NA",
+      "draft_year": "NA",
+      "ecr_1qb": "204.915",
+      "ecr_2qb": "191.8975",
+      "ecr_pos": "NA",
+      "value_1qb": "85",
+      "value_2qb": "116",
+      "scrape_date": "2027-01-01",
+      "fp_id": "NA"
     },
     {
       "player": "Brian Robinson Jr.",
@@ -468132,36 +468146,8 @@
       "ecr_pos": "56",
       "value_1qb": "85",
       "value_2qb": "87",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "20094"
-    },
-    {
-      "player": "2027 Early 3rd",
-      "pos": "PICK",
-      "team": "NA",
-      "age": "NA",
-      "draft_year": "NA",
-      "ecr_1qb": "205.095193378194",
-      "ecr_2qb": "192.027693378194",
-      "ecr_pos": "NA",
-      "value_1qb": "85",
-      "value_2qb": "115",
-      "scrape_date": "2026-12-25",
-      "fp_id": "NA"
-    },
-    {
-      "player": "2026 Pick 3.03",
-      "pos": "PICK",
-      "team": "NA",
-      "age": "NA",
-      "draft_year": "NA",
-      "ecr_1qb": "205.77",
-      "ecr_2qb": "192.5925",
-      "ecr_pos": "NA",
-      "value_1qb": "83",
-      "value_2qb": "114",
-      "scrape_date": "2026-12-25",
-      "fp_id": "NA"
     },
     {
       "player": "Tyjae Spears",
@@ -468174,7 +468160,7 @@
       "ecr_pos": "60.2",
       "value_1qb": "78",
       "value_2qb": "79",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25323"
     },
     {
@@ -468188,7 +468174,7 @@
       "ecr_pos": "30.7",
       "value_1qb": "77",
       "value_2qb": "64",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "17349"
     },
     {
@@ -468202,8 +468188,22 @@
       "ecr_pos": "90",
       "value_1qb": "75",
       "value_2qb": "65",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "19794"
+    },
+    {
+      "player": "2027 Pick 3.04",
+      "pos": "PICK",
+      "team": "NA",
+      "age": "NA",
+      "draft_year": "NA",
+      "ecr_1qb": "210.385",
+      "ecr_2qb": "197.2625",
+      "ecr_pos": "NA",
+      "value_1qb": "75",
+      "value_2qb": "102",
+      "scrape_date": "2027-01-01",
+      "fp_id": "NA"
     },
     {
       "player": "Cyrus Allen",
@@ -468216,21 +468216,21 @@
       "ecr_pos": "102",
       "value_1qb": "74",
       "value_2qb": "64",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "28424"
     },
     {
-      "player": "2026 Pick 3.04",
+      "player": "2028 Early 3rd",
       "pos": "PICK",
       "team": "NA",
       "age": "NA",
       "draft_year": "NA",
-      "ecr_1qb": "211.29",
-      "ecr_2qb": "197.9025",
+      "ecr_1qb": "211.57047026869",
+      "ecr_2qb": "198.60422026869",
       "ecr_pos": "NA",
       "value_1qb": "73",
-      "value_2qb": "100",
-      "scrape_date": "2026-12-25",
+      "value_2qb": "99",
+      "scrape_date": "2027-01-01",
       "fp_id": "NA"
     },
     {
@@ -468244,7 +468244,7 @@
       "ecr_pos": "108",
       "value_1qb": "73",
       "value_2qb": "62",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "28129"
     },
     {
@@ -468258,7 +468258,7 @@
       "ecr_pos": "77",
       "value_1qb": "71",
       "value_2qb": "66",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23179"
     },
     {
@@ -468272,7 +468272,7 @@
       "ecr_pos": "103.7",
       "value_1qb": "71",
       "value_2qb": "57",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27315"
     },
     {
@@ -468286,8 +468286,22 @@
       "ecr_pos": "58.4",
       "value_1qb": "70",
       "value_2qb": "70",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27165"
+    },
+    {
+      "player": "2027 Pick 3.05",
+      "pos": "PICK",
+      "team": "NA",
+      "age": "NA",
+      "draft_year": "NA",
+      "ecr_1qb": "215.735",
+      "ecr_2qb": "202.51",
+      "ecr_pos": "NA",
+      "value_1qb": "66",
+      "value_2qb": "90",
+      "scrape_date": "2027-01-01",
+      "fp_id": "NA"
     },
     {
       "player": "Seth McGowan",
@@ -468300,22 +468314,8 @@
       "ecr_pos": "55.8",
       "value_1qb": "66",
       "value_2qb": "69",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23079"
-    },
-    {
-      "player": "2026 Pick 3.05",
-      "pos": "PICK",
-      "team": "NA",
-      "age": "NA",
-      "draft_year": "NA",
-      "ecr_1qb": "216.71",
-      "ecr_2qb": "203.1175",
-      "ecr_pos": "NA",
-      "value_1qb": "64",
-      "value_2qb": "89",
-      "scrape_date": "2026-12-25",
-      "fp_id": "NA"
     },
     {
       "player": "Jack Bech",
@@ -468328,7 +468328,7 @@
       "ecr_pos": "90",
       "value_1qb": "64",
       "value_2qb": "60",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27224"
     },
     {
@@ -468342,7 +468342,7 @@
       "ecr_pos": "63",
       "value_1qb": "64",
       "value_2qb": "54",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "24367"
     },
     {
@@ -468356,7 +468356,7 @@
       "ecr_pos": "63.6",
       "value_1qb": "63",
       "value_2qb": "53",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "22908"
     },
     {
@@ -468370,7 +468370,7 @@
       "ecr_pos": "31",
       "value_1qb": "62",
       "value_2qb": "417",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "15642"
     },
     {
@@ -468384,7 +468384,7 @@
       "ecr_pos": "65",
       "value_1qb": "61",
       "value_2qb": "58",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "26191"
     },
     {
@@ -468398,7 +468398,7 @@
       "ecr_pos": "60.4",
       "value_1qb": "61",
       "value_2qb": "67",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "19245"
     },
     {
@@ -468412,7 +468412,7 @@
       "ecr_pos": "31.2",
       "value_1qb": "60",
       "value_2qb": "255",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "11687"
     },
     {
@@ -468426,8 +468426,22 @@
       "ecr_pos": "74.5",
       "value_1qb": "60",
       "value_2qb": "73",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "28896"
+    },
+    {
+      "player": "2027 Pick 3.06",
+      "pos": "PICK",
+      "team": "NA",
+      "age": "NA",
+      "draft_year": "NA",
+      "ecr_1qb": "220.955",
+      "ecr_2qb": "207.6225",
+      "ecr_pos": "NA",
+      "value_1qb": "58",
+      "value_2qb": "80",
+      "scrape_date": "2027-01-01",
+      "fp_id": "NA"
     },
     {
       "player": "Greg Dulcich",
@@ -468440,22 +468454,8 @@
       "ecr_pos": "38.5",
       "value_1qb": "57",
       "value_2qb": "44",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23153"
-    },
-    {
-      "player": "2026 Pick 3.06",
-      "pos": "PICK",
-      "team": "NA",
-      "age": "NA",
-      "draft_year": "NA",
-      "ecr_1qb": "222.015",
-      "ecr_2qb": "208.2275",
-      "ecr_pos": "NA",
-      "value_1qb": "57",
-      "value_2qb": "79",
-      "scrape_date": "2026-12-25",
-      "fp_id": "NA"
     },
     {
       "player": "Tommy Tremble",
@@ -468468,7 +468468,7 @@
       "ecr_pos": "23",
       "value_1qb": "56",
       "value_2qb": "72",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "22795"
     },
     {
@@ -468482,7 +468482,7 @@
       "ecr_pos": "70",
       "value_1qb": "56",
       "value_2qb": "76",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "24351"
     },
     {
@@ -468496,35 +468496,21 @@
       "ecr_pos": "41",
       "value_1qb": "56",
       "value_2qb": "45",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "28168"
     },
     {
-      "player": "2027 3rd",
+      "player": "2027 Pick 3.07",
       "pos": "PICK",
       "team": "NA",
       "age": "NA",
       "draft_year": "NA",
-      "ecr_1qb": "226.12686004486",
-      "ecr_2qb": "212.23373504486",
+      "ecr_1qb": "226.035",
+      "ecr_2qb": "212.59",
       "ecr_pos": "NA",
       "value_1qb": "52",
-      "value_2qb": "72",
-      "scrape_date": "2026-12-25",
-      "fp_id": "NA"
-    },
-    {
-      "player": "2027 Mid 3rd",
-      "pos": "PICK",
-      "team": "NA",
-      "age": "NA",
-      "draft_year": "NA",
-      "ecr_1qb": "226.732693378194",
-      "ecr_2qb": "212.852693378194",
-      "ecr_pos": "NA",
-      "value_1qb": "51",
       "value_2qb": "71",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "NA"
     },
     {
@@ -468538,7 +468524,7 @@
       "ecr_pos": "63",
       "value_1qb": "51",
       "value_2qb": "59",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25360"
     },
     {
@@ -468552,22 +468538,8 @@
       "ecr_pos": "70.5",
       "value_1qb": "50",
       "value_2qb": "63",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "28047"
-    },
-    {
-      "player": "2026 Pick 3.07",
-      "pos": "PICK",
-      "team": "NA",
-      "age": "NA",
-      "draft_year": "NA",
-      "ecr_1qb": "227.205",
-      "ecr_2qb": "213.23",
-      "ecr_pos": "NA",
-      "value_1qb": "50",
-      "value_2qb": "70",
-      "scrape_date": "2026-12-25",
-      "fp_id": "NA"
     },
     {
       "player": "Marlin Klein",
@@ -468580,7 +468552,7 @@
       "ecr_pos": "47.5",
       "value_1qb": "50",
       "value_2qb": "72",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "28157"
     },
     {
@@ -468594,7 +468566,7 @@
       "ecr_pos": "50.3",
       "value_1qb": "50",
       "value_2qb": "51",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "19372"
     },
     {
@@ -468608,7 +468580,7 @@
       "ecr_pos": "84.5",
       "value_1qb": "48",
       "value_2qb": "50",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "22905"
     },
     {
@@ -468622,7 +468594,7 @@
       "ecr_pos": "95.7",
       "value_1qb": "48",
       "value_2qb": "40",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25419"
     },
     {
@@ -468636,7 +468608,7 @@
       "ecr_pos": "61.8",
       "value_1qb": "47",
       "value_2qb": "57",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25885"
     },
     {
@@ -468650,7 +468622,7 @@
       "ecr_pos": "65.2",
       "value_1qb": "47",
       "value_2qb": "55",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "16421"
     },
     {
@@ -468664,8 +468636,22 @@
       "ecr_pos": "108.3",
       "value_1qb": "46",
       "value_2qb": "46",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27487"
+    },
+    {
+      "player": "2027 Pick 3.08",
+      "pos": "PICK",
+      "team": "NA",
+      "age": "NA",
+      "draft_year": "NA",
+      "ecr_1qb": "230.97",
+      "ecr_2qb": "217.4075",
+      "ecr_pos": "NA",
+      "value_1qb": "46",
+      "value_2qb": "63",
+      "scrape_date": "2027-01-01",
+      "fp_id": "NA"
     },
     {
       "player": "Cade Otton",
@@ -468678,21 +468664,35 @@
       "ecr_pos": "32",
       "value_1qb": "46",
       "value_2qb": "50",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23181"
     },
     {
-      "player": "2026 Pick 3.08",
+      "player": "2028 3rd",
       "pos": "PICK",
       "team": "NA",
       "age": "NA",
       "draft_year": "NA",
-      "ecr_1qb": "232.27",
-      "ecr_2qb": "218.105",
+      "ecr_1qb": "232.20797026869",
+      "ecr_2qb": "218.726303602023",
       "ecr_pos": "NA",
       "value_1qb": "45",
       "value_2qb": "62",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
+      "fp_id": "NA"
+    },
+    {
+      "player": "2028 Mid 3rd",
+      "pos": "PICK",
+      "team": "NA",
+      "age": "NA",
+      "draft_year": "NA",
+      "ecr_1qb": "232.91922026869",
+      "ecr_2qb": "219.52797026869",
+      "ecr_pos": "NA",
+      "value_1qb": "44",
+      "value_2qb": "60",
+      "scrape_date": "2027-01-01",
       "fp_id": "NA"
     },
     {
@@ -468706,21 +468706,21 @@
       "ecr_pos": "64.2",
       "value_1qb": "42",
       "value_2qb": "44",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23118"
     },
     {
-      "player": "2028 3rd",
+      "player": "2027 Pick 3.09",
       "pos": "PICK",
       "team": "NA",
       "age": "NA",
       "draft_year": "NA",
-      "ecr_1qb": "235.62233031355",
-      "ecr_2qb": "221.72920531355",
+      "ecr_1qb": "235.755",
+      "ecr_2qb": "222.04",
       "ecr_pos": "NA",
       "value_1qb": "41",
       "value_2qb": "57",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "NA"
     },
     {
@@ -468734,7 +468734,7 @@
       "ecr_pos": "32",
       "value_1qb": "41",
       "value_2qb": "206",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "16398"
     },
     {
@@ -468748,22 +468748,8 @@
       "ecr_pos": "76.5",
       "value_1qb": "41",
       "value_2qb": "50",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "19590"
-    },
-    {
-      "player": "2026 Pick 3.09",
-      "pos": "PICK",
-      "team": "NA",
-      "age": "NA",
-      "draft_year": "NA",
-      "ecr_1qb": "237.21",
-      "ecr_2qb": "222.8525",
-      "ecr_pos": "NA",
-      "value_1qb": "40",
-      "value_2qb": "56",
-      "scrape_date": "2026-12-25",
-      "fp_id": "NA"
     },
     {
       "player": "Kevin Coleman Jr.",
@@ -468776,21 +468762,35 @@
       "ecr_pos": "110",
       "value_1qb": "38",
       "value_2qb": "31",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "28067"
     },
     {
-      "player": "2026 Pick 3.10",
+      "player": "2027 Pick 3.10",
       "pos": "PICK",
       "team": "NA",
       "age": "NA",
       "draft_year": "NA",
-      "ecr_1qb": "242.05",
-      "ecr_2qb": "227.4625",
+      "ecr_1qb": "240.42",
+      "ecr_2qb": "226.4825",
+      "ecr_pos": "NA",
+      "value_1qb": "37",
+      "value_2qb": "51",
+      "scrape_date": "2027-01-01",
+      "fp_id": "NA"
+    },
+    {
+      "player": "2029 3rd",
+      "pos": "PICK",
+      "team": "NA",
+      "age": "NA",
+      "draft_year": "NA",
+      "ecr_1qb": "241.70344053738",
+      "ecr_2qb": "228.221773870713",
       "ecr_pos": "NA",
       "value_1qb": "36",
-      "value_2qb": "50",
-      "scrape_date": "2026-12-25",
+      "value_2qb": "49",
+      "scrape_date": "2027-01-01",
       "fp_id": "NA"
     },
     {
@@ -468804,35 +468804,21 @@
       "ecr_pos": "99",
       "value_1qb": "34",
       "value_2qb": "34",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27463"
     },
     {
-      "player": "2027 Late 3rd",
+      "player": "2027 Pick 3.11",
       "pos": "PICK",
       "team": "NA",
       "age": "NA",
       "draft_year": "NA",
-      "ecr_1qb": "246.552693378194",
-      "ecr_2qb": "231.820818378194",
+      "ecr_1qb": "244.97",
+      "ecr_2qb": "230.76",
       "ecr_pos": "NA",
-      "value_1qb": "32",
-      "value_2qb": "45",
-      "scrape_date": "2026-12-25",
-      "fp_id": "NA"
-    },
-    {
-      "player": "2026 Pick 3.11",
-      "pos": "PICK",
-      "team": "NA",
-      "age": "NA",
-      "draft_year": "NA",
-      "ecr_1qb": "246.795",
-      "ecr_2qb": "231.9375",
-      "ecr_pos": "NA",
-      "value_1qb": "32",
-      "value_2qb": "45",
-      "scrape_date": "2026-12-25",
+      "value_1qb": "33",
+      "value_2qb": "46",
+      "scrape_date": "2027-01-01",
       "fp_id": "NA"
     },
     {
@@ -468846,7 +468832,7 @@
       "ecr_pos": "67.8",
       "value_1qb": "32",
       "value_2qb": "33",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "16423"
     },
     {
@@ -468860,7 +468846,7 @@
       "ecr_pos": "88.3",
       "value_1qb": "31",
       "value_2qb": "43",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23092"
     },
     {
@@ -468874,8 +468860,22 @@
       "ecr_pos": "40",
       "value_1qb": "31",
       "value_2qb": "33",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "28427"
+    },
+    {
+      "player": "2027 Pick 3.12",
+      "pos": "PICK",
+      "team": "NA",
+      "age": "NA",
+      "draft_year": "NA",
+      "ecr_1qb": "249.41",
+      "ecr_2qb": "234.9225",
+      "ecr_pos": "NA",
+      "value_1qb": "30",
+      "value_2qb": "42",
+      "scrape_date": "2027-01-01",
+      "fp_id": "NA"
     },
     {
       "player": "Jalen Nailor",
@@ -468888,22 +468888,8 @@
       "ecr_pos": "118.7",
       "value_1qb": "29",
       "value_2qb": "28",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "24177"
-    },
-    {
-      "player": "2026 Pick 3.12",
-      "pos": "PICK",
-      "team": "NA",
-      "age": "NA",
-      "draft_year": "NA",
-      "ecr_1qb": "251.425",
-      "ecr_2qb": "236.3",
-      "ecr_pos": "NA",
-      "value_1qb": "29",
-      "value_2qb": "41",
-      "scrape_date": "2026-12-25",
-      "fp_id": "NA"
     },
     {
       "player": "Mike Gesicki",
@@ -468916,8 +468902,22 @@
       "ecr_pos": "50",
       "value_1qb": "28",
       "value_2qb": "27",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "17272"
+    },
+    {
+      "player": "2028 Late 3rd",
+      "pos": "PICK",
+      "team": "NA",
+      "age": "NA",
+      "draft_year": "NA",
+      "ecr_1qb": "252.13422026869",
+      "ecr_2qb": "238.04672026869",
+      "ecr_pos": "NA",
+      "value_1qb": "28",
+      "value_2qb": "39",
+      "scrape_date": "2027-01-01",
+      "fp_id": "NA"
     },
     {
       "player": "Skyler Bell",
@@ -468930,8 +468930,22 @@
       "ecr_pos": "105",
       "value_1qb": "27",
       "value_2qb": "28",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "28126"
+    },
+    {
+      "player": "2027 Pick 4.01",
+      "pos": "PICK",
+      "team": "NA",
+      "age": "NA",
+      "draft_year": "NA",
+      "ecr_1qb": "253.75",
+      "ecr_2qb": "239.0025",
+      "ecr_pos": "NA",
+      "value_1qb": "27",
+      "value_2qb": "38",
+      "scrape_date": "2027-01-01",
+      "fp_id": "NA"
     },
     {
       "player": "Darnell Mooney",
@@ -468944,7 +468958,7 @@
       "ecr_pos": "102",
       "value_1qb": "27",
       "value_2qb": "31",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "19810"
     },
     {
@@ -468958,7 +468972,7 @@
       "ecr_pos": "40.5",
       "value_1qb": "27",
       "value_2qb": "138",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25967"
     },
     {
@@ -468972,7 +468986,7 @@
       "ecr_pos": "41.5",
       "value_1qb": "27",
       "value_2qb": "35",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "16399"
     },
     {
@@ -468986,22 +469000,8 @@
       "ecr_pos": "71.8",
       "value_1qb": "26",
       "value_2qb": "30",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25987"
-    },
-    {
-      "player": "2026 Pick 4.01",
-      "pos": "PICK",
-      "team": "NA",
-      "age": "NA",
-      "draft_year": "NA",
-      "ecr_1qb": "255.93",
-      "ecr_2qb": "240.555",
-      "ecr_pos": "NA",
-      "value_1qb": "26",
-      "value_2qb": "37",
-      "scrape_date": "2026-12-25",
-      "fp_id": "NA"
     },
     {
       "player": "Will Shipley",
@@ -469014,7 +469014,7 @@
       "ecr_pos": "72.8",
       "value_1qb": "25",
       "value_2qb": "33",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "22930"
     },
     {
@@ -469028,7 +469028,7 @@
       "ecr_pos": "65.5",
       "value_1qb": "25",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "28302"
     },
     {
@@ -469042,8 +469042,22 @@
       "ecr_pos": "33.5",
       "value_1qb": "25",
       "value_2qb": "191",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "22953"
+    },
+    {
+      "player": "2027 Pick 4.02",
+      "pos": "PICK",
+      "team": "NA",
+      "age": "NA",
+      "draft_year": "NA",
+      "ecr_1qb": "258.04",
+      "ecr_2qb": "243.0275",
+      "ecr_pos": "NA",
+      "value_1qb": "24",
+      "value_2qb": "35",
+      "scrape_date": "2027-01-01",
+      "fp_id": "NA"
     },
     {
       "player": "Barion Brown",
@@ -469056,7 +469070,7 @@
       "ecr_pos": "119",
       "value_1qb": "24",
       "value_2qb": "17",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25416"
     },
     {
@@ -469070,7 +469084,7 @@
       "ecr_pos": "80",
       "value_1qb": "23",
       "value_2qb": "35",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23101"
     },
     {
@@ -469084,22 +469098,8 @@
       "ecr_pos": "43",
       "value_1qb": "23",
       "value_2qb": "22",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "28161"
-    },
-    {
-      "player": "2026 Pick 4.02",
-      "pos": "PICK",
-      "team": "NA",
-      "age": "NA",
-      "draft_year": "NA",
-      "ecr_1qb": "260.275",
-      "ecr_2qb": "244.705",
-      "ecr_pos": "NA",
-      "value_1qb": "23",
-      "value_2qb": "33",
-      "scrape_date": "2026-12-25",
-      "fp_id": "NA"
     },
     {
       "player": "Sione Vaki",
@@ -469112,35 +469112,21 @@
       "ecr_pos": "73",
       "value_1qb": "23",
       "value_2qb": "29",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "26309"
     },
     {
-      "player": "2026 Pick 4.03",
+      "player": "2027 Pick 4.03",
       "pos": "PICK",
       "team": "NA",
       "age": "NA",
       "draft_year": "NA",
-      "ecr_1qb": "264.45",
-      "ecr_2qb": "248.7725",
+      "ecr_1qb": "262.3",
+      "ecr_2qb": "246.9575",
       "ecr_pos": "NA",
-      "value_1qb": "21",
-      "value_2qb": "30",
-      "scrape_date": "2026-12-25",
-      "fp_id": "NA"
-    },
-    {
-      "player": "2027 Early 4th",
-      "pos": "PICK",
-      "team": "NA",
-      "age": "NA",
-      "draft_year": "NA",
-      "ecr_1qb": "264.466443378194",
-      "ecr_2qb": "248.875818378194",
-      "ecr_pos": "NA",
-      "value_1qb": "21",
-      "value_2qb": "30",
-      "scrape_date": "2026-12-25",
+      "value_1qb": "22",
+      "value_2qb": "32",
+      "scrape_date": "2027-01-01",
       "fp_id": "NA"
     },
     {
@@ -469154,7 +469140,7 @@
       "ecr_pos": "69",
       "value_1qb": "20",
       "value_2qb": "29",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "18256"
     },
     {
@@ -469168,21 +469154,21 @@
       "ecr_pos": "107.3",
       "value_1qb": "20",
       "value_2qb": "24",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "26022"
     },
     {
-      "player": "2026 Pick 4.04",
+      "player": "2027 Pick 4.04",
       "pos": "PICK",
       "team": "NA",
       "age": "NA",
       "draft_year": "NA",
-      "ecr_1qb": "268.48",
-      "ecr_2qb": "252.74",
+      "ecr_1qb": "266.47",
+      "ecr_2qb": "250.7475",
       "ecr_pos": "NA",
-      "value_1qb": "19",
-      "value_2qb": "28",
-      "scrape_date": "2026-12-25",
+      "value_1qb": "20",
+      "value_2qb": "29",
+      "scrape_date": "2027-01-01",
       "fp_id": "NA"
     },
     {
@@ -469196,7 +469182,7 @@
       "ecr_pos": "71.3",
       "value_1qb": "19",
       "value_2qb": "23",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23054"
     },
     {
@@ -469210,8 +469196,22 @@
       "ecr_pos": "71",
       "value_1qb": "19",
       "value_2qb": "29",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "24362"
+    },
+    {
+      "player": "2028 Early 4th",
+      "pos": "PICK",
+      "team": "NA",
+      "age": "NA",
+      "draft_year": "NA",
+      "ecr_1qb": "269.63547026869",
+      "ecr_2qb": "254.42922026869",
+      "ecr_pos": "NA",
+      "value_1qb": "19",
+      "value_2qb": "27",
+      "scrape_date": "2027-01-01",
+      "fp_id": "NA"
     },
     {
       "player": "Tyquan Thornton",
@@ -469224,7 +469224,7 @@
       "ecr_pos": "121",
       "value_1qb": "18",
       "value_2qb": "19",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "22913"
     },
     {
@@ -469238,21 +469238,21 @@
       "ecr_pos": "73.2",
       "value_1qb": "18",
       "value_2qb": "19",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "24901"
     },
     {
-      "player": "2026 Pick 4.05",
+      "player": "2027 Pick 4.05",
       "pos": "PICK",
       "team": "NA",
       "age": "NA",
       "draft_year": "NA",
-      "ecr_1qb": "272.395",
-      "ecr_2qb": "256.1925",
+      "ecr_1qb": "270.51",
+      "ecr_2qb": "254.3925",
       "ecr_pos": "NA",
-      "value_1qb": "17",
-      "value_2qb": "25",
-      "scrape_date": "2026-12-25",
+      "value_1qb": "18",
+      "value_2qb": "27",
+      "scrape_date": "2027-01-01",
       "fp_id": "NA"
     },
     {
@@ -469266,7 +469266,7 @@
       "ecr_pos": "57",
       "value_1qb": "17",
       "value_2qb": "155",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25321"
     },
     {
@@ -469280,7 +469280,7 @@
       "ecr_pos": "106.5",
       "value_1qb": "17",
       "value_2qb": "18",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27144"
     },
     {
@@ -469294,8 +469294,22 @@
       "ecr_pos": "141",
       "value_1qb": "17",
       "value_2qb": "25",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "26037"
+    },
+    {
+      "player": "2027 Pick 4.06",
+      "pos": "PICK",
+      "team": "NA",
+      "age": "NA",
+      "draft_year": "NA",
+      "ecr_1qb": "274.395",
+      "ecr_2qb": "257.9225",
+      "ecr_pos": "NA",
+      "value_1qb": "17",
+      "value_2qb": "24",
+      "scrape_date": "2027-01-01",
+      "fp_id": "NA"
     },
     {
       "player": "Calvin Ridley",
@@ -469308,7 +469322,7 @@
       "ecr_pos": "104",
       "value_1qb": "16",
       "value_2qb": "22",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "17258"
     },
     {
@@ -469322,22 +469336,8 @@
       "ecr_pos": "110.3",
       "value_1qb": "16",
       "value_2qb": "20",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "16489"
-    },
-    {
-      "player": "2026 Pick 4.06",
-      "pos": "PICK",
-      "team": "NA",
-      "age": "NA",
-      "draft_year": "NA",
-      "ecr_1qb": "276.195",
-      "ecr_2qb": "259.545",
-      "ecr_pos": "NA",
-      "value_1qb": "16",
-      "value_2qb": "24",
-      "scrape_date": "2026-12-25",
-      "fp_id": "NA"
     },
     {
       "player": "Darius Cooper",
@@ -469350,7 +469350,7 @@
       "ecr_pos": "94",
       "value_1qb": "15",
       "value_2qb": "22",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27866"
     },
     {
@@ -469364,8 +469364,22 @@
       "ecr_pos": "115",
       "value_1qb": "15",
       "value_2qb": "24",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23080"
+    },
+    {
+      "player": "2027 Pick 4.07",
+      "pos": "PICK",
+      "team": "NA",
+      "age": "NA",
+      "draft_year": "NA",
+      "ecr_1qb": "278.075",
+      "ecr_2qb": "261.3525",
+      "ecr_pos": "NA",
+      "value_1qb": "15",
+      "value_2qb": "23",
+      "scrape_date": "2027-01-01",
+      "fp_id": "NA"
     },
     {
       "player": "Drew Allar",
@@ -469378,7 +469392,7 @@
       "ecr_pos": "37.5",
       "value_1qb": "15",
       "value_2qb": "4",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "24345"
     },
     {
@@ -469392,7 +469406,7 @@
       "ecr_pos": "48.5",
       "value_1qb": "15",
       "value_2qb": "75",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "22884"
     },
     {
@@ -469406,7 +469420,7 @@
       "ecr_pos": "54",
       "value_1qb": "15",
       "value_2qb": "3",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "24361"
     },
     {
@@ -469420,50 +469434,8 @@
       "ecr_pos": "45",
       "value_1qb": "15",
       "value_2qb": "29",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "14104"
-    },
-    {
-      "player": "2027 4th",
-      "pos": "PICK",
-      "team": "NA",
-      "age": "NA",
-      "draft_year": "NA",
-      "ecr_1qb": "279.41436004486",
-      "ecr_2qb": "262.457901711527",
-      "ecr_pos": "NA",
-      "value_1qb": "15",
-      "value_2qb": "22",
-      "scrape_date": "2026-12-25",
-      "fp_id": "NA"
-    },
-    {
-      "player": "2026 Pick 4.07",
-      "pos": "PICK",
-      "team": "NA",
-      "age": "NA",
-      "draft_year": "NA",
-      "ecr_1qb": "279.865",
-      "ecr_2qb": "262.7775",
-      "ecr_pos": "NA",
-      "value_1qb": "15",
-      "value_2qb": "22",
-      "scrape_date": "2026-12-25",
-      "fp_id": "NA"
-    },
-    {
-      "player": "2027 Mid 4th",
-      "pos": "PICK",
-      "team": "NA",
-      "age": "NA",
-      "draft_year": "NA",
-      "ecr_1qb": "280.145193378194",
-      "ecr_2qb": "263.286443378194",
-      "ecr_pos": "NA",
-      "value_1qb": "15",
-      "value_2qb": "22",
-      "scrape_date": "2026-12-25",
-      "fp_id": "NA"
     },
     {
       "player": "Tez Johnson",
@@ -469476,7 +469448,7 @@
       "ecr_pos": "105.5",
       "value_1qb": "14",
       "value_2qb": "17",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27147"
     },
     {
@@ -469490,8 +469462,22 @@
       "ecr_pos": "75.8",
       "value_1qb": "14",
       "value_2qb": "19",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23679"
+    },
+    {
+      "player": "2027 Pick 4.08",
+      "pos": "PICK",
+      "team": "NA",
+      "age": "NA",
+      "draft_year": "NA",
+      "ecr_1qb": "281.565",
+      "ecr_2qb": "264.655",
+      "ecr_pos": "NA",
+      "value_1qb": "14",
+      "value_2qb": "21",
+      "scrape_date": "2027-01-01",
+      "fp_id": "NA"
     },
     {
       "player": "Drew Lock",
@@ -469504,7 +469490,7 @@
       "ecr_pos": "49.5",
       "value_1qb": "14",
       "value_2qb": "3",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "18225"
     },
     {
@@ -469518,21 +469504,49 @@
       "ecr_pos": "120",
       "value_1qb": "13",
       "value_2qb": "17",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "28178"
     },
     {
-      "player": "2026 Pick 4.08",
+      "player": "2028 4th",
       "pos": "PICK",
       "team": "NA",
       "age": "NA",
       "draft_year": "NA",
-      "ecr_1qb": "283.395",
-      "ecr_2qb": "265.9",
+      "ecr_1qb": "284.782553602023",
+      "ecr_2qb": "268.245053602023",
       "ecr_pos": "NA",
       "value_1qb": "13",
-      "value_2qb": "20",
-      "scrape_date": "2026-12-25",
+      "value_2qb": "19",
+      "scrape_date": "2027-01-01",
+      "fp_id": "NA"
+    },
+    {
+      "player": "2027 Pick 4.09",
+      "pos": "PICK",
+      "team": "NA",
+      "age": "NA",
+      "draft_year": "NA",
+      "ecr_1qb": "284.89",
+      "ecr_2qb": "267.825",
+      "ecr_pos": "NA",
+      "value_1qb": "13",
+      "value_2qb": "19",
+      "scrape_date": "2027-01-01",
+      "fp_id": "NA"
+    },
+    {
+      "player": "2028 Mid 4th",
+      "pos": "PICK",
+      "team": "NA",
+      "age": "NA",
+      "draft_year": "NA",
+      "ecr_1qb": "285.63172026869",
+      "ecr_2qb": "269.07609526869",
+      "ecr_pos": "NA",
+      "value_1qb": "13",
+      "value_2qb": "19",
+      "scrape_date": "2027-01-01",
       "fp_id": "NA"
     },
     {
@@ -469546,22 +469560,8 @@
       "ecr_pos": "113",
       "value_1qb": "13",
       "value_2qb": "18",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "16433"
-    },
-    {
-      "player": "2026 Pick 4.09",
-      "pos": "PICK",
-      "team": "NA",
-      "age": "NA",
-      "draft_year": "NA",
-      "ecr_1qb": "286.78",
-      "ecr_2qb": "268.875",
-      "ecr_pos": "NA",
-      "value_1qb": "12",
-      "value_2qb": "19",
-      "scrape_date": "2026-12-25",
-      "fp_id": "NA"
     },
     {
       "player": "Trevor Etienne",
@@ -469574,7 +469574,7 @@
       "ecr_pos": "87.2",
       "value_1qb": "12",
       "value_2qb": "21",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25393"
     },
     {
@@ -469588,8 +469588,22 @@
       "ecr_pos": "47",
       "value_1qb": "12",
       "value_2qb": "18",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "16411"
+    },
+    {
+      "player": "2027 Pick 4.10",
+      "pos": "PICK",
+      "team": "NA",
+      "age": "NA",
+      "draft_year": "NA",
+      "ecr_1qb": "288.09",
+      "ecr_2qb": "270.545",
+      "ecr_pos": "NA",
+      "value_1qb": "12",
+      "value_2qb": "18",
+      "scrape_date": "2027-01-01",
+      "fp_id": "NA"
     },
     {
       "player": "Devontez Walker",
@@ -469602,22 +469616,8 @@
       "ecr_pos": "136",
       "value_1qb": "12",
       "value_2qb": "11",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "26011"
-    },
-    {
-      "player": "2028 4th",
-      "pos": "PICK",
-      "team": "NA",
-      "age": "NA",
-      "draft_year": "NA",
-      "ecr_1qb": "288.90983031355",
-      "ecr_2qb": "271.953371980217",
-      "ecr_pos": "NA",
-      "value_1qb": "12",
-      "value_2qb": "18",
-      "scrape_date": "2026-12-25",
-      "fp_id": "NA"
     },
     {
       "player": "Tua Tagovailoa",
@@ -469630,21 +469630,21 @@
       "ecr_pos": "38.7",
       "value_1qb": "12",
       "value_2qb": "53",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "19198"
     },
     {
-      "player": "2026 Pick 4.10",
+      "player": "2027 Pick 4.11",
       "pos": "PICK",
       "team": "NA",
       "age": "NA",
       "draft_year": "NA",
-      "ecr_1qb": "289.995",
-      "ecr_2qb": "271.715",
+      "ecr_1qb": "291.18",
+      "ecr_2qb": "273.04",
       "ecr_pos": "NA",
-      "value_1qb": "12",
-      "value_2qb": "18",
-      "scrape_date": "2026-12-25",
+      "value_1qb": "11",
+      "value_2qb": "17",
+      "scrape_date": "2027-01-01",
       "fp_id": "NA"
     },
     {
@@ -469658,7 +469658,7 @@
       "ecr_pos": "78.8",
       "value_1qb": "11",
       "value_2qb": "21",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "18406"
     },
     {
@@ -469672,7 +469672,7 @@
       "ecr_pos": "99",
       "value_1qb": "11",
       "value_2qb": "19",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "18706"
     },
     {
@@ -469686,7 +469686,7 @@
       "ecr_pos": "50.5",
       "value_1qb": "11",
       "value_2qb": "17",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "19229"
     },
     {
@@ -469700,7 +469700,7 @@
       "ecr_pos": "108.5",
       "value_1qb": "11",
       "value_2qb": "14",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "17268"
     },
     {
@@ -469714,7 +469714,7 @@
       "ecr_pos": "81.7",
       "value_1qb": "11",
       "value_2qb": "19",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "24333"
     },
     {
@@ -469728,36 +469728,8 @@
       "ecr_pos": "75.7",
       "value_1qb": "11",
       "value_2qb": "20",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25977"
-    },
-    {
-      "player": "2026 Pick 4.11",
-      "pos": "PICK",
-      "team": "NA",
-      "age": "NA",
-      "draft_year": "NA",
-      "ecr_1qb": "293.045",
-      "ecr_2qb": "274.4375",
-      "ecr_pos": "NA",
-      "value_1qb": "11",
-      "value_2qb": "17",
-      "scrape_date": "2026-12-25",
-      "fp_id": "NA"
-    },
-    {
-      "player": "2027 Late 4th",
-      "pos": "PICK",
-      "team": "NA",
-      "age": "NA",
-      "draft_year": "NA",
-      "ecr_1qb": "293.631443378194",
-      "ecr_2qb": "275.211443378194",
-      "ecr_pos": "NA",
-      "value_1qb": "11",
-      "value_2qb": "16",
-      "scrape_date": "2026-12-25",
-      "fp_id": "NA"
     },
     {
       "player": "Elijah Arroyo",
@@ -469770,8 +469742,22 @@
       "ecr_pos": "42.5",
       "value_1qb": "10",
       "value_2qb": "18",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23004"
+    },
+    {
+      "player": "2027 Pick 4.12",
+      "pos": "PICK",
+      "team": "NA",
+      "age": "NA",
+      "draft_year": "NA",
+      "ecr_1qb": "294.18",
+      "ecr_2qb": "275.5275",
+      "ecr_pos": "NA",
+      "value_1qb": "10",
+      "value_2qb": "16",
+      "scrape_date": "2027-01-01",
+      "fp_id": "NA"
     },
     {
       "player": "Kendre Miller",
@@ -469784,8 +469770,22 @@
       "ecr_pos": "79.2",
       "value_1qb": "10",
       "value_2qb": "22",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "24360"
+    },
+    {
+      "player": "2029 4th",
+      "pos": "PICK",
+      "team": "NA",
+      "age": "NA",
+      "draft_year": "NA",
+      "ecr_1qb": "294.278023870713",
+      "ecr_2qb": "277.740523870713",
+      "ecr_pos": "NA",
+      "value_1qb": "10",
+      "value_2qb": "15",
+      "scrape_date": "2027-01-01",
+      "fp_id": "NA"
     },
     {
       "player": "Malik Davis",
@@ -469798,7 +469798,7 @@
       "ecr_pos": "98",
       "value_1qb": "10",
       "value_2qb": "11",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "24205"
     },
     {
@@ -469812,7 +469812,7 @@
       "ecr_pos": "48",
       "value_1qb": "10",
       "value_2qb": "3",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25746"
     },
     {
@@ -469826,7 +469826,7 @@
       "ecr_pos": "46",
       "value_1qb": "10",
       "value_2qb": "67",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "19781"
     },
     {
@@ -469840,7 +469840,7 @@
       "ecr_pos": "113",
       "value_1qb": "10",
       "value_2qb": "17",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27076"
     },
     {
@@ -469854,22 +469854,8 @@
       "ecr_pos": "89.3",
       "value_1qb": "10",
       "value_2qb": "13",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "16447"
-    },
-    {
-      "player": "2026 Pick 4.12",
-      "pos": "PICK",
-      "team": "NA",
-      "age": "NA",
-      "draft_year": "NA",
-      "ecr_1qb": "295.975",
-      "ecr_2qb": "277.0875",
-      "ecr_pos": "NA",
-      "value_1qb": "10",
-      "value_2qb": "16",
-      "scrape_date": "2026-12-25",
-      "fp_id": "NA"
     },
     {
       "player": "Josh Cuevas",
@@ -469882,7 +469868,7 @@
       "ecr_pos": "42.5",
       "value_1qb": "10",
       "value_2qb": "12",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "28155"
     },
     {
@@ -469896,8 +469882,22 @@
       "ecr_pos": "98",
       "value_1qb": "10",
       "value_2qb": "10",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27911"
+    },
+    {
+      "player": "2027 Pick 5.01",
+      "pos": "PICK",
+      "team": "NA",
+      "age": "NA",
+      "draft_year": "NA",
+      "ecr_1qb": "297.1",
+      "ecr_2qb": "278.09",
+      "ecr_pos": "NA",
+      "value_1qb": "10",
+      "value_2qb": "15",
+      "scrape_date": "2027-01-01",
+      "fp_id": "NA"
     },
     {
       "player": "Harrison Wallace III",
@@ -469910,22 +469910,8 @@
       "ecr_pos": "99",
       "value_1qb": "10",
       "value_2qb": "10",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "28143"
-    },
-    {
-      "player": "2026 Pick 5.01",
-      "pos": "PICK",
-      "team": "NA",
-      "age": "NA",
-      "draft_year": "NA",
-      "ecr_1qb": "298.82",
-      "ecr_2qb": "279.69",
-      "ecr_pos": "NA",
-      "value_1qb": "9",
-      "value_2qb": "15",
-      "scrape_date": "2026-12-25",
-      "fp_id": "NA"
     },
     {
       "player": "Marcus Mariota",
@@ -469938,8 +469924,36 @@
       "ecr_pos": "44",
       "value_1qb": "9",
       "value_2qb": "51",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "13890"
+    },
+    {
+      "player": "2028 Late 4th",
+      "pos": "PICK",
+      "team": "NA",
+      "age": "NA",
+      "draft_year": "NA",
+      "ecr_1qb": "299.08047026869",
+      "ecr_2qb": "281.22984526869",
+      "ecr_pos": "NA",
+      "value_1qb": "9",
+      "value_2qb": "14",
+      "scrape_date": "2027-01-01",
+      "fp_id": "NA"
+    },
+    {
+      "player": "2027 Pick 5.02",
+      "pos": "PICK",
+      "team": "NA",
+      "age": "NA",
+      "draft_year": "NA",
+      "ecr_1qb": "299.875",
+      "ecr_2qb": "280.6475",
+      "ecr_pos": "NA",
+      "value_1qb": "9",
+      "value_2qb": "14",
+      "scrape_date": "2027-01-01",
+      "fp_id": "NA"
     },
     {
       "player": "Taylen Green",
@@ -469952,7 +469966,7 @@
       "ecr_pos": "61",
       "value_1qb": "9",
       "value_2qb": "3",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "28094"
     },
     {
@@ -469966,22 +469980,8 @@
       "ecr_pos": "61.5",
       "value_1qb": "9",
       "value_2qb": "18",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "22756"
-    },
-    {
-      "player": "2026 Pick 5.02",
-      "pos": "PICK",
-      "team": "NA",
-      "age": "NA",
-      "draft_year": "NA",
-      "ecr_1qb": "301.63",
-      "ecr_2qb": "282.2875",
-      "ecr_pos": "NA",
-      "value_1qb": "9",
-      "value_2qb": "14",
-      "scrape_date": "2026-12-25",
-      "fp_id": "NA"
     },
     {
       "player": "Jack Endries",
@@ -469994,8 +469994,22 @@
       "ecr_pos": "40",
       "value_1qb": "9",
       "value_2qb": "14",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27501"
+    },
+    {
+      "player": "2027 Pick 5.03",
+      "pos": "PICK",
+      "team": "NA",
+      "age": "NA",
+      "draft_year": "NA",
+      "ecr_1qb": "302.45",
+      "ecr_2qb": "283.0875",
+      "ecr_pos": "NA",
+      "value_1qb": "9",
+      "value_2qb": "14",
+      "scrape_date": "2027-01-01",
+      "fp_id": "NA"
     },
     {
       "player": "Jameis Winston",
@@ -470008,7 +470022,7 @@
       "ecr_pos": "49",
       "value_1qb": "9",
       "value_2qb": "75",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "13891"
     },
     {
@@ -470022,21 +470036,21 @@
       "ecr_pos": "44",
       "value_1qb": "8",
       "value_2qb": "4",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "26060"
     },
     {
-      "player": "2026 Pick 5.03",
+      "player": "2027 Pick 5.04",
       "pos": "PICK",
       "team": "NA",
       "age": "NA",
       "draft_year": "NA",
-      "ecr_1qb": "304.32",
-      "ecr_2qb": "284.795",
+      "ecr_1qb": "304.88",
+      "ecr_2qb": "285.4525",
       "ecr_pos": "NA",
       "value_1qb": "8",
       "value_2qb": "13",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "NA"
     },
     {
@@ -470050,22 +470064,8 @@
       "ecr_pos": "106",
       "value_1qb": "8",
       "value_2qb": "8",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "18226"
-    },
-    {
-      "player": "2027 Early 5th",
-      "pos": "PICK",
-      "team": "NA",
-      "age": "NA",
-      "draft_year": "NA",
-      "ecr_1qb": "305.081443378194",
-      "ecr_2qb": "285.660193378194",
-      "ecr_pos": "NA",
-      "value_1qb": "8",
-      "value_2qb": "13",
-      "scrape_date": "2026-12-25",
-      "fp_id": "NA"
     },
     {
       "player": "Jordan James",
@@ -470078,7 +470078,7 @@
       "ecr_pos": "80.7",
       "value_1qb": "8",
       "value_2qb": "14",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27310"
     },
     {
@@ -470092,21 +470092,21 @@
       "ecr_pos": "76.2",
       "value_1qb": "8",
       "value_2qb": "12",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25322"
     },
     {
-      "player": "2026 Pick 5.04",
+      "player": "2027 Pick 5.05",
       "pos": "PICK",
       "team": "NA",
       "age": "NA",
       "draft_year": "NA",
-      "ecr_1qb": "306.825",
-      "ecr_2qb": "287.1375",
+      "ecr_1qb": "307.245",
+      "ecr_2qb": "287.77",
       "ecr_pos": "NA",
       "value_1qb": "8",
       "value_2qb": "12",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "NA"
     },
     {
@@ -470120,7 +470120,7 @@
       "ecr_pos": "118",
       "value_1qb": "8",
       "value_2qb": "13",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "16081"
     },
     {
@@ -470134,7 +470134,7 @@
       "ecr_pos": "83.8",
       "value_1qb": "7",
       "value_2qb": "12",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25823"
     },
     {
@@ -470148,21 +470148,21 @@
       "ecr_pos": "59.5",
       "value_1qb": "7",
       "value_2qb": "9",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "17527"
     },
     {
-      "player": "2026 Pick 5.05",
+      "player": "2027 Pick 5.06",
       "pos": "PICK",
       "team": "NA",
       "age": "NA",
       "draft_year": "NA",
-      "ecr_1qb": "309.185",
-      "ecr_2qb": "289.39",
+      "ecr_1qb": "309.61",
+      "ecr_2qb": "290.0575",
       "ecr_pos": "NA",
       "value_1qb": "7",
       "value_2qb": "12",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "NA"
     },
     {
@@ -470176,7 +470176,7 @@
       "ecr_pos": "99",
       "value_1qb": "7",
       "value_2qb": "9",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27259"
     },
     {
@@ -470190,8 +470190,22 @@
       "ecr_pos": "111",
       "value_1qb": "7",
       "value_2qb": "7",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "28141"
+    },
+    {
+      "player": "2028 Early 5th",
+      "pos": "PICK",
+      "team": "NA",
+      "age": "NA",
+      "draft_year": "NA",
+      "ecr_1qb": "310.57172026869",
+      "ecr_2qb": "291.31484526869",
+      "ecr_pos": "NA",
+      "value_1qb": "7",
+      "value_2qb": "11",
+      "scrape_date": "2027-01-01",
+      "fp_id": "NA"
     },
     {
       "player": "Jordan Watkins",
@@ -470204,21 +470218,21 @@
       "ecr_pos": "120.5",
       "value_1qb": "7",
       "value_2qb": "10",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27486"
     },
     {
-      "player": "2026 Pick 5.06",
+      "player": "2027 Pick 5.07",
       "pos": "PICK",
       "team": "NA",
       "age": "NA",
       "draft_year": "NA",
-      "ecr_1qb": "311.46",
-      "ecr_2qb": "291.605",
+      "ecr_1qb": "311.925",
+      "ecr_2qb": "292.355",
       "ecr_pos": "NA",
       "value_1qb": "7",
       "value_2qb": "11",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "NA"
     },
     {
@@ -470232,7 +470246,7 @@
       "ecr_pos": "111",
       "value_1qb": "7",
       "value_2qb": "9",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27445"
     },
     {
@@ -470246,35 +470260,21 @@
       "ecr_pos": "80.2",
       "value_1qb": "7",
       "value_2qb": "12",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "18280"
     },
     {
-      "player": "2026 Pick 5.07",
+      "player": "2027 Pick 5.08",
       "pos": "PICK",
       "team": "NA",
       "age": "NA",
       "draft_year": "NA",
-      "ecr_1qb": "313.69",
-      "ecr_2qb": "293.8675",
+      "ecr_1qb": "314.11",
+      "ecr_2qb": "294.6125",
       "ecr_pos": "NA",
       "value_1qb": "7",
-      "value_2qb": "11",
-      "scrape_date": "2026-12-25",
-      "fp_id": "NA"
-    },
-    {
-      "player": "2027 5th",
-      "pos": "PICK",
-      "team": "NA",
-      "age": "NA",
-      "draft_year": "NA",
-      "ecr_1qb": "314.362276711527",
-      "ecr_2qb": "294.641651711527",
-      "ecr_pos": "NA",
-      "value_1qb": "6",
       "value_2qb": "10",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "NA"
     },
     {
@@ -470288,22 +470288,8 @@
       "ecr_pos": "126",
       "value_1qb": "6",
       "value_2qb": "10",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25335"
-    },
-    {
-      "player": "2027 Mid 5th",
-      "pos": "PICK",
-      "team": "NA",
-      "age": "NA",
-      "draft_year": "NA",
-      "ecr_1qb": "314.747693378194",
-      "ecr_2qb": "294.920193378194",
-      "ecr_pos": "NA",
-      "value_1qb": "6",
-      "value_2qb": "10",
-      "scrape_date": "2026-12-25",
-      "fp_id": "NA"
     },
     {
       "player": "Mason Rudolph",
@@ -470316,7 +470302,7 @@
       "ecr_pos": "55",
       "value_1qb": "6",
       "value_2qb": "3",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "17234"
     },
     {
@@ -470330,7 +470316,7 @@
       "ecr_pos": "82.3",
       "value_1qb": "6",
       "value_2qb": "11",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "28084"
     },
     {
@@ -470344,35 +470330,35 @@
       "ecr_pos": "79.8",
       "value_1qb": "6",
       "value_2qb": "14",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "22997"
     },
     {
-      "player": "2026 Pick 5.08",
+      "player": "2027 Pick 5.09",
       "pos": "PICK",
       "team": "NA",
       "age": "NA",
       "draft_year": "NA",
-      "ecr_1qb": "315.925",
-      "ecr_2qb": "296.0875",
+      "ecr_1qb": "316.2",
+      "ecr_2qb": "296.8",
       "ecr_pos": "NA",
       "value_1qb": "6",
       "value_2qb": "10",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "NA"
     },
     {
-      "player": "2026 Pick 5.09",
+      "player": "2027 Pick 5.10",
       "pos": "PICK",
       "team": "NA",
       "age": "NA",
       "draft_year": "NA",
-      "ecr_1qb": "318.11",
-      "ecr_2qb": "298.185",
+      "ecr_1qb": "318.21",
+      "ecr_2qb": "298.9275",
       "ecr_pos": "NA",
       "value_1qb": "6",
-      "value_2qb": "10",
-      "scrape_date": "2026-12-25",
+      "value_2qb": "9",
+      "scrape_date": "2027-01-01",
       "fp_id": "NA"
     },
     {
@@ -470386,7 +470372,7 @@
       "ecr_pos": "49.5",
       "value_1qb": "6",
       "value_2qb": "11",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "18631"
     },
     {
@@ -470400,7 +470386,7 @@
       "ecr_pos": "131",
       "value_1qb": "6",
       "value_2qb": "13",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27182"
     },
     {
@@ -470414,7 +470400,7 @@
       "ecr_pos": "52",
       "value_1qb": "6",
       "value_2qb": "3",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23066"
     },
     {
@@ -470428,7 +470414,7 @@
       "ecr_pos": "43",
       "value_1qb": "6",
       "value_2qb": "10",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23104"
     },
     {
@@ -470442,7 +470428,7 @@
       "ecr_pos": "81.2",
       "value_1qb": "6",
       "value_2qb": "13",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "22915"
     },
     {
@@ -470456,21 +470442,49 @@
       "ecr_pos": "106",
       "value_1qb": "6",
       "value_2qb": "10",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "26136"
     },
     {
-      "player": "2026 Pick 5.10",
+      "player": "2028 5th",
       "pos": "PICK",
       "team": "NA",
       "age": "NA",
       "draft_year": "NA",
-      "ecr_1qb": "320.155",
-      "ecr_2qb": "300.19",
+      "ecr_1qb": "319.81547026869",
+      "ecr_2qb": "300.49422026869",
       "ecr_pos": "NA",
       "value_1qb": "6",
       "value_2qb": "9",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
+      "fp_id": "NA"
+    },
+    {
+      "player": "2027 Pick 5.11",
+      "pos": "PICK",
+      "team": "NA",
+      "age": "NA",
+      "draft_year": "NA",
+      "ecr_1qb": "320.16",
+      "ecr_2qb": "301.04",
+      "ecr_pos": "NA",
+      "value_1qb": "6",
+      "value_2qb": "9",
+      "scrape_date": "2027-01-01",
+      "fp_id": "NA"
+    },
+    {
+      "player": "2028 Mid 5th",
+      "pos": "PICK",
+      "team": "NA",
+      "age": "NA",
+      "draft_year": "NA",
+      "ecr_1qb": "320.21797026869",
+      "ecr_2qb": "300.69422026869",
+      "ecr_pos": "NA",
+      "value_1qb": "6",
+      "value_2qb": "9",
+      "scrape_date": "2027-01-01",
       "fp_id": "NA"
     },
     {
@@ -470484,7 +470498,7 @@
       "ecr_pos": "121.5",
       "value_1qb": "6",
       "value_2qb": "6",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "17066"
     },
     {
@@ -470498,7 +470512,7 @@
       "ecr_pos": "122.5",
       "value_1qb": "5",
       "value_2qb": "5",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "26404"
     },
     {
@@ -470512,7 +470526,7 @@
       "ecr_pos": "82.7",
       "value_1qb": "5",
       "value_2qb": "12",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27097"
     },
     {
@@ -470526,21 +470540,21 @@
       "ecr_pos": "88.2",
       "value_1qb": "5",
       "value_2qb": "14",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25388"
     },
     {
-      "player": "2026 Pick 5.11",
+      "player": "2027 Pick 5.12",
       "pos": "PICK",
       "team": "NA",
       "age": "NA",
       "draft_year": "NA",
-      "ecr_1qb": "322.095",
-      "ecr_2qb": "302.155",
+      "ecr_1qb": "322.075",
+      "ecr_2qb": "303.145",
       "ecr_pos": "NA",
       "value_1qb": "5",
-      "value_2qb": "9",
-      "scrape_date": "2026-12-25",
+      "value_2qb": "8",
+      "scrape_date": "2027-01-01",
       "fp_id": "NA"
     },
     {
@@ -470554,50 +470568,8 @@
       "ecr_pos": "124",
       "value_1qb": "5",
       "value_2qb": "5",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23196"
-    },
-    {
-      "player": "2027 Late 5th",
-      "pos": "PICK",
-      "team": "NA",
-      "age": "NA",
-      "draft_year": "NA",
-      "ecr_1qb": "323.257693378194",
-      "ecr_2qb": "303.344568378194",
-      "ecr_pos": "NA",
-      "value_1qb": "5",
-      "value_2qb": "8",
-      "scrape_date": "2026-12-25",
-      "fp_id": "NA"
-    },
-    {
-      "player": "2028 5th",
-      "pos": "PICK",
-      "team": "NA",
-      "age": "NA",
-      "draft_year": "NA",
-      "ecr_1qb": "323.857746980217",
-      "ecr_2qb": "304.137121980217",
-      "ecr_pos": "NA",
-      "value_1qb": "5",
-      "value_2qb": "8",
-      "scrape_date": "2026-12-25",
-      "fp_id": "NA"
-    },
-    {
-      "player": "2026 Pick 5.12",
-      "pos": "PICK",
-      "team": "NA",
-      "age": "NA",
-      "draft_year": "NA",
-      "ecr_1qb": "323.94",
-      "ecr_2qb": "304.1175",
-      "ecr_pos": "NA",
-      "value_1qb": "5",
-      "value_2qb": "8",
-      "scrape_date": "2026-12-25",
-      "fp_id": "NA"
     },
     {
       "player": "John Metchie III",
@@ -470610,7 +470582,7 @@
       "ecr_pos": "125",
       "value_1qb": "5",
       "value_2qb": "4",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "22895"
     },
     {
@@ -470624,7 +470596,7 @@
       "ecr_pos": "125.5",
       "value_1qb": "5",
       "value_2qb": "5",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27805"
     },
     {
@@ -470638,7 +470610,7 @@
       "ecr_pos": "106",
       "value_1qb": "5",
       "value_2qb": "10",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "28133"
     },
     {
@@ -470652,7 +470624,7 @@
       "ecr_pos": "68.5",
       "value_1qb": "5",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25373"
     },
     {
@@ -470666,7 +470638,7 @@
       "ecr_pos": "127",
       "value_1qb": "5",
       "value_2qb": "5",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "26379"
     },
     {
@@ -470680,7 +470652,7 @@
       "ecr_pos": "127",
       "value_1qb": "5",
       "value_2qb": "5",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "28132"
     },
     {
@@ -470694,7 +470666,7 @@
       "ecr_pos": "128.5",
       "value_1qb": "5",
       "value_2qb": "5",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23739"
     },
     {
@@ -470708,7 +470680,7 @@
       "ecr_pos": "129",
       "value_1qb": "5",
       "value_2qb": "5",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25631"
     },
     {
@@ -470722,8 +470694,36 @@
       "ecr_pos": "129",
       "value_1qb": "5",
       "value_2qb": "5",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23770"
+    },
+    {
+      "player": "2028 Late 5th",
+      "pos": "PICK",
+      "team": "NA",
+      "age": "NA",
+      "draft_year": "NA",
+      "ecr_1qb": "328.65672026869",
+      "ecr_2qb": "309.47359526869",
+      "ecr_pos": "NA",
+      "value_1qb": "5",
+      "value_2qb": "7",
+      "scrape_date": "2027-01-01",
+      "fp_id": "NA"
+    },
+    {
+      "player": "2029 5th",
+      "pos": "PICK",
+      "team": "NA",
+      "age": "NA",
+      "draft_year": "NA",
+      "ecr_1qb": "329.31094053738",
+      "ecr_2qb": "309.98969053738",
+      "ecr_pos": "NA",
+      "value_1qb": "5",
+      "value_2qb": "7",
+      "scrape_date": "2027-01-01",
+      "fp_id": "NA"
     },
     {
       "player": "Mitchell Evans",
@@ -470736,7 +470736,7 @@
       "ecr_pos": "41",
       "value_1qb": "5",
       "value_2qb": "6",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27138"
     },
     {
@@ -470750,7 +470750,7 @@
       "ecr_pos": "130.5",
       "value_1qb": "5",
       "value_2qb": "5",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27066"
     },
     {
@@ -470764,7 +470764,7 @@
       "ecr_pos": "131",
       "value_1qb": "5",
       "value_2qb": "4",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27093"
     },
     {
@@ -470778,7 +470778,7 @@
       "ecr_pos": "81.3",
       "value_1qb": "4",
       "value_2qb": "4",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "16483"
     },
     {
@@ -470792,7 +470792,7 @@
       "ecr_pos": "51",
       "value_1qb": "4",
       "value_2qb": "3",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "22799"
     },
     {
@@ -470806,7 +470806,7 @@
       "ecr_pos": "135.5",
       "value_1qb": "4",
       "value_2qb": "4",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "24372"
     },
     {
@@ -470820,7 +470820,7 @@
       "ecr_pos": "135.5",
       "value_1qb": "4",
       "value_2qb": "4",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "26328"
     },
     {
@@ -470834,7 +470834,7 @@
       "ecr_pos": "83.7",
       "value_1qb": "4",
       "value_2qb": "4",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "28297"
     },
     {
@@ -470848,7 +470848,7 @@
       "ecr_pos": "44",
       "value_1qb": "4",
       "value_2qb": "4",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23081"
     },
     {
@@ -470862,7 +470862,7 @@
       "ecr_pos": "54",
       "value_1qb": "4",
       "value_2qb": "3",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "19297"
     },
     {
@@ -470876,7 +470876,7 @@
       "ecr_pos": "54",
       "value_1qb": "4",
       "value_2qb": "3",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "18562"
     },
     {
@@ -470890,7 +470890,7 @@
       "ecr_pos": "54",
       "value_1qb": "4",
       "value_2qb": "3",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "18557"
     },
     {
@@ -470904,7 +470904,7 @@
       "ecr_pos": "40",
       "value_1qb": "4",
       "value_2qb": "8",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "24778"
     },
     {
@@ -470918,7 +470918,7 @@
       "ecr_pos": "64.5",
       "value_1qb": "4",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23680"
     },
     {
@@ -470932,7 +470932,7 @@
       "ecr_pos": "137",
       "value_1qb": "4",
       "value_2qb": "4",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23135"
     },
     {
@@ -470946,7 +470946,7 @@
       "ecr_pos": "55",
       "value_1qb": "4",
       "value_2qb": "3",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23150"
     },
     {
@@ -470960,7 +470960,7 @@
       "ecr_pos": "86.5",
       "value_1qb": "4",
       "value_2qb": "4",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25396"
     },
     {
@@ -470974,7 +470974,7 @@
       "ecr_pos": "139",
       "value_1qb": "4",
       "value_2qb": "4",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "26023"
     },
     {
@@ -470988,7 +470988,7 @@
       "ecr_pos": "53",
       "value_1qb": "4",
       "value_2qb": "7",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "15623"
     },
     {
@@ -471002,7 +471002,7 @@
       "ecr_pos": "140",
       "value_1qb": "4",
       "value_2qb": "4",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "19739"
     },
     {
@@ -471016,7 +471016,7 @@
       "ecr_pos": "58",
       "value_1qb": "4",
       "value_2qb": "3",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "20082"
     },
     {
@@ -471030,7 +471030,7 @@
       "ecr_pos": "58",
       "value_1qb": "4",
       "value_2qb": "3",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23166"
     },
     {
@@ -471044,7 +471044,7 @@
       "ecr_pos": "140.5",
       "value_1qb": "4",
       "value_2qb": "4",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "18864"
     },
     {
@@ -471058,7 +471058,7 @@
       "ecr_pos": "51.5",
       "value_1qb": "4",
       "value_2qb": "4",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23119"
     },
     {
@@ -471072,7 +471072,7 @@
       "ecr_pos": "141",
       "value_1qb": "4",
       "value_2qb": "4",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "24049"
     },
     {
@@ -471086,7 +471086,7 @@
       "ecr_pos": "142",
       "value_1qb": "3",
       "value_2qb": "3",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "20126"
     },
     {
@@ -471100,7 +471100,7 @@
       "ecr_pos": "142",
       "value_1qb": "3",
       "value_2qb": "3",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25627"
     },
     {
@@ -471114,7 +471114,7 @@
       "ecr_pos": "60",
       "value_1qb": "3",
       "value_2qb": "7",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27499"
     },
     {
@@ -471128,7 +471128,7 @@
       "ecr_pos": "52",
       "value_1qb": "3",
       "value_2qb": "3",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "24740"
     },
     {
@@ -471142,7 +471142,7 @@
       "ecr_pos": "151",
       "value_1qb": "3",
       "value_2qb": "10",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "26012"
     },
     {
@@ -471156,7 +471156,7 @@
       "ecr_pos": "143",
       "value_1qb": "3",
       "value_2qb": "3",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23905"
     },
     {
@@ -471170,7 +471170,7 @@
       "ecr_pos": "54",
       "value_1qb": "3",
       "value_2qb": "4",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25267"
     },
     {
@@ -471184,7 +471184,7 @@
       "ecr_pos": "55",
       "value_1qb": "3",
       "value_2qb": "4",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "24334"
     },
     {
@@ -471198,7 +471198,7 @@
       "ecr_pos": "62",
       "value_1qb": "3",
       "value_2qb": "3",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "22932"
     },
     {
@@ -471212,7 +471212,7 @@
       "ecr_pos": "92.5",
       "value_1qb": "3",
       "value_2qb": "3",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "22947"
     },
     {
@@ -471226,7 +471226,7 @@
       "ecr_pos": "92.7",
       "value_1qb": "3",
       "value_2qb": "3",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27285"
     },
     {
@@ -471240,7 +471240,7 @@
       "ecr_pos": "62.5",
       "value_1qb": "3",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "22998"
     },
     {
@@ -471254,7 +471254,7 @@
       "ecr_pos": "56",
       "value_1qb": "3",
       "value_2qb": "4",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25282"
     },
     {
@@ -471268,7 +471268,7 @@
       "ecr_pos": "63",
       "value_1qb": "3",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "19803"
     },
     {
@@ -471282,7 +471282,7 @@
       "ecr_pos": "94",
       "value_1qb": "3",
       "value_2qb": "3",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "13924"
     },
     {
@@ -471296,7 +471296,7 @@
       "ecr_pos": "64",
       "value_1qb": "3",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "24330"
     },
     {
@@ -471310,7 +471310,7 @@
       "ecr_pos": "120.5",
       "value_1qb": "3",
       "value_2qb": "5",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "24371"
     },
     {
@@ -471324,7 +471324,7 @@
       "ecr_pos": "58",
       "value_1qb": "3",
       "value_2qb": "6",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "26310"
     },
     {
@@ -471338,7 +471338,7 @@
       "ecr_pos": "65",
       "value_1qb": "3",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23186"
     },
     {
@@ -471352,7 +471352,7 @@
       "ecr_pos": "65.5",
       "value_1qb": "3",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "15520"
     },
     {
@@ -471366,7 +471366,7 @@
       "ecr_pos": "96",
       "value_1qb": "3",
       "value_2qb": "3",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27326"
     },
     {
@@ -471380,7 +471380,7 @@
       "ecr_pos": "55",
       "value_1qb": "3",
       "value_2qb": "6",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "19539"
     },
     {
@@ -471394,7 +471394,7 @@
       "ecr_pos": "139",
       "value_1qb": "3",
       "value_2qb": "6",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "28125"
     },
     {
@@ -471408,7 +471408,7 @@
       "ecr_pos": "96.3",
       "value_1qb": "3",
       "value_2qb": "3",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "26194"
     },
     {
@@ -471422,7 +471422,7 @@
       "ecr_pos": "97",
       "value_1qb": "3",
       "value_2qb": "3",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "19302"
     },
     {
@@ -471436,7 +471436,7 @@
       "ecr_pos": "90.7",
       "value_1qb": "3",
       "value_2qb": "6",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "26212"
     },
     {
@@ -471450,7 +471450,7 @@
       "ecr_pos": "60",
       "value_1qb": "3",
       "value_2qb": "4",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "26003"
     },
     {
@@ -471464,7 +471464,7 @@
       "ecr_pos": "150",
       "value_1qb": "3",
       "value_2qb": "3",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "18656"
     },
     {
@@ -471478,7 +471478,7 @@
       "ecr_pos": "68",
       "value_1qb": "3",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23045"
     },
     {
@@ -471492,7 +471492,7 @@
       "ecr_pos": "68",
       "value_1qb": "3",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25972"
     },
     {
@@ -471506,7 +471506,7 @@
       "ecr_pos": "61",
       "value_1qb": "3",
       "value_2qb": "4",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25269"
     },
     {
@@ -471520,7 +471520,7 @@
       "ecr_pos": "61",
       "value_1qb": "3",
       "value_2qb": "4",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "26002"
     },
     {
@@ -471534,7 +471534,7 @@
       "ecr_pos": "69",
       "value_1qb": "3",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27161"
     },
     {
@@ -471548,7 +471548,7 @@
       "ecr_pos": "151.5",
       "value_1qb": "3",
       "value_2qb": "3",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25468"
     },
     {
@@ -471562,7 +471562,7 @@
       "ecr_pos": "99.8",
       "value_1qb": "3",
       "value_2qb": "3",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25654"
     },
     {
@@ -471576,7 +471576,7 @@
       "ecr_pos": "100",
       "value_1qb": "3",
       "value_2qb": "3",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "16425"
     },
     {
@@ -471590,7 +471590,7 @@
       "ecr_pos": "152",
       "value_1qb": "3",
       "value_2qb": "3",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25339"
     },
     {
@@ -471604,7 +471604,7 @@
       "ecr_pos": "70",
       "value_1qb": "3",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "28428"
     },
     {
@@ -471618,7 +471618,7 @@
       "ecr_pos": "70",
       "value_1qb": "3",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "28098"
     },
     {
@@ -471632,7 +471632,7 @@
       "ecr_pos": "63",
       "value_1qb": "3",
       "value_2qb": "3",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25657"
     },
     {
@@ -471646,7 +471646,7 @@
       "ecr_pos": "63",
       "value_1qb": "3",
       "value_2qb": "3",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "26432"
     },
     {
@@ -471660,7 +471660,7 @@
       "ecr_pos": "153",
       "value_1qb": "3",
       "value_2qb": "3",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27454"
     },
     {
@@ -471674,7 +471674,7 @@
       "ecr_pos": "64",
       "value_1qb": "3",
       "value_2qb": "9",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23837"
     },
     {
@@ -471688,7 +471688,7 @@
       "ecr_pos": "71",
       "value_1qb": "3",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27289"
     },
     {
@@ -471702,7 +471702,7 @@
       "ecr_pos": "101.5",
       "value_1qb": "3",
       "value_2qb": "3",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25876"
     },
     {
@@ -471716,7 +471716,7 @@
       "ecr_pos": "101.5",
       "value_1qb": "3",
       "value_2qb": "3",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25387"
     },
     {
@@ -471730,7 +471730,7 @@
       "ecr_pos": "65",
       "value_1qb": "3",
       "value_2qb": "3",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "20162"
     },
     {
@@ -471744,7 +471744,7 @@
       "ecr_pos": "155",
       "value_1qb": "3",
       "value_2qb": "3",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25289"
     },
     {
@@ -471758,7 +471758,7 @@
       "ecr_pos": "73",
       "value_1qb": "3",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23141"
     },
     {
@@ -471772,7 +471772,7 @@
       "ecr_pos": "73.5",
       "value_1qb": "3",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23146"
     },
     {
@@ -471786,7 +471786,7 @@
       "ecr_pos": "104",
       "value_1qb": "3",
       "value_2qb": "3",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "26392"
     },
     {
@@ -471800,7 +471800,7 @@
       "ecr_pos": "66.5",
       "value_1qb": "3",
       "value_2qb": "3",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "18397"
     },
     {
@@ -471814,7 +471814,7 @@
       "ecr_pos": "74",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "9907"
     },
     {
@@ -471828,7 +471828,7 @@
       "ecr_pos": "74",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "22679"
     },
     {
@@ -471842,7 +471842,7 @@
       "ecr_pos": "104.7",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "24344"
     },
     {
@@ -471856,7 +471856,7 @@
       "ecr_pos": "157",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "15495"
     },
     {
@@ -471870,7 +471870,7 @@
       "ecr_pos": "157",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "18520"
     },
     {
@@ -471884,7 +471884,7 @@
       "ecr_pos": "75",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "28400"
     },
     {
@@ -471898,7 +471898,7 @@
       "ecr_pos": "68",
       "value_1qb": "2",
       "value_2qb": "3",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "28165"
     },
     {
@@ -471912,7 +471912,7 @@
       "ecr_pos": "75.5",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27129"
     },
     {
@@ -471926,7 +471926,7 @@
       "ecr_pos": "158",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "20113"
     },
     {
@@ -471940,7 +471940,7 @@
       "ecr_pos": "158",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "26139"
     },
     {
@@ -471954,7 +471954,7 @@
       "ecr_pos": "76",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "9300"
     },
     {
@@ -471968,7 +471968,7 @@
       "ecr_pos": "69",
       "value_1qb": "2",
       "value_2qb": "3",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "19423"
     },
     {
@@ -471982,7 +471982,7 @@
       "ecr_pos": "69",
       "value_1qb": "2",
       "value_2qb": "3",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "15581"
     },
     {
@@ -471996,7 +471996,7 @@
       "ecr_pos": "69",
       "value_1qb": "2",
       "value_2qb": "3",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "28352"
     },
     {
@@ -472010,7 +472010,7 @@
       "ecr_pos": "76.5",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "22722"
     },
     {
@@ -472024,7 +472024,7 @@
       "ecr_pos": "77",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "18604"
     },
     {
@@ -472038,7 +472038,7 @@
       "ecr_pos": "70",
       "value_1qb": "2",
       "value_2qb": "3",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25881"
     },
     {
@@ -472052,7 +472052,7 @@
       "ecr_pos": "70",
       "value_1qb": "2",
       "value_2qb": "3",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27312"
     },
     {
@@ -472066,7 +472066,7 @@
       "ecr_pos": "160",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "22845"
     },
     {
@@ -472080,7 +472080,7 @@
       "ecr_pos": "78",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "22987"
     },
     {
@@ -472094,7 +472094,7 @@
       "ecr_pos": "71",
       "value_1qb": "2",
       "value_2qb": "3",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "28079"
     },
     {
@@ -472108,7 +472108,7 @@
       "ecr_pos": "71.5",
       "value_1qb": "2",
       "value_2qb": "7",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23761"
     },
     {
@@ -472122,7 +472122,7 @@
       "ecr_pos": "79",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "19800"
     },
     {
@@ -472136,7 +472136,7 @@
       "ecr_pos": "109.5",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "24335"
     },
     {
@@ -472150,7 +472150,7 @@
       "ecr_pos": "72",
       "value_1qb": "2",
       "value_2qb": "3",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "24180"
     },
     {
@@ -472164,7 +472164,7 @@
       "ecr_pos": "109.7",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "28109"
     },
     {
@@ -472178,7 +472178,7 @@
       "ecr_pos": "110",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "22976"
     },
     {
@@ -472192,7 +472192,7 @@
       "ecr_pos": "110",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "22813"
     },
     {
@@ -472206,7 +472206,7 @@
       "ecr_pos": "110.3",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23812"
     },
     {
@@ -472220,7 +472220,7 @@
       "ecr_pos": "80",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "16417"
     },
     {
@@ -472234,7 +472234,7 @@
       "ecr_pos": "80",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27580"
     },
     {
@@ -472248,7 +472248,7 @@
       "ecr_pos": "110.5",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "24173"
     },
     {
@@ -472262,7 +472262,7 @@
       "ecr_pos": "73.5",
       "value_1qb": "2",
       "value_2qb": "3",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23341"
     },
     {
@@ -472276,7 +472276,7 @@
       "ecr_pos": "81",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "16381"
     },
     {
@@ -472290,7 +472290,7 @@
       "ecr_pos": "81",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "28514"
     },
     {
@@ -472304,7 +472304,7 @@
       "ecr_pos": "111.5",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "16445"
     },
     {
@@ -472318,7 +472318,7 @@
       "ecr_pos": "74",
       "value_1qb": "2",
       "value_2qb": "3",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "16460"
     },
     {
@@ -472332,7 +472332,7 @@
       "ecr_pos": "74.5",
       "value_1qb": "2",
       "value_2qb": "3",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "24238"
     },
     {
@@ -472346,7 +472346,7 @@
       "ecr_pos": "164",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "15665"
     },
     {
@@ -472360,7 +472360,7 @@
       "ecr_pos": "75",
       "value_1qb": "2",
       "value_2qb": "3",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "28403"
     },
     {
@@ -472374,7 +472374,7 @@
       "ecr_pos": "75",
       "value_1qb": "2",
       "value_2qb": "3",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "22820"
     },
     {
@@ -472388,7 +472388,7 @@
       "ecr_pos": "165",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "18590"
     },
     {
@@ -472402,7 +472402,7 @@
       "ecr_pos": "166",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "19801"
     },
     {
@@ -472416,7 +472416,7 @@
       "ecr_pos": "84",
       "value_1qb": "2",
       "value_2qb": "1",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "16726"
     },
     {
@@ -472430,7 +472430,7 @@
       "ecr_pos": "77",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "18487"
     },
     {
@@ -472444,7 +472444,7 @@
       "ecr_pos": "115",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "22763"
     },
     {
@@ -472458,7 +472458,7 @@
       "ecr_pos": "115",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "28113"
     },
     {
@@ -472472,7 +472472,7 @@
       "ecr_pos": "167",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "28435"
     },
     {
@@ -472486,7 +472486,7 @@
       "ecr_pos": "115.5",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23682"
     },
     {
@@ -472500,7 +472500,7 @@
       "ecr_pos": "115.5",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "22921"
     },
     {
@@ -472514,7 +472514,7 @@
       "ecr_pos": "78",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "16579"
     },
     {
@@ -472528,7 +472528,7 @@
       "ecr_pos": "85.5",
       "value_1qb": "2",
       "value_2qb": "1",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "17869"
     },
     {
@@ -472542,7 +472542,7 @@
       "ecr_pos": "116",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "26329"
     },
     {
@@ -472556,7 +472556,7 @@
       "ecr_pos": "168",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "16556"
     },
     {
@@ -472570,7 +472570,7 @@
       "ecr_pos": "86",
       "value_1qb": "2",
       "value_2qb": "1",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "10007"
     },
     {
@@ -472584,7 +472584,7 @@
       "ecr_pos": "86",
       "value_1qb": "2",
       "value_2qb": "1",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23927"
     },
     {
@@ -472598,7 +472598,7 @@
       "ecr_pos": "79",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "22841"
     },
     {
@@ -472612,7 +472612,7 @@
       "ecr_pos": "117",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "19358"
     },
     {
@@ -472626,7 +472626,7 @@
       "ecr_pos": "117",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "28404"
     },
     {
@@ -472640,7 +472640,7 @@
       "ecr_pos": "117",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "22728"
     },
     {
@@ -472654,7 +472654,7 @@
       "ecr_pos": "169",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "12122"
     },
     {
@@ -472668,7 +472668,7 @@
       "ecr_pos": "80",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23742"
     },
     {
@@ -472682,7 +472682,7 @@
       "ecr_pos": "88",
       "value_1qb": "2",
       "value_2qb": "1",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "11425"
     },
     {
@@ -472696,7 +472696,7 @@
       "ecr_pos": "119",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25394"
     },
     {
@@ -472710,7 +472710,7 @@
       "ecr_pos": "119",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25693"
     },
     {
@@ -472724,7 +472724,7 @@
       "ecr_pos": "171",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "22843"
     },
     {
@@ -472738,7 +472738,7 @@
       "ecr_pos": "119.5",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "19521"
     },
     {
@@ -472752,7 +472752,7 @@
       "ecr_pos": "120",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "28110"
     },
     {
@@ -472766,7 +472766,7 @@
       "ecr_pos": "172",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "19270"
     },
     {
@@ -472780,7 +472780,7 @@
       "ecr_pos": "121",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27700"
     },
     {
@@ -472794,7 +472794,7 @@
       "ecr_pos": "173",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23030"
     },
     {
@@ -472808,7 +472808,7 @@
       "ecr_pos": "91",
       "value_1qb": "2",
       "value_2qb": "1",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "9326"
     },
     {
@@ -472822,7 +472822,7 @@
       "ecr_pos": "84",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "18561"
     },
     {
@@ -472836,7 +472836,7 @@
       "ecr_pos": "84",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "19501"
     },
     {
@@ -472850,7 +472850,7 @@
       "ecr_pos": "122",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "16420"
     },
     {
@@ -472864,7 +472864,7 @@
       "ecr_pos": "122",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "28115"
     },
     {
@@ -472878,7 +472878,7 @@
       "ecr_pos": "84.5",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "11689"
     },
     {
@@ -472892,7 +472892,7 @@
       "ecr_pos": "174",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "15654"
     },
     {
@@ -472906,7 +472906,7 @@
       "ecr_pos": "85",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23829"
     },
     {
@@ -472920,7 +472920,7 @@
       "ecr_pos": "123",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "19624"
     },
     {
@@ -472934,7 +472934,7 @@
       "ecr_pos": "175",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25287"
     },
     {
@@ -472948,7 +472948,7 @@
       "ecr_pos": "123.5",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "24689"
     },
     {
@@ -472962,7 +472962,7 @@
       "ecr_pos": "123.5",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25983"
     },
     {
@@ -472976,7 +472976,7 @@
       "ecr_pos": "86",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "17598"
     },
     {
@@ -472990,7 +472990,7 @@
       "ecr_pos": "124",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "22928"
     },
     {
@@ -473004,7 +473004,7 @@
       "ecr_pos": "176",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "18585"
     },
     {
@@ -473018,7 +473018,7 @@
       "ecr_pos": "125",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25976"
     },
     {
@@ -473032,7 +473032,7 @@
       "ecr_pos": "177",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "28423"
     },
     {
@@ -473046,7 +473046,7 @@
       "ecr_pos": "88",
       "value_1qb": "2",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "22923"
     },
     {
@@ -473060,7 +473060,7 @@
       "ecr_pos": "126",
       "value_1qb": "1",
       "value_2qb": "1",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23798"
     },
     {
@@ -473074,7 +473074,7 @@
       "ecr_pos": "178",
       "value_1qb": "1",
       "value_2qb": "1",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27222"
     },
     {
@@ -473088,7 +473088,7 @@
       "ecr_pos": "89",
       "value_1qb": "1",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "24621"
     },
     {
@@ -473102,7 +473102,7 @@
       "ecr_pos": "127",
       "value_1qb": "1",
       "value_2qb": "1",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "18283"
     },
     {
@@ -473116,7 +473116,7 @@
       "ecr_pos": "179",
       "value_1qb": "1",
       "value_2qb": "1",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "24370"
     },
     {
@@ -473130,7 +473130,7 @@
       "ecr_pos": "90",
       "value_1qb": "1",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "17508"
     },
     {
@@ -473144,7 +473144,7 @@
       "ecr_pos": "180",
       "value_1qb": "1",
       "value_2qb": "1",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "20114"
     },
     {
@@ -473158,7 +473158,7 @@
       "ecr_pos": "91",
       "value_1qb": "1",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "24561"
     },
     {
@@ -473172,7 +473172,7 @@
       "ecr_pos": "129",
       "value_1qb": "1",
       "value_2qb": "1",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "20095"
     },
     {
@@ -473186,7 +473186,7 @@
       "ecr_pos": "92",
       "value_1qb": "1",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23821"
     },
     {
@@ -473200,7 +473200,7 @@
       "ecr_pos": "130",
       "value_1qb": "1",
       "value_2qb": "1",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "14338"
     },
     {
@@ -473214,7 +473214,7 @@
       "ecr_pos": "93",
       "value_1qb": "1",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25346"
     },
     {
@@ -473228,7 +473228,7 @@
       "ecr_pos": "131",
       "value_1qb": "1",
       "value_2qb": "1",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "19268"
     },
     {
@@ -473242,7 +473242,7 @@
       "ecr_pos": "183",
       "value_1qb": "1",
       "value_2qb": "1",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "26400"
     },
     {
@@ -473256,7 +473256,7 @@
       "ecr_pos": "94",
       "value_1qb": "1",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "28399"
     },
     {
@@ -473270,7 +473270,7 @@
       "ecr_pos": "132",
       "value_1qb": "1",
       "value_2qb": "1",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "19544"
     },
     {
@@ -473284,7 +473284,7 @@
       "ecr_pos": "133",
       "value_1qb": "1",
       "value_2qb": "1",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23249"
     },
     {
@@ -473298,7 +473298,7 @@
       "ecr_pos": "133",
       "value_1qb": "1",
       "value_2qb": "1",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "18621"
     },
     {
@@ -473312,7 +473312,7 @@
       "ecr_pos": "97",
       "value_1qb": "1",
       "value_2qb": "2",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "28163"
     },
     {
@@ -473326,7 +473326,7 @@
       "ecr_pos": "135",
       "value_1qb": "1",
       "value_2qb": "1",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "19263"
     },
     {
@@ -473340,7 +473340,7 @@
       "ecr_pos": "136",
       "value_1qb": "1",
       "value_2qb": "1",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23986"
     },
     {
@@ -473354,7 +473354,7 @@
       "ecr_pos": "136",
       "value_1qb": "1",
       "value_2qb": "1",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "19471"
     },
     {
@@ -473368,7 +473368,7 @@
       "ecr_pos": "99",
       "value_1qb": "1",
       "value_2qb": "1",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "28437"
     },
     {
@@ -473382,7 +473382,7 @@
       "ecr_pos": "138",
       "value_1qb": "1",
       "value_2qb": "1",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23075"
     },
     {
@@ -473396,7 +473396,7 @@
       "ecr_pos": "139",
       "value_1qb": "1",
       "value_2qb": "1",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "19074"
     },
     {
@@ -473410,7 +473410,7 @@
       "ecr_pos": "140",
       "value_1qb": "1",
       "value_2qb": "1",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25329"
     },
     {
@@ -473424,7 +473424,7 @@
       "ecr_pos": "141",
       "value_1qb": "1",
       "value_2qb": "1",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "16879"
     },
     {
@@ -473438,7 +473438,7 @@
       "ecr_pos": "143",
       "value_1qb": "1",
       "value_2qb": "1",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25443"
     },
     {
@@ -473452,7 +473452,7 @@
       "ecr_pos": "143",
       "value_1qb": "1",
       "value_2qb": "1",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23162"
     },
     {
@@ -473466,7 +473466,7 @@
       "ecr_pos": "144",
       "value_1qb": "1",
       "value_2qb": "1",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "19449"
     },
     {
@@ -473480,7 +473480,7 @@
       "ecr_pos": "145",
       "value_1qb": "1",
       "value_2qb": "1",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "18616"
     },
     {
@@ -473494,7 +473494,7 @@
       "ecr_pos": "147",
       "value_1qb": "1",
       "value_2qb": "1",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25770"
     },
     {
@@ -473508,7 +473508,7 @@
       "ecr_pos": "148",
       "value_1qb": "1",
       "value_2qb": "1",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25325"
     },
     {
@@ -473522,7 +473522,7 @@
       "ecr_pos": "150",
       "value_1qb": "1",
       "value_2qb": "1",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23172"
     },
     {
@@ -473536,7 +473536,7 @@
       "ecr_pos": "151",
       "value_1qb": "1",
       "value_2qb": "1",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "27293"
     },
     {
@@ -473550,7 +473550,7 @@
       "ecr_pos": "152",
       "value_1qb": "1",
       "value_2qb": "1",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "17687"
     },
     {
@@ -473564,7 +473564,7 @@
       "ecr_pos": "153",
       "value_1qb": "1",
       "value_2qb": "1",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "26372"
     },
     {
@@ -473578,7 +473578,7 @@
       "ecr_pos": "154",
       "value_1qb": "1",
       "value_2qb": "1",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "22962"
     },
     {
@@ -473592,7 +473592,7 @@
       "ecr_pos": "155",
       "value_1qb": "1",
       "value_2qb": "1",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "19425"
     },
     {
@@ -473606,7 +473606,7 @@
       "ecr_pos": "156",
       "value_1qb": "1",
       "value_2qb": "1",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "19325"
     },
     {
@@ -473620,7 +473620,7 @@
       "ecr_pos": "157",
       "value_1qb": "1",
       "value_2qb": "1",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "19418"
     },
     {
@@ -473634,7 +473634,7 @@
       "ecr_pos": "158",
       "value_1qb": "1",
       "value_2qb": "1",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "11613"
     },
     {
@@ -473648,7 +473648,7 @@
       "ecr_pos": "159",
       "value_1qb": "1",
       "value_2qb": "1",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "26391"
     },
     {
@@ -473662,7 +473662,7 @@
       "ecr_pos": "160",
       "value_1qb": "1",
       "value_2qb": "1",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "26216"
     },
     {
@@ -473676,7 +473676,7 @@
       "ecr_pos": "161",
       "value_1qb": "1",
       "value_2qb": "1",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "22984"
     },
     {
@@ -473690,7 +473690,7 @@
       "ecr_pos": "164",
       "value_1qb": "1",
       "value_2qb": "1",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "22896"
     },
     {
@@ -473704,7 +473704,7 @@
       "ecr_pos": "165",
       "value_1qb": "1",
       "value_2qb": "1",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "20155"
     },
     {
@@ -473718,7 +473718,7 @@
       "ecr_pos": "166",
       "value_1qb": "1",
       "value_2qb": "1",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "25980"
     },
     {
@@ -473732,7 +473732,7 @@
       "ecr_pos": "168",
       "value_1qb": "1",
       "value_2qb": "1",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "23293"
     },
     {
@@ -473746,7 +473746,7 @@
       "ecr_pos": "169",
       "value_1qb": "1",
       "value_2qb": "1",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "18607"
     },
     {
@@ -473760,7 +473760,7 @@
       "ecr_pos": "170",
       "value_1qb": "1",
       "value_2qb": "1",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "22948"
     },
     {
@@ -473774,7 +473774,7 @@
       "ecr_pos": "171",
       "value_1qb": "1",
       "value_2qb": "1",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "17297"
     },
     {
@@ -473788,7 +473788,7 @@
       "ecr_pos": "172",
       "value_1qb": "1",
       "value_2qb": "1",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "20088"
     },
     {
@@ -473802,7 +473802,7 @@
       "ecr_pos": "173",
       "value_1qb": "0",
       "value_2qb": "0",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "24352"
     },
     {
@@ -473816,7 +473816,7 @@
       "ecr_pos": "174",
       "value_1qb": "0",
       "value_2qb": "0",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "26380"
     },
     {
@@ -473830,7 +473830,7 @@
       "ecr_pos": "176",
       "value_1qb": "0",
       "value_2qb": "0",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "19111"
     },
     {
@@ -473844,7 +473844,7 @@
       "ecr_pos": "177",
       "value_1qb": "0",
       "value_2qb": "0",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "18026"
     },
     {
@@ -473858,7 +473858,7 @@
       "ecr_pos": "178",
       "value_1qb": "0",
       "value_2qb": "0",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "19627"
     },
     {
@@ -473872,7 +473872,7 @@
       "ecr_pos": "179",
       "value_1qb": "0",
       "value_2qb": "0",
-      "scrape_date": "2026-12-25",
+      "scrape_date": "2027-01-01",
       "fp_id": "17496"
     }
   ]
